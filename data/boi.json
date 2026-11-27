@@ -1,0 +1,495 @@
+{
+  "animal": "boi",
+  "nome": "Boi",
+  "mapa": {
+    "viewBox": "10 30 392 202",
+    "silhueta": [
+      "14,72 32,50 62,48 72,64 66,100 44,112 20,98",
+      "40,50 46,36 52,49",
+      "62,64 112,54 134,37 160,39 172,52 350,52 380,62 382,122 372,166 94,166 82,142 80,118 66,98",
+      "116,166 146,166 142,228 118,228",
+      "150,166 172,166 168,226 152,226",
+      "312,166 334,166 330,224 316,224",
+      "338,166 372,166 362,228 340,228"
+    ],
+    "regioes": [
+      { "numero": 1, "pontos": "62,64 112,54 116,56 116,108 80,118 66,98" },
+      { "numero": 2, "pontos": "118,54 134,37 160,39 172,54" },
+      { "numero": 3, "pontos": "116,54 186,54 186,95 116,95" },
+      { "numero": 4, "pontos": "116,95 186,95 186,167 124,167 116,108", "rotulo": [152, 148] },
+      { "numero": 6, "pontos": "80,118 116,108 124,167 94,166 82,142" },
+      { "numero": 7, "pontos": "114,167 146,167 142,205 116,205" },
+      { "numero": 8, "pontos": "186,90 236,90 236,142 186,142" },
+      { "numero": 9, "pontos": "186,54 236,54 236,90 186,90" },
+      { "numero": 10, "pontos": "236,54 296,54 296,84 236,84" },
+      { "numero": 11, "pontos": "236,84 296,84 296,100 236,100" },
+      { "numero": 12, "pontos": "186,142 262,142 262,166 186,167", "rotulo": [206, 156] },
+      { "numero": 13, "pontos": "236,100 262,100 262,142 236,142" },
+      { "numero": 15, "pontos": "262,100 296,100 296,126 262,126" },
+      { "numero": 16, "pontos": "262,126 300,126 300,166 262,166", "rotulo": [281, 140] },
+      { "numero": 17, "pontos": "296,52 350,52 362,64 330,74 296,72" },
+      { "numero": 18, "pontos": "296,72 330,74 332,110 296,110" },
+      { "numero": 19, "pontos": "296,110 332,110 322,128 300,128" },
+      { "numero": 20, "pontos": "300,128 322,128 332,166 300,166" },
+      { "numero": 21, "pontos": "332,110 362,118 372,165 332,166 322,128" },
+      { "numero": 22, "pontos": "330,74 362,64 362,118 332,110" },
+      { "numero": 23, "pontos": "362,64 380,64 382,122 362,118" },
+      { "numero": 24, "pontos": "332,166 372,166 362,205 338,205" },
+      { "numero": 25, "pontos": "380,62 388,62 396,150 388,154 382,124" },
+      { "numero": 5, "pontos": "134,104 168,104 168,126 134,126" },
+      { "numero": 14, "pontos": "226,153 298,153 298,165 226,166", "rotulo": [248, 160] }
+    ]
+  },
+  "cortes": [
+    {
+      "id": "pescoco",
+      "animal": "boi",
+      "numero_no_mapa": 1,
+      "nome_br": "Pescoço",
+      "apelidos_br": [],
+      "nome_us": "Neck (raro no varejo; costuma virar stew meat ou ground beef)",
+      "nomes_es": {
+        "espanha": { "nome": "Cuello / pescuezo", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "Pescuezo", "equivalencia": "equivalente", "nota": "" },
+        "argentina": { "nome": "Cogote", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Cogote", "equivalencia": "equivalente", "nota": "" }
+      },
+      "maciez": 1,
+      "gordura": "media",
+      "preparos": ["pressao", "lento", "moido", "caldo"],
+      "sugestao": "Muito colágeno: ragu, ensopado e caldo encorpado. Pressão 40–50 min em pedaços; braseado 3 h+."
+    },
+    {
+      "id": "cupim",
+      "animal": "boi",
+      "numero_no_mapa": 2,
+      "nome_br": "Cupim",
+      "apelidos_br": [],
+      "nome_us": "Hump — sem retail cut (só gado zebuíno); substituto: brisket",
+      "nomes_es": {
+        "espanha": { "nome": "Não existe no varejo", "equivalencia": "aproximado", "nota": "Corte de zebuínos (Bos indicus). Para assar lento, alternativa: pecho." },
+        "mexico": { "nome": "Giba (pouco comum)", "equivalencia": "aproximado", "nota": "Há zebuínos no México tropical, mas não é corte de supermercado. Verificar; alternativa: pecho." },
+        "argentina": { "nome": "Não existe no varejo", "equivalencia": "aproximado", "nota": "Gado taurino, sem cupim. Alternativa para fogo lento: pecho ou asado." },
+        "uruguai": { "nome": "Não existe no varejo", "equivalencia": "aproximado", "nota": "Gado taurino, sem cupim. Alternativa para fogo lento: pecho ou asado." }
+      },
+      "maciez": 3,
+      "gordura": "alta",
+      "preparos": ["lento", "forno", "defumacao", "grelha"],
+      "sugestao": "Fogo baixo e longo: 6–8 h embrulhado no papel-manteiga/alumínio ou defumado a 110–120 °C. Fatiar contra a fibra."
+    },
+    {
+      "id": "acem",
+      "animal": "boi",
+      "numero_no_mapa": 3,
+      "nome_br": "Acém",
+      "apelidos_br": ["miolo do acém"],
+      "nome_us": "Chuck roll / chuck eye (bifes: chuck eye steak, Denver steak)",
+      "nomes_es": {
+        "espanha": { "nome": "Aguja", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "Diezmillo", "equivalencia": "equivalente", "nota": "" },
+        "argentina": { "nome": "Aguja", "equivalencia": "aproximado", "nota": "Costuma vir com osso (aguja con hueso); o acém brasileiro é desossado." },
+        "uruguai": { "nome": "Aguja", "equivalencia": "aproximado", "nota": "Costuma vir com osso; o acém brasileiro é desossado." }
+      },
+      "maciez": 2,
+      "gordura": "media",
+      "preparos": ["pressao", "lento", "moido", "forno", "grelha"],
+      "sugestao": "Base de carne de panela e ensopado (pressão ~35 min em cubos). O miolo, em bifes grossos, aguenta grelha como chuck eye."
+    },
+    {
+      "id": "paleta",
+      "animal": "boi",
+      "numero_no_mapa": 4,
+      "nome_br": "Paleta",
+      "apelidos_br": ["braço", "pá"],
+      "nome_us": "Shoulder clod (chuck shoulder / shoulder roast)",
+      "nomes_es": {
+        "espanha": { "nome": "Espaldilla", "equivalencia": "aproximado", "nota": "Na Espanha a região é vendida em peças menores; verificar qual pedir." },
+        "mexico": { "nome": "Paleta / espaldilla", "equivalencia": "equivalente", "nota": "" },
+        "argentina": { "nome": "Paleta", "equivalencia": "equivalente", "nota": "Subdividida em centro de paleta, marucha, chingolo etc." },
+        "uruguai": { "nome": "Paleta", "equivalencia": "equivalente", "nota": "" }
+      },
+      "maciez": 2,
+      "gordura": "baixa",
+      "preparos": ["pressao", "lento", "forno", "moido"],
+      "sugestao": "Carne de panela, desfiada e moída magra. Assada inteira: forno coberto 160 °C, 2 h 30+."
+    },
+    {
+      "id": "miolo-da-paleta",
+      "animal": "boi",
+      "numero_no_mapa": 5,
+      "nome_br": "Miolo da paleta",
+      "apelidos_br": ["raquete", "coração da paleta"],
+      "nome_us": "Top blade / flat iron steak",
+      "nomes_es": {
+        "espanha": { "nome": "Sem nome padronizado (pedir 'flat iron')", "equivalencia": "aproximado", "nota": "Sai da espaldilla; verificar. Açougues modernos entendem 'flat iron'." },
+        "mexico": { "nome": "Flat iron", "equivalencia": "aproximado", "nota": "Aparece com o nome americano em cortes finos; verificar." },
+        "argentina": { "nome": "Marucha (verificar)", "equivalencia": "aproximado", "nota": "Algumas tabelas associam marucha ao flat iron, outras a outro músculo da paleta. Verificar." },
+        "uruguai": { "nome": "Marucha (verificar)", "equivalencia": "aproximado", "nota": "Mesma dúvida da Argentina. Verificar." }
+      },
+      "maciez": 4,
+      "gordura": "media",
+      "preparos": ["grelha", "bife", "frigideira"],
+      "sugestao": "Tirar o nervo central e tratar como bife alto: selar forte e servir mal passado."
+    },
+    {
+      "id": "peito",
+      "animal": "boi",
+      "numero_no_mapa": 6,
+      "nome_br": "Peito",
+      "apelidos_br": ["ponta de peito"],
+      "nome_us": "Brisket (point / flat)",
+      "nomes_es": {
+        "espanha": { "nome": "Pecho", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "Pecho", "equivalencia": "equivalente", "nota": "" },
+        "argentina": { "nome": "Pecho", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Pecho", "equivalencia": "equivalente", "nota": "" }
+      },
+      "maciez": 2,
+      "gordura": "alta",
+      "preparos": ["defumacao", "lento", "forno", "pressao", "caldo"],
+      "sugestao": "Defumado estilo texano a 110–120 °C até ~95 °C interno, descanso longo. Também ótimo em cozido e na pressão."
+    },
+    {
+      "id": "musculo-dianteiro",
+      "animal": "boi",
+      "numero_no_mapa": 7,
+      "nome_br": "Músculo dianteiro",
+      "apelidos_br": ["ossobuco (fatia com osso)"],
+      "nome_us": "Fore shank (shank cross cut / osso buco)",
+      "nomes_es": {
+        "espanha": { "nome": "Morcillo", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "Chambarete", "equivalencia": "equivalente", "nota": "Geralmente sem distinção entre dianteiro e traseiro." },
+        "argentina": { "nome": "Brazuelo / osobuco", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Brazuelo / osobuco", "equivalencia": "aproximado", "nota": "Verificar: 'garrón' pode ser usado para os dois." }
+      },
+      "maciez": 1,
+      "gordura": "baixa",
+      "preparos": ["pressao", "lento", "caldo"],
+      "sugestao": "Ossobuco braseado 2 h 30–3 h ou 45 min na pressão. Base excelente para caldo e sopa."
+    },
+    {
+      "id": "costela",
+      "animal": "boi",
+      "numero_no_mapa": 8,
+      "nome_br": "Costela",
+      "apelidos_br": ["costela de ripa", "costela janela", "costela do dianteiro"],
+      "nome_us": "Chuck short ribs / rib short ribs (só osso: back ribs)",
+      "nomes_es": {
+        "espanha": { "nome": "Costillar / costilla", "equivalencia": "aproximado", "nota": "Costuma ser vendida em porções ou tiras; verificar o recorte." },
+        "mexico": { "nome": "Costilla / agujas", "equivalencia": "aproximado", "nota": "'Agujas' são tiras transversais de costela para grelha." },
+        "argentina": { "nome": "Asado / tira de asado", "equivalencia": "aproximado", "nota": "Asado é a costela em tiras transversais finas; peça inteira: 'costillar' ou 'asado entero'." },
+        "uruguai": { "nome": "Asado de tira", "equivalencia": "aproximado", "nota": "Mesmo padrão argentino; peça inteira: 'asado entero'." }
+      },
+      "maciez": 2,
+      "gordura": "alta",
+      "preparos": ["grelha", "lento", "defumacao", "pressao"],
+      "sugestao": "Fogo de chão ou bafo, 4–6 h, osso para o fogo. Em tira de asado: brasa forte direta, poucos minutos."
+    },
+    {
+      "id": "bife-ancho",
+      "animal": "boi",
+      "numero_no_mapa": 9,
+      "nome_br": "Bife ancho",
+      "apelidos_br": ["entrecôte", "ancho", "contrafilé do dianteiro"],
+      "nome_us": "Ribeye steak (com osso: bone-in ribeye, cowboy, tomahawk; peça: prime rib)",
+      "nomes_es": {
+        "espanha": { "nome": "Lomo alto / entrecot", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "Rib eye", "equivalencia": "equivalente", "nota": "" },
+        "argentina": { "nome": "Ojo de bife / bife ancho", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Ojo de bife / bife ancho", "equivalencia": "equivalente", "nota": "" }
+      },
+      "maciez": 4,
+      "gordura": "alta",
+      "preparos": ["grelha", "bife", "frigideira", "forno"],
+      "sugestao": "Bife de 3–4 cm em brasa forte ou chapa muito quente, 5 min de descanso. Prime rib: forno 120 °C até 52–54 °C e selagem no fim."
+    },
+    {
+      "id": "contrafile",
+      "animal": "boi",
+      "numero_no_mapa": 10,
+      "nome_br": "Contrafilé",
+      "apelidos_br": ["chorizo", "New York"],
+      "nome_us": "Strip loin / New York strip steak (com filé e osso: T-bone, porterhouse)",
+      "nomes_es": {
+        "espanha": { "nome": "Lomo bajo", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "New York", "equivalencia": "equivalente", "nota": "Nome americano é o usual no açougue mexicano." },
+        "argentina": { "nome": "Bife de chorizo / bife angosto", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Bife angosto / bife de chorizo", "equivalencia": "equivalente", "nota": "" }
+      },
+      "maciez": 4,
+      "gordura": "media",
+      "preparos": ["grelha", "bife", "frigideira", "forno"],
+      "sugestao": "Manter a capa e cortar alto (3 cm+); riscar a gordura antes. Peça inteira: 180 °C até 52 °C interno."
+    },
+    {
+      "id": "file-mignon",
+      "animal": "boi",
+      "numero_no_mapa": 11,
+      "nome_br": "Filé mignon",
+      "apelidos_br": ["filé"],
+      "nome_us": "Tenderloin (filet mignon; peça: whole tenderloin)",
+      "nomes_es": {
+        "espanha": { "nome": "Solomillo", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "Filete", "equivalencia": "equivalente", "nota": "" },
+        "argentina": { "nome": "Lomo", "equivalencia": "equivalente", "nota": "Atenção: 'lomo' aqui é o filé, não o lombo." },
+        "uruguai": { "nome": "Lomo", "equivalencia": "equivalente", "nota": "Atenção: 'lomo' aqui é o filé, não o lombo." }
+      },
+      "maciez": 5,
+      "gordura": "baixa",
+      "preparos": ["bife", "frigideira", "grelha", "forno"],
+      "sugestao": "Medalhões de 4 cm selados e finalizados no forno; inteiro a 200 °C até 50–52 °C interno."
+    },
+    {
+      "id": "ponta-de-agulha",
+      "animal": "boi",
+      "numero_no_mapa": 12,
+      "nome_br": "Ponta de agulha",
+      "apelidos_br": ["costela minga", "costela do traseiro"],
+      "nome_us": "Short plate (plate short ribs; desossada: navel)",
+      "nomes_es": {
+        "espanha": { "nome": "Falda (parte com costela)", "equivalencia": "aproximado", "nota": "A falda espanhola abrange toda a parede abdominal; verificar." },
+        "mexico": { "nome": "Costilla (parte baixa)", "equivalencia": "aproximado", "nota": "Sem nome de varejo padronizado; verificar. 'Falda' no México é o flank." },
+        "argentina": { "nome": "Falda", "equivalencia": "aproximado", "nota": "Parte ventral da costela; verificar o recorte." },
+        "uruguai": { "nome": "Falda", "equivalencia": "aproximado", "nota": "Verificar o recorte." }
+      },
+      "maciez": 2,
+      "gordura": "alta",
+      "preparos": ["grelha", "lento", "pressao", "caldo", "defumacao"],
+      "sugestao": "Costela minga no fogo de chão ou bafo, 4–5 h. A gordura entremeada é ótima para cozido e puchero."
+    },
+    {
+      "id": "diafragma",
+      "animal": "boi",
+      "numero_no_mapa": 13,
+      "nome_br": "Diafragma",
+      "apelidos_br": [],
+      "nome_us": "Outside skirt steak (skirt steak)",
+      "nomes_es": {
+        "espanha": { "nome": "Entraña", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "Arrachera (de diafragma)", "equivalencia": "equivalente", "nota": "A tradicional é o diafragma, mas no supermercado muita 'arrachera' é flap/inside skirt. Verificar." },
+        "argentina": { "nome": "Entraña", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Entraña", "equivalencia": "equivalente", "nota": "" }
+      },
+      "maciez": 3,
+      "gordura": "media",
+      "preparos": ["grelha", "frigideira", "bife"],
+      "sugestao": "Tirar a membrana; brasa fortíssima, 2–3 min por lado. Fatiar contra a fibra, na diagonal."
+    },
+    {
+      "id": "matambre",
+      "animal": "boi",
+      "numero_no_mapa": 14,
+      "nome_br": "Matambre",
+      "apelidos_br": [],
+      "nome_us": "Rose meat / cutaneous trunci (raro no varejo — verificar)",
+      "nomes_es": {
+        "espanha": { "nome": "Sem corte de varejo equivalente", "equivalencia": "aproximado", "nota": "Músculo fino sob o couro, sobre as costelas; raramente separado. Verificar." },
+        "mexico": { "nome": "Matambre (pouco comum)", "equivalencia": "aproximado", "nota": "Aparece em açougues de estilo argentino. Verificar." },
+        "argentina": { "nome": "Matambre", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Matambre", "equivalencia": "equivalente", "nota": "" }
+      },
+      "maciez": 2,
+      "gordura": "media",
+      "preparos": ["grelha", "lento", "forno"],
+      "sugestao": "Grelha em fogo baixo e longo, gordura para baixo, até amaciar; ou enrolado recheado (arrollado), cozido e assado."
+    },
+    {
+      "id": "fraldinha",
+      "animal": "boi",
+      "numero_no_mapa": 15,
+      "nome_br": "Fraldinha",
+      "apelidos_br": ["vazio (RS)"],
+      "nome_us": "Bottom sirloin flap (flap meat / sirloin flap)",
+      "nomes_es": {
+        "espanha": { "nome": "Vacío", "equivalencia": "aproximado", "nota": "Pode incluir a falda; verificar se é a parte grossa. Verificar também 'bavette'." },
+        "mexico": { "nome": "Arrachera (comercial)", "equivalencia": "aproximado", "nota": "Muita 'arrachera' de supermercado é este corte; a tradicional é o diafragma. Verificar." },
+        "argentina": { "nome": "Vacío", "equivalencia": "aproximado", "nota": "Vacío é peça maior (flap + flank + parede abdominal); a fraldinha é a parte mais grossa. Não confundir com entraña." },
+        "uruguai": { "nome": "Vacío", "equivalencia": "aproximado", "nota": "Vacío é peça maior; a fraldinha é a parte mais grossa." }
+      },
+      "maciez": 3,
+      "gordura": "media",
+      "preparos": ["grelha", "forno", "frigideira"],
+      "sugestao": "Inteira em fogo médio-alto, mal passada a ao ponto; fatiar contra a fibra. Aceita bem marinada."
+    },
+    {
+      "id": "fraldao",
+      "animal": "boi",
+      "numero_no_mapa": 16,
+      "nome_br": "Fraldão",
+      "apelidos_br": [],
+      "nome_us": "Flank steak",
+      "nomes_es": {
+        "espanha": { "nome": "Falda", "equivalencia": "aproximado", "nota": "A falda espanhola é mais ampla; verificar." },
+        "mexico": { "nome": "Falda", "equivalencia": "equivalente", "nota": "" },
+        "argentina": { "nome": "Parte do vacío", "equivalencia": "aproximado", "nota": "Raramente vendido separado; pedir a parte fina do vacío. Verificar." },
+        "uruguai": { "nome": "Parte do vacío", "equivalencia": "aproximado", "nota": "Raramente vendido separado. Verificar." }
+      },
+      "maciez": 3,
+      "gordura": "baixa",
+      "preparos": ["grelha", "frigideira", "caldo", "lento"],
+      "sugestao": "Marinar e grelhar rápido em fogo alto, fatiar fino contra a fibra; ou cozinhar e desfiar (falda deshebrada)."
+    },
+    {
+      "id": "picanha",
+      "animal": "boi",
+      "numero_no_mapa": 17,
+      "nome_br": "Picanha",
+      "apelidos_br": [],
+      "nome_us": "Top sirloin cap / coulotte (picanha)",
+      "nomes_es": {
+        "espanha": { "nome": "Picaña / tapilla", "equivalencia": "aproximado", "nota": "'Tapilla' é o nome tradicional (verificar); confirmar se mantêm a capa de gordura." },
+        "mexico": { "nome": "Picaña", "equivalencia": "equivalente", "nota": "Comum em cortes finos e churrascarias." },
+        "argentina": { "nome": "Tapa de cuadril", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Picaña / tapa de cuadril", "equivalencia": "equivalente", "nota": "" }
+      },
+      "maciez": 4,
+      "gordura": "alta",
+      "preparos": ["grelha", "forno", "bife"],
+      "sugestao": "Bifes de dois dedos no espeto com sal grosso, ou inteira em fogo indireto até 52–54 °C. Fatiar contra a fibra."
+    },
+    {
+      "id": "alcatra",
+      "animal": "boi",
+      "numero_no_mapa": 18,
+      "nome_br": "Alcatra",
+      "apelidos_br": ["miolo da alcatra", "baby beef (recorte)", "bombom (recorte)"],
+      "nome_us": "Top sirloin (top sirloin butt / top sirloin steak)",
+      "nomes_es": {
+        "espanha": { "nome": "Cadera", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "Aguayón", "equivalencia": "aproximado", "nota": "O recorte do aguayón varia; verificar." },
+        "argentina": { "nome": "Corazón de cuadril", "equivalencia": "aproximado", "nota": "O cuadril inteiro inclui picanha e maminha; pedir 'corazón de cuadril' para o miolo." },
+        "uruguai": { "nome": "Corazón de cuadril", "equivalencia": "aproximado", "nota": "O cuadril inteiro inclui picanha e maminha." }
+      },
+      "maciez": 4,
+      "gordura": "baixa",
+      "preparos": ["grelha", "bife", "frigideira", "forno"],
+      "sugestao": "Miolo em bifes altos ou peça na grelha; baby beef e bombom são as partes mais macias. Pouca gordura: até ao ponto."
+    },
+    {
+      "id": "maminha",
+      "animal": "boi",
+      "numero_no_mapa": 19,
+      "nome_br": "Maminha",
+      "apelidos_br": ["maminha da alcatra"],
+      "nome_us": "Tri-tip",
+      "nomes_es": {
+        "espanha": { "nome": "Rabillo de cadera", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "Tri-tip", "equivalencia": "equivalente", "nota": "Nome em espanhol varia por região; verificar." },
+        "argentina": { "nome": "Colita de cuadril", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Colita de cuadril", "equivalencia": "equivalente", "nota": "" }
+      },
+      "maciez": 4,
+      "gordura": "media",
+      "preparos": ["grelha", "forno", "defumacao"],
+      "sugestao": "Inteira em fogo indireto até 54 °C interno. A fibra muda de direção no meio: fatiar em duas partes."
+    },
+    {
+      "id": "patinho",
+      "animal": "boi",
+      "numero_no_mapa": 20,
+      "nome_br": "Patinho",
+      "apelidos_br": [],
+      "nome_us": "Knuckle / sirloin tip (round tip)",
+      "nomes_es": {
+        "espanha": { "nome": "Babilla", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "Pulpa bola", "equivalencia": "equivalente", "nota": "" },
+        "argentina": { "nome": "Bola de lomo", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Bola de lomo", "equivalencia": "equivalente", "nota": "" }
+      },
+      "maciez": 3,
+      "gordura": "baixa",
+      "preparos": ["moido", "bife", "frigideira", "lento"],
+      "sugestao": "Moído magro (hambúrguer, quibe cru), bife fino e milanesa. Seca rápido: não passar do ponto."
+    },
+    {
+      "id": "coxao-mole",
+      "animal": "boi",
+      "numero_no_mapa": 21,
+      "nome_br": "Coxão mole",
+      "apelidos_br": ["chã de dentro", "chã", "polpa"],
+      "nome_us": "Top round (inside round; London broil)",
+      "nomes_es": {
+        "espanha": { "nome": "Tapa", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "Pulpa (verificar: negra/blanca)", "equivalencia": "aproximado", "nota": "A nomenclatura das 'pulpas' varia por região; pedir 'top round' e verificar." },
+        "argentina": { "nome": "Nalga", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Nalga", "equivalencia": "equivalente", "nota": "" }
+      },
+      "maciez": 3,
+      "gordura": "baixa",
+      "preparos": ["bife", "frigideira", "moido", "lento", "forno"],
+      "sugestao": "Milanesa, rolê e escalope; peça inteira para rosbife fatiado fino."
+    },
+    {
+      "id": "coxao-duro",
+      "animal": "boi",
+      "numero_no_mapa": 22,
+      "nome_br": "Coxão duro",
+      "apelidos_br": ["chã de fora"],
+      "nome_us": "Bottom round (outside round / bottom round flat)",
+      "nomes_es": {
+        "espanha": { "nome": "Contra / contratapa", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "Pulpa (verificar: negra/blanca)", "equivalencia": "aproximado", "nota": "A nomenclatura das 'pulpas' varia por região; pedir 'bottom round' e verificar." },
+        "argentina": { "nome": "Cuadrada", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Cuadrada", "equivalencia": "aproximado", "nota": "Verificar o nome local." }
+      },
+      "maciez": 2,
+      "gordura": "baixa",
+      "preparos": ["lento", "pressao", "moido", "forno"],
+      "sugestao": "Carne de panela, assado de panela e picadinho; fibra longa pede cozimento úmido e longo."
+    },
+    {
+      "id": "lagarto",
+      "animal": "boi",
+      "numero_no_mapa": 23,
+      "nome_br": "Lagarto",
+      "apelidos_br": ["lagarto redondo", "tatu"],
+      "nome_us": "Eye of round",
+      "nomes_es": {
+        "espanha": { "nome": "Redondo", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "Cuete", "equivalencia": "equivalente", "nota": "" },
+        "argentina": { "nome": "Peceto", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Peceto", "equivalencia": "equivalente", "nota": "" }
+      },
+      "maciez": 2,
+      "gordura": "baixa",
+      "preparos": ["forno", "lento", "pressao"],
+      "sugestao": "Rosbife ou assado recheado; cru, fatiado bem fino, vira carpaccio. Lagarto ao molho: ~1 h na pressão."
+    },
+    {
+      "id": "musculo-traseiro",
+      "animal": "boi",
+      "numero_no_mapa": 24,
+      "nome_br": "Músculo traseiro",
+      "apelidos_br": ["ossobuco (fatia com osso)"],
+      "nome_us": "Hind shank (shank cross cut / osso buco)",
+      "nomes_es": {
+        "espanha": { "nome": "Jarrete", "equivalencia": "equivalente", "nota": "'Morcillo' às vezes é usado para os dois; verificar." },
+        "mexico": { "nome": "Chambarete", "equivalencia": "equivalente", "nota": "Geralmente sem distinção entre dianteiro e traseiro." },
+        "argentina": { "nome": "Garrón / osobuco", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Garrón / osobuco", "equivalencia": "equivalente", "nota": "" }
+      },
+      "maciez": 1,
+      "gordura": "baixa",
+      "preparos": ["pressao", "lento", "caldo"],
+      "sugestao": "Como o dianteiro, um pouco mais carnudo: ossobuco braseado, sopa e caldo."
+    },
+    {
+      "id": "rabo",
+      "animal": "boi",
+      "numero_no_mapa": 25,
+      "nome_br": "Rabo",
+      "apelidos_br": ["rabada"],
+      "nome_us": "Oxtail",
+      "nomes_es": {
+        "espanha": { "nome": "Rabo", "equivalencia": "equivalente", "nota": "" },
+        "mexico": { "nome": "Cola de res", "equivalencia": "equivalente", "nota": "" },
+        "argentina": { "nome": "Rabo", "equivalencia": "equivalente", "nota": "" },
+        "uruguai": { "nome": "Rabo", "equivalencia": "equivalente", "nota": "" }
+      },
+      "maciez": 2,
+      "gordura": "alta",
+      "preparos": ["pressao", "lento", "caldo"],
+      "sugestao": "Dourar e cozinhar 3–4 h ou 50–60 min na pressão; desengordurar de um dia para o outro."
+    }
+  ]
+}

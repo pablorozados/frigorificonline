@@ -1,0 +1,37 @@
+// Ao mudar qualquer arquivo do site, troque a versão para forçar a atualização do cache.
+const VERSAO = 'frigorifico-v1';
+
+const ESSENCIAIS = [
+  './', 'index.html', 'style.css', 'app.js', 'manifest.json', 'data/boi.json',
+  'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
+];
+// Animais futuros: guardados se existirem, ignorados se ainda não existirem.
+const OPCIONAIS = ['data/porco.json', 'data/frango.json', 'data/cordeiro.json'];
+
+self.addEventListener('install', (e) => {
+  e.waitUntil(caches.open(VERSAO).then(async (cache) => {
+    await cache.addAll(ESSENCIAIS);
+    await Promise.all(OPCIONAIS.map((u) => cache.add(u).catch(() => {})));
+  }).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil(caches.keys()
+    .then((nomes) => Promise.all(nomes.filter((n) => n !== VERSAO).map((n) => caches.delete(n))))
+    .then(() => self.clients.claim()));
+});
+
+// Responde do cache na hora (rápido e offline) e atualiza o cache pela rede em segundo plano.
+self.addEventListener('fetch', (e) => {
+  const req = e.request;
+  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  e.respondWith(caches.open(VERSAO).then(async (cache) => {
+    const salvo = await cache.match(req, { ignoreSearch: true });
+    const rede = fetch(req).then((res) => {
+      if (res.ok) cache.put(req, res.clone());
+      return res;
+    }).catch(() => salvo || Response.error());
+    if (salvo) { e.waitUntil(rede); return salvo; }
+    return rede;
+  }));
+});

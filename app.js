@@ -1,0 +1,400 @@
+'use strict';
+
+// Para adicionar um animal: crie data/<id>.json no mesmo formato de data/boi.json.
+// Enquanto o arquivo não existir, o botão aparece como "em breve".
+const ANIMAIS = [
+  { id: 'boi', nome: 'Boi', arquivo: 'data/boi.json' },
+  { id: 'porco', nome: 'Porco', arquivo: 'data/porco.json' },
+  { id: 'frango', nome: 'Frango', arquivo: 'data/frango.json' },
+  { id: 'cordeiro', nome: 'Cordeiro', arquivo: 'data/cordeiro.json' },
+];
+
+const PAISES = [
+  { id: 'brasil', nome: 'Brasil' },
+  { id: 'eua', nome: 'EUA' },
+  { id: 'espanha', nome: 'Espanha' },
+  { id: 'mexico', nome: 'México' },
+  { id: 'argentina', nome: 'Argentina' },
+  { id: 'uruguai', nome: 'Uruguai' },
+];
+
+const PREPAROS = {
+  grelha: 'Grelha/churrasco',
+  frigideira: 'Frigideira/chapa',
+  forno: 'Forno',
+  pressao: 'Panela de pressão',
+  lento: 'Cozimento lento/ensopado',
+  defumacao: 'Defumação',
+  bife: 'Bife/grelhado rápido',
+  moido: 'Moído',
+  caldo: 'Caldo/fervura',
+};
+const GORDURAS = { baixa: 'Baixa', media: 'Média', alta: 'Alta' };
+
+const $ = (s) => document.querySelector(s);
+const el = {
+  voltar: $('#voltar'), pais: $('#pais'),
+  home: $('#home'), animais: $('#animais'),
+  animal: $('#animal'), busca: $('#busca'), contagem: $('#contagem'),
+  filtros: $('#filtros'), filtrosAtivos: $('#filtros-ativos'), limpar: $('#limpar'),
+  mapa: $('#mapa'), lista: $('#lista'), vazio: $('#vazio'),
+  ficha: $('#ficha'), fichaConteudo: $('#ficha-conteudo'),
+};
+
+const estado = {
+  pais: lerPais(),
+  animal: null,
+  dados: null,
+  busca: '',
+  vista: 'mapa',
+  filtros: { maciez: new Set(), gordura: new Set(), preparo: new Set() },
+  navInterna: false, // a ficha foi aberta por toque (dá para usar history.back ao fechar)
+};
+const carregados = {};
+
+// Preferência de país é só conveniência; os dados vêm sempre do JSON.
+function lerPais() {
+  try {
+    const p = localStorage.getItem('pais');
+    return PAISES.some((x) => x.id === p) ? p : 'brasil';
+  } catch { return 'brasil'; }
+}
+function salvarPais(p) { try { localStorage.setItem('pais', p); } catch {} }
+
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+
+// Sem acentos, minúsculo, só letras/números: "Entraña" -> "entrana"
+const normalizar = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '')
+  .toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+const nomePais = (id) => (PAISES.find((p) => p.id === id) || {}).nome || id;
+
+function nomeLocal(c, pais) {
+  if (pais === 'brasil') return c.nome_br;
+  if (pais === 'eua') return c.nome_us;
+  return c.nomes_es?.[pais]?.nome;
+}
+
+async function carregar(id) {
+  if (carregados[id]) return carregados[id];
+  const a = ANIMAIS.find((x) => x.id === id);
+  const r = await fetch(a.arquivo);
+  if (!r.ok) throw new Error(r.status);
+  const dados = await r.json();
+  dados.cortes.sort((x, y) => x.numero_no_mapa - y.numero_no_mapa);
+  dados.cortes.forEach(prepararBusca);
+  return (carregados[id] = dados);
+}
+
+// Todos os nomes do corte, em todos os países, viram termos de busca.
+function prepararBusca(c) {
+  c._termos = [
+    { texto: c.nome_br, pais: 'brasil' },
+    ...(c.apelidos_br || []).map((t) => ({ texto: t, pais: 'brasil' })),
+    { texto: c.nome_us, pais: 'eua' },
+    ...Object.entries(c.nomes_es || {}).map(([p, v]) => ({ texto: v.nome, pais: p })),
+  ].filter((t) => t.texto).map((t) => ({ ...t, n: normalizar(t.texto) }));
+  c._tudo = c._termos.map((t) => t.n).join(' | ');
+}
+
+// Retorna { ok, termo }: termo é o nome que casou com a busca (para mostrar "achado como").
+function achar(c, q) {
+  if (!q) return { ok: true };
+  if (/^\d+$/.test(q)) return { ok: c.numero_no_mapa === Number(q) };
+  const tokens = q.split(' ');
+  if (!tokens.every((t) => c._tudo.includes(t))) return { ok: false };
+  const termo = c._termos.find((t) => tokens.every((k) => t.n.includes(k)))
+    || c._termos.find((t) => t.n.includes(tokens[0]));
+  return { ok: true, termo };
+}
+
+function passaFiltros(c) {
+  const f = estado.filtros;
+  if (f.maciez.size && !f.maciez.has(c.maciez)) return false;
+  if (f.gordura.size && !f.gordura.has(c.gordura)) return false;
+  if (f.preparo.size && !c.preparos.some((p) => f.preparo.has(p))) return false;
+  return true;
+}
+
+function resultados() {
+  const q = normalizar(estado.busca);
+  return estado.dados.cortes
+    .map((c) => ({ c, ...achar(c, q) }))
+    .filter((r) => r.ok && passaFiltros(r.c));
+}
+
+/* ---------- Pedaços de HTML ---------- */
+
+function pontos(n) {
+  let s = '';
+  for (let i = 1; i <= 5; i++) s += i <= n ? '●' : '<span class="off">●</span>';
+  return `<span class="pontos" aria-label="maciez ${n} de 5">${s}</span>`;
+}
+
+const selo = (eq) => eq === 'equivalente'
+  ? '<span class="selo equivalente">= equivalente</span>'
+  : '<span class="selo aproximado">≈ aproximado</span>';
+
+function itemHTML(c, termo) {
+  let linha = '';
+  if (estado.pais === 'brasil') {
+    if (c.apelidos_br?.length) linha = `<span class="sub">${esc(c.apelidos_br.join(', '))}</span>`;
+  } else {
+    const e = c.nomes_es?.[estado.pais];
+    const aprox = e?.equivalencia === 'aproximado' ? ' <em class="aprox">≈ aprox.</em>' : '';
+    linha = `<span class="local">${esc(nomeLocal(c, estado.pais) || '—')}${aprox}</span>`;
+  }
+  const achado = termo && termo.texto !== c.nome_br
+    ? `<span class="achado">achado como “${esc(termo.texto)}” · ${nomePais(termo.pais)}</span>` : '';
+  return `<li><button type="button" class="corte" data-id="${c.id}">
+    <span class="num">${c.numero_no_mapa}</span>
+    <span class="nomes"><strong>${esc(c.nome_br)}</strong>${linha}${achado}</span>
+    <span class="meta">${pontos(c.maciez)}<span>gord. ${GORDURAS[c.gordura] || c.gordura}</span></span>
+  </button></li>`;
+}
+
+function linhaPais(c, p) {
+  let nome, extra = '';
+  if (p.id === 'brasil') {
+    nome = c.nome_br;
+    if (c.apelidos_br?.length) extra = `<span class="nota">Também: ${esc(c.apelidos_br.join(', '))}</span>`;
+  } else if (p.id === 'eua') {
+    nome = c.nome_us;
+  } else {
+    const e = c.nomes_es?.[p.id];
+    nome = e?.nome;
+    if (e) extra = selo(e.equivalencia) + (e.nota ? `<span class="nota">${esc(e.nota)}</span>` : '');
+  }
+  return `<div class="pais-linha${p.id === estado.pais ? ' atual' : ''}">
+    <dt>${p.nome}</dt><dd><strong>${esc(nome || '—')}</strong>${extra}</dd></div>`;
+}
+
+function fichaHTML(c) {
+  const p = estado.pais;
+  const e = c.nomes_es?.[p];
+  return `
+    <div class="ficha-topo">
+      <span class="num">${c.numero_no_mapa}</span>
+      <h2>${esc(c.nome_br)}</h2>
+      <button type="button" class="fechar" data-fechar aria-label="Fechar">✕</button>
+    </div>
+    <button type="button" class="destaque" data-gigante>
+      <span class="rotulo">Peça assim — ${nomePais(p)}:</span>
+      <span class="grande">${esc(nomeLocal(c, p) || '—')}</span>
+      ${e ? selo(e.equivalencia) : ''}
+      <span class="dica">toque para ampliar e mostrar ao açougueiro</span>
+    </button>
+    <dl class="paises">${PAISES.map((pp) => linhaPais(c, pp)).join('')}</dl>
+    <div class="atributos">
+      <div><h3>Maciez</h3>${pontos(c.maciez)} ${c.maciez}/5</div>
+      <div><h3>Gordura</h3>${GORDURAS[c.gordura] || c.gordura}</div>
+    </div>
+    <h3>Preparo</h3>
+    <ul class="tags">${c.preparos.map((x) => `<li>${PREPAROS[x] || esc(x)}</li>`).join('')}</ul>
+    <h3>Sugestão</h3>
+    <p class="sugestao">${esc(c.sugestao)}</p>`;
+}
+
+function centro(pontosStr) {
+  const pts = pontosStr.trim().split(/\s+/).map((p) => p.split(',').map(Number));
+  const x = pts.reduce((s, p) => s + p[0], 0) / pts.length;
+  const y = pts.reduce((s, p) => s + p[1], 0) / pts.length;
+  return [Math.round(x), Math.round(y)];
+}
+
+function mapaHTML(d) {
+  const m = d.mapa;
+  if (!m) return '';
+  const porNumero = Object.fromEntries(d.cortes.map((c) => [c.numero_no_mapa, c]));
+  let s = `<svg viewBox="${m.viewBox}" role="img" aria-label="Mapa de cortes: ${esc(d.nome)}">`;
+  s += m.silhueta.map((p) => `<polygon class="silhueta" points="${p}"/>`).join('');
+  for (const r of m.regioes) {
+    const c = porNumero[r.numero];
+    if (!c) continue;
+    const [x, y] = r.rotulo || centro(r.pontos);
+    s += `<g class="regiao m${c.maciez}" data-id="${c.id}" tabindex="0" role="button" aria-label="${r.numero}. ${esc(c.nome_br)}">
+      <polygon points="${r.pontos}"/><text x="${x}" y="${y}">${r.numero}</text></g>`;
+  }
+  return s + '</svg><figcaption>Toque numa região · cor mais escura = mais macio</figcaption>';
+}
+
+/* ---------- Telas ---------- */
+
+function mostrarTela(qual) {
+  el.home.hidden = qual !== 'home';
+  el.animal.hidden = qual !== 'animal';
+  el.voltar.hidden = qual === 'home';
+}
+
+function montarHome() {
+  el.animais.innerHTML = ANIMAIS.map((a) =>
+    `<button type="button" class="animal" data-animal="${a.id}" disabled>${a.nome}<small>…</small></button>`).join('');
+  for (const a of ANIMAIS) {
+    const b = el.animais.querySelector(`[data-animal="${a.id}"]`);
+    carregar(a.id)
+      .then((d) => { b.disabled = false; b.querySelector('small').textContent = `${d.cortes.length} cortes`; })
+      .catch(() => { b.querySelector('small').textContent = 'em breve'; });
+  }
+}
+
+function montarAnimal() {
+  const d = estado.dados;
+  estado.busca = '';
+  el.busca.value = '';
+  Object.values(estado.filtros).forEach((f) => f.clear());
+
+  // Só oferece filtros que existem nos dados deste animal.
+  const preparos = Object.keys(PREPAROS).filter((p) => d.cortes.some((c) => c.preparos.includes(p)));
+  const opcoes = {
+    maciez: [1, 2, 3, 4, 5].map((n) => [n, String(n)]),
+    gordura: Object.entries(GORDURAS),
+    preparo: preparos.map((p) => [p, PREPAROS[p]]),
+  };
+  for (const [grupo, lista] of Object.entries(opcoes)) {
+    el.filtros.querySelector(`[data-filtro="${grupo}"]`).innerHTML = lista
+      .map(([v, rot]) => `<button type="button" data-valor="${v}" aria-pressed="false">${esc(rot)}</button>`).join('');
+  }
+  el.mapa.innerHTML = mapaHTML(d);
+  renderAnimal();
+}
+
+function renderAnimal() {
+  const res = resultados();
+  const ids = new Set(res.map((r) => r.c.id));
+
+  el.mapa.hidden = estado.vista !== 'mapa' || !!estado.busca || !estado.dados.mapa;
+  el.mapa.querySelectorAll('[data-id]').forEach((g) => g.classList.toggle('apagado', !ids.has(g.dataset.id)));
+
+  el.lista.className = estado.vista === 'grade' ? 'lista grade' : 'lista';
+  el.lista.innerHTML = res.map((r) => itemHTML(r.c, r.termo)).join('');
+  el.vazio.hidden = res.length > 0;
+  el.contagem.textContent = `${res.length} de ${estado.dados.cortes.length} cortes`;
+
+  document.querySelectorAll('[data-vista]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.vista === estado.vista));
+  const n = Object.values(estado.filtros).reduce((s, f) => s + f.size, 0);
+  el.filtrosAtivos.textContent = n ? `(${n})` : '';
+}
+
+function mostrarFicha(id) {
+  const c = estado.dados.cortes.find((x) => x.id === id);
+  if (!c) return;
+  el.fichaConteudo.innerHTML = fichaHTML(c);
+  if (!el.ficha.open) el.ficha.showModal();
+  el.ficha.scrollTop = 0;
+}
+
+/* ---------- Rotas: #/boi  e  #/boi/fraldinha ---------- */
+
+async function rota() {
+  const [, animal, corte] = location.hash.split('/');
+  if (!animal) {
+    if (el.ficha.open) el.ficha.close();
+    estado.animal = null;
+    mostrarTela('home');
+    return;
+  }
+  if (estado.animal !== animal) {
+    try {
+      estado.dados = await carregar(animal);
+    } catch {
+      location.hash = '#/';
+      return;
+    }
+    estado.animal = animal;
+    montarAnimal();
+  }
+  mostrarTela('animal');
+  if (corte) {
+    mostrarFicha(corte);
+  } else {
+    estado.navInterna = false;
+    if (el.ficha.open) el.ficha.close();
+  }
+}
+
+function abrirCorte(id) {
+  estado.navInterna = true;
+  location.hash = `#/${estado.animal}/${id}`;
+}
+
+/* ---------- Eventos ---------- */
+
+el.pais.innerHTML = PAISES.map((p) => `<option value="${p.id}">${p.nome}</option>`).join('');
+el.pais.value = estado.pais;
+el.pais.addEventListener('change', () => {
+  estado.pais = el.pais.value;
+  salvarPais(estado.pais);
+  if (estado.dados && !el.animal.hidden) renderAnimal();
+  const corte = location.hash.split('/')[2];
+  if (el.ficha.open && corte) mostrarFicha(corte);
+});
+
+el.voltar.addEventListener('click', () => { location.hash = '#/'; });
+
+el.animais.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-animal]');
+  if (b && !b.disabled) location.hash = `#/${b.dataset.animal}`;
+});
+
+el.busca.addEventListener('input', () => { estado.busca = el.busca.value; renderAnimal(); });
+el.busca.addEventListener('keydown', (e) => {
+  if (e.key !== 'Enter') return;
+  el.busca.blur();
+  const res = resultados();
+  if (res.length === 1) abrirCorte(res[0].c.id);
+});
+
+document.querySelector('.alternar').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-vista]');
+  if (b) { estado.vista = b.dataset.vista; renderAnimal(); }
+});
+
+el.filtros.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-valor]');
+  if (!b) return;
+  const grupo = b.parentElement.dataset.filtro;
+  const v = grupo === 'maciez' ? Number(b.dataset.valor) : b.dataset.valor;
+  const f = estado.filtros[grupo];
+  f.has(v) ? f.delete(v) : f.add(v);
+  b.setAttribute('aria-pressed', f.has(v));
+  renderAnimal();
+});
+
+el.limpar.addEventListener('click', () => {
+  Object.values(estado.filtros).forEach((f) => f.clear());
+  el.filtros.querySelectorAll('[data-valor]').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+  renderAnimal();
+});
+
+const aoTocarCorte = (e) => {
+  const alvo = e.target.closest('[data-id]');
+  if (alvo) abrirCorte(alvo.dataset.id);
+};
+el.lista.addEventListener('click', aoTocarCorte);
+el.mapa.addEventListener('click', aoTocarCorte);
+el.mapa.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); aoTocarCorte(e); } });
+
+el.ficha.addEventListener('click', (e) => {
+  if (e.target === el.ficha || e.target.closest('[data-fechar]')) el.ficha.close();
+  const g = e.target.closest('[data-gigante]');
+  if (g) g.classList.toggle('gigante');
+});
+
+// Ao fechar a ficha (X, fundo, Esc), tira o corte da URL.
+el.ficha.addEventListener('close', () => {
+  if (!location.hash.split('/')[2]) return;
+  if (estado.navInterna) {
+    history.back();
+  } else {
+    history.replaceState(null, '', `#/${estado.animal}`);
+  }
+});
+
+window.addEventListener('hashchange', rota);
+
+montarHome();
+rota();
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}

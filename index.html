@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frigorífico Online</title>
+<meta name="description" content="Um corte, vários países: como pedir cada corte no Brasil, EUA, Espanha, México, Argentina e Uruguai.">
+<meta name="theme-color" content="#9b3a26">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <button id="voltar" class="btn-voltar" type="button" aria-label="Voltar para animais" hidden>‹</button>
+  <h1><a href="#/">Frigorífico Online</a></h1>
+  <label class="pais">Estou comprando em:
+    <select id="pais"></select>
+  </label>
+</header>
+
+<main>
+  <section id="home" class="tela">
+    <p class="lema">Um corte, vários países.</p>
+    <div id="animais" class="animais"></div>
+  </section>
+
+  <section id="animal" class="tela" hidden>
+    <input id="busca" class="busca" type="search" placeholder="Buscar: fraldinha, arrachera, skirt, entraña…"
+           autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
+
+    <div class="barra">
+      <div class="alternar" role="group" aria-label="Visualização">
+        <button type="button" data-vista="mapa" aria-pressed="true">Mapa</button>
+        <button type="button" data-vista="grade" aria-pressed="false">Grade</button>
+      </div>
+      <span id="contagem" class="contagem"></span>
+    </div>
+
+    <details id="filtros" class="filtros">
+      <summary>Filtros <span id="filtros-ativos"></span></summary>
+      <h3>Maciez</h3><div class="chips" data-filtro="maciez"></div>
+      <h3>Gordura</h3><div class="chips" data-filtro="gordura"></div>
+      <h3>Preparo</h3><div class="chips" data-filtro="preparo"></div>
+      <button id="limpar" class="limpar" type="button">Limpar filtros</button>
+    </details>
+
+    <figure id="mapa" class="mapa"></figure>
+    <ol id="lista" class="lista"></ol>
+    <p id="vazio" class="vazio" hidden>Nenhum corte encontrado.</p>
+  </section>
+</main>
+
+<dialog id="ficha" class="ficha"><div id="ficha-conteudo"></div></dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
