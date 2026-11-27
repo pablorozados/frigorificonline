@@ -84,23 +84,27 @@ main { max-width: 760px; margin: 0 auto; padding: .75rem .75rem 3rem; }
 .mapa { margin: 0 0 .75rem; background: var(--papel); border: 1px solid var(--linha); border-radius: 12px; padding: .4rem; }
 .mapa svg { display: block; width: 100%; height: auto; }
 .mapa figcaption { font-size: .8rem; color: var(--suave); text-align: center; padding: .2rem 0; }
-.silhueta { fill: #d8cbbd; }
+.corpo { fill: #e6dccf; }
+.fundo { fill: #c9b8a6; }
+.casco, .detalhe { fill: #4a372d; }
+.orelha { fill: #d8c7b5; stroke: #4a372d; stroke-width: 2; }
+.contorno { fill: none; stroke: #4a372d; stroke-width: 2.5; stroke-linejoin: round; pointer-events: none; }
 .regiao { cursor: pointer; outline: none; }
-.regiao polygon { stroke: var(--papel); stroke-width: 1.2; stroke-linejoin: round; transition: opacity .15s; }
+.regiao .forma { stroke: #fff; stroke-width: 1.6; stroke-linejoin: round; transition: opacity .15s; }
 .regiao text {
-  font-size: 11px; font-weight: 800; text-anchor: middle; dominant-baseline: central;
+  font-size: 15px; font-weight: 800; text-anchor: middle; dominant-baseline: central;
   pointer-events: none; fill: var(--texto);
+  paint-order: stroke; stroke: rgba(255, 255, 255, .85); stroke-width: 3px;
 }
 /* Cor da região = maciez (mais escuro, mais macio) */
-.m1 polygon { fill: #f1dcd2; }
-.m2 polygon { fill: #e6bfae; }
-.m3 polygon { fill: #d79b85; }
-.m4 polygon { fill: #c4735b; }
-.m5 polygon { fill: #a84e36; }
-.m4 text, .m5 text { fill: #fff; }
-.regiao:hover polygon, .regiao:focus polygon { fill: var(--tijolo-esc); }
-.regiao:hover text, .regiao:focus text { fill: #fff; }
-.regiao.apagado { opacity: .22; }
+.m1 .forma { fill: #f3e4d8; }
+.m2 .forma { fill: #e8c7b2; }
+.m3 .forma { fill: #dba28a; }
+.m4 .forma { fill: #c97b61; }
+.m5 .forma { fill: #a9503a; }
+.regiao:hover .forma, .regiao:focus .forma { fill: var(--tijolo-esc); }
+.regiao:hover text, .regiao:focus text { fill: #fff; stroke: rgba(0, 0, 0, .35); }
+.regiao.apagado { opacity: .25; }
 
 /* Lista / grade */
 .lista { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }

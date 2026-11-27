@@ -202,20 +202,32 @@ function centro(pontosStr) {
   return [Math.round(x), Math.round(y)];
 }
 
+// Mapa: "contorno" é o desenho do animal; as regiões (polígonos retos) são recortadas
+// por ele, então não precisam seguir a borda. "recortar": false = fica fora do corpo (ex.: rabo).
 function mapaHTML(d) {
   const m = d.mapa;
   if (!m) return '';
   const porNumero = Object.fromEntries(d.cortes.map((c) => [c.numero_no_mapa, c]));
-  let s = `<svg viewBox="${m.viewBox}" role="img" aria-label="Mapa de cortes: ${esc(d.nome)}">`;
-  s += m.silhueta.map((p) => `<polygon class="silhueta" points="${p}"/>`).join('');
-  for (const r of m.regioes) {
+  const clip = `contorno-${d.animal}`;
+  const enfeites = (lista) => (lista || []).map((p) => `<path class="${p.classe || 'fundo'}" d="${p.d}"/>`).join('');
+  const regiao = (r) => {
     const c = porNumero[r.numero];
-    if (!c) continue;
+    if (!c) return '';
     const [x, y] = r.rotulo || centro(r.pontos);
-    s += `<g class="regiao m${c.maciez}" data-id="${c.id}" tabindex="0" role="button" aria-label="${r.numero}. ${esc(c.nome_br)}">
-      <polygon points="${r.pontos}"/><text x="${x}" y="${y}">${r.numero}</text></g>`;
-  }
-  return s + '</svg><figcaption>Toque numa região · cor mais escura = mais macio</figcaption>';
+    const forma = r.d ? `<path class="forma" d="${r.d}"/>` : `<polygon class="forma" points="${r.pontos}"/>`;
+    return `<g class="regiao m${c.maciez}" data-id="${c.id}" tabindex="0" role="button" aria-label="${r.numero}. ${esc(c.nome_br)}">
+      ${forma}<text x="${x}" y="${y}">${r.numero}</text></g>`;
+  };
+  const soltas = m.regioes.filter((r) => r.recortar === false).map(regiao).join('');
+  const internas = m.regioes.filter((r) => r.recortar !== false).map(regiao).join('');
+  return `<svg viewBox="${m.viewBox}" role="img" aria-label="Mapa de cortes: ${esc(d.nome)}">
+    <defs><clipPath id="${clip}"><path d="${m.contorno}"/></clipPath></defs>
+    ${enfeites(m.atras)}${soltas}
+    <path class="corpo" d="${m.contorno}"/>
+    <g clip-path="url(#${clip})">${internas}</g>
+    <path class="contorno" d="${m.contorno}"/>
+    ${enfeites(m.frente)}
+  </svg><figcaption>Toque numa região · cor mais escura = mais macio</figcaption>`;
 }
 
 /* ---------- Telas ---------- */
