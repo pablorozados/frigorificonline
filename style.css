@@ -81,7 +81,7 @@ main { max-width: 760px; margin: 0 auto; padding: .75rem .75rem 3rem; }
 .limpar { margin-top: .9rem; min-height: 40px; background: none; border: 0; color: var(--tijolo); font-weight: 700; padding: 0; text-decoration: underline; }
 
 /* Mapa */
-.mapa { margin: 0 0 .75rem; background: var(--papel); border: 1px solid var(--linha); border-radius: 12px; padding: .4rem; }
+.mapa { margin: 0 0 .75rem; background: var(--fundo); border: 1px solid var(--linha); border-radius: 12px; padding: .4rem; }
 .mapa svg { display: block; width: 100%; height: auto; }
 .mapa figcaption { font-size: .8rem; color: var(--suave); text-align: center; padding: .2rem 0; }
 .corpo { fill: #e6dccf; }
@@ -89,22 +89,23 @@ main { max-width: 760px; margin: 0 auto; padding: .75rem .75rem 3rem; }
 .casco, .detalhe { fill: #4a372d; }
 .orelha { fill: #d8c7b5; stroke: #4a372d; stroke-width: 2; }
 .contorno { fill: none; stroke: #4a372d; stroke-width: 2.5; stroke-linejoin: round; pointer-events: none; }
+.enfeite { fill: #3f1510; stroke: #3f1510; stroke-width: 3; stroke-linejoin: round; }
 .regiao { cursor: pointer; outline: none; }
-.regiao .forma { stroke: #fff; stroke-width: 1.6; stroke-linejoin: round; transition: opacity .15s; }
+.regiao .forma { stroke-width: 3; stroke-linejoin: round; transition: opacity .15s, fill .15s; }
+.regiao.sobreposta .forma { stroke: var(--fundo); stroke-width: 5; }
 .regiao text {
-  font-size: 15px; font-weight: 800; text-anchor: middle; dominant-baseline: central;
-  pointer-events: none; fill: var(--texto);
-  paint-order: stroke; stroke: rgba(255, 255, 255, .85); stroke-width: 3px;
+  font-size: 40px; font-weight: 800; text-anchor: middle; dominant-baseline: central;
+  pointer-events: none; fill: #fff;
+  paint-order: stroke; stroke: rgba(40, 10, 5, .55); stroke-width: 7px;
 }
-/* Cor da região = maciez (mais escuro, mais macio) */
-.m1 .forma { fill: #f3e4d8; }
-.m2 .forma { fill: #e8c7b2; }
-.m3 .forma { fill: #dba28a; }
-.m4 .forma { fill: #c97b61; }
-.m5 .forma { fill: #a9503a; }
-.regiao:hover .forma, .regiao:focus .forma { fill: var(--tijolo-esc); }
-.regiao:hover text, .regiao:focus text { fill: #fff; stroke: rgba(0, 0, 0, .35); }
-.regiao.apagado { opacity: .25; }
+/* Cor da região = maciez (mais escuro, mais macio), na paleta do desenho */
+.m1 .forma { fill: #c8775a; stroke: #c8775a; }
+.m2 .forma { fill: #b05a40; stroke: #b05a40; }
+.m3 .forma { fill: #93412c; stroke: #93412c; }
+.m4 .forma { fill: #74291b; stroke: #74291b; }
+.m5 .forma { fill: #561a10; stroke: #561a10; }
+.regiao:hover .forma, .regiao:focus .forma { fill: #d9a441; stroke: #d9a441; }
+.regiao.apagado { opacity: .2; }
 
 /* Lista / grade */
 .lista { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
