@@ -205,12 +205,69 @@ function centro(pontosStr) {
 // Mapa: cada região é um caminho SVG ("d") ou polígono ("pontos"). "atras"/"frente" são enfeites
 // (cabeça, canelas). Opcional: "contorno" recorta as regiões ("recortar": false = fora do recorte).
 // "sobreposta": true = região desenhada por cima de outra (corte sem área própria no desenho).
+// Fora do Brasil, "mapas_paises[pais]" agrupa regiões brasileiras numa peça só daquele país:
+// mesma cor, uma área clicável e sem os traços internos (o filtro "fundir" fecha as frestas).
+function gruposDoPais(d, pais) {
+  return pais === 'brasil' ? [] : (d.mapas_paises?.[pais] || []);
+}
+
+// Área aproximada de um caminho (fórmula do laço sobre os pontos), para achar a maior região do grupo.
+function area(r) {
+  const n = (r.d || r.pontos || '').match(/-?\d+(\.\d+)?/g)?.map(Number) || [];
+  let s = 0;
+  for (let i = 0; i + 3 < n.length; i += 2) s += n[i] * n[i + 3] - n[i + 2] * n[i + 1];
+  return Math.abs(s / 2);
+}
+
+function rotuloGrupo(nome, x, y, membros) {
+  const partes = nome.split(/ (?=[/(])/); // quebra antes de " /" e " ("
+  const altura = 30;
+  const y0 = y - ((partes.length - 1) * altura) / 2;
+  return `<text class="nome-grupo" data-membros="${membros}" x="${x}" y="${y0}">${partes
+    .map((t, i) => `<tspan x="${x}" dy="${i ? altura : 0}">${esc(t)}</tspan>`).join('')}</text>`;
+}
+
 function mapaHTML(d) {
   const m = d.mapa;
   if (!m) return '';
   const porNumero = Object.fromEntries(d.cortes.map((c) => [c.numero_no_mapa, c]));
   const clip = `contorno-${d.animal}`;
+  const fundir = `fundir-${d.animal}`;
   const enfeites = (lista) => (lista || []).map((p) => `<path class="${p.classe || 'fundo'}" d="${p.d}"/>`).join('');
+  const grupos = gruposDoPais(d, estado.pais);
+  const grupoDe = {};
+  grupos.forEach((g, i) => g.regioes.forEach((n) => { grupoDe[n] = i; }));
+  const grupo = (i) => {
+    const g = grupos[i];
+    const membros = m.regioes.filter((r) => g.regioes.includes(r.numero) && porNumero[r.numero]);
+    const cortes = membros.map((r) => porNumero[r.numero]);
+    const maciez = Math.round(cortes.reduce((s, c) => s + c.maciez, 0) / cortes.length);
+    // Nome na posição do rótulo da maior região (ou em "rotulo" do grupo, se o JSON trouxer).
+    const maior = membros.reduce((a, b) => (area(b) > area(a) ? b : a));
+    const [x, y] = g.rotulo || maior.rotulo || centro(maior.pontos);
+    const ids = cortes.map((c) => c.id).join(' ');
+    const formas = membros.map((r) => (r.d ? `<path class="forma" d="${r.d}"/>` : `<polygon class="forma" points="${r.pontos}"/>`)).join('');
+    nomes.push(rotuloGrupo(g.nome, x, y, ids));
+    return `<g class="regiao grupo m${maciez}" data-grupo="${i}" data-membros="${ids}" tabindex="0" role="button"
+      aria-label="${esc(g.nome)}: ${esc(cortes.map((c) => c.nome_br).join(', '))}">
+      <g filter="url(#${fundir})">${formas}</g></g>`;
+  };
+  // Os nomes dos grupos ficam numa camada por cima de tudo (regiões sobrepostas não os escondem).
+  const nomes = [];
+  const camadaNomes = () => (nomes.length ? `<g class="nomes-grupos">${nomes.join('')}</g>` : '');
+  // Cada grupo é desenhado no lugar do seu primeiro membro; os demais membros são pulados.
+  const pecas = (lista) => {
+    const feitos = new Set();
+    return lista.map((r) => {
+      const i = grupoDe[r.numero];
+      if (i === undefined) return regiao(r);
+      if (feitos.has(i)) return '';
+      feitos.add(i);
+      return grupo(i);
+    }).join('');
+  };
+  const defsFundir = grupos.length
+    ? `<filter id="${fundir}"><feMorphology operator="dilate" radius="9"/><feMorphology operator="erode" radius="9"/></filter>` : '';
   const regiao = (r) => {
     const c = porNumero[r.numero];
     if (!c) return '';
@@ -219,20 +276,22 @@ function mapaHTML(d) {
     return `<g class="regiao m${c.maciez}${r.sobreposta ? ' sobreposta' : ''}" data-id="${c.id}" tabindex="0" role="button" aria-label="${r.numero}. ${esc(c.nome_br)}">
       ${forma}<text x="${x}" y="${y}">${r.numero}</text></g>`;
   };
-  const legenda = '<figcaption>Toque numa região · cor mais escura = mais macio</figcaption>';
+  const legenda = grupos.length
+    ? `<figcaption>Peças como são cortadas em: ${esc(nomePais(estado.pais))} · toque numa região · cor mais escura = mais macio</figcaption>`
+    : '<figcaption>Toque numa região · cor mais escura = mais macio</figcaption>';
   const abre = `<svg viewBox="${m.viewBox}" role="img" aria-label="Mapa de cortes: ${esc(d.nome)}">`;
   if (!m.contorno) {
-    return `${abre}${enfeites(m.atras)}${m.regioes.map(regiao).join('')}${enfeites(m.frente)}</svg>${legenda}`;
+    return `${abre}${defsFundir ? `<defs>${defsFundir}</defs>` : ''}${enfeites(m.atras)}${pecas(m.regioes)}${enfeites(m.frente)}${camadaNomes()}</svg>${legenda}`;
   }
-  const soltas = m.regioes.filter((r) => r.recortar === false).map(regiao).join('');
-  const internas = m.regioes.filter((r) => r.recortar !== false).map(regiao).join('');
+  const soltas = pecas(m.regioes.filter((r) => r.recortar === false));
+  const internas = pecas(m.regioes.filter((r) => r.recortar !== false));
   return `${abre}
-    <defs><clipPath id="${clip}"><path d="${m.contorno}"/></clipPath></defs>
+    <defs><clipPath id="${clip}"><path d="${m.contorno}"/></clipPath>${defsFundir}</defs>
     ${enfeites(m.atras)}${soltas}
     <path class="corpo" d="${m.contorno}"/>
     <g clip-path="url(#${clip})">${internas}</g>
     <path class="contorno" d="${m.contorno}"/>
-    ${enfeites(m.frente)}
+    ${enfeites(m.frente)}${camadaNomes()}
   </svg>${legenda}`;
 }
 
@@ -282,6 +341,8 @@ function renderAnimal() {
 
   el.mapa.hidden = estado.vista !== 'mapa' || !!estado.busca || !estado.dados.mapa;
   el.mapa.querySelectorAll('[data-id]').forEach((g) => g.classList.toggle('apagado', !ids.has(g.dataset.id)));
+  el.mapa.querySelectorAll('[data-membros]').forEach((g) =>
+    g.classList.toggle('apagado', !g.dataset.membros.split(' ').some((id) => ids.has(id))));
 
   el.lista.className = estado.vista === 'grade' ? 'lista grade' : 'lista';
   el.lista.innerHTML = res.map((r) => itemHTML(r.c, r.termo)).join('');
@@ -293,7 +354,38 @@ function renderAnimal() {
   el.filtrosAtivos.textContent = n ? `(${n})` : '';
 }
 
+// Painel de uma peça do país (grupo de regiões brasileiras).
+function grupoHTML(g) {
+  const porNumero = Object.fromEntries(estado.dados.cortes.map((c) => [c.numero_no_mapa, c]));
+  const cortes = g.regioes.map((n) => porNumero[n]).filter(Boolean);
+  return `
+    <div class="ficha-topo">
+      <h2>${esc(g.nome)}</h2>
+      <button type="button" class="fechar" data-fechar aria-label="Fechar">✕</button>
+    </div>
+    <button type="button" class="destaque" data-gigante>
+      <span class="rotulo">Peça assim — ${nomePais(estado.pais)}:</span>
+      <span class="grande">${esc(g.nome)}</span>
+      <span class="dica">toque para ampliar e mostrar ao açougueiro</span>
+    </button>
+    ${g.nota ? `<p class="sugestao">${esc(g.nota)}</p>` : ''}
+    <h3>No Brasil isso corresponde a:</h3>
+    <ul class="membros">${cortes.map((c) => `<li><button type="button" class="corte" data-abrir="${c.id}">
+      <span class="num">${c.numero_no_mapa}</span>
+      <span class="nomes"><strong>${esc(c.nome_br)}</strong><span class="local">${esc(nomeLocal(c, estado.pais) || '—')}</span></span>
+    </button></li>`).join('')}</ul>`;
+}
+
+function mostrarGrupo(i) {
+  const g = gruposDoPais(estado.dados, estado.pais)[i];
+  if (!g) { history.replaceState(null, '', `#/${estado.animal}`); if (el.ficha.open) el.ficha.close(); return; }
+  el.fichaConteudo.innerHTML = grupoHTML(g);
+  if (!el.ficha.open) el.ficha.showModal();
+  el.ficha.scrollTop = 0;
+}
+
 function mostrarFicha(id) {
+  if (id.startsWith('grupo-')) { mostrarGrupo(Number(id.slice(6))); return; }
   const c = estado.dados.cortes.find((x) => x.id === id);
   if (!c) return;
   el.fichaConteudo.innerHTML = fichaHTML(c);
@@ -342,9 +434,11 @@ el.pais.value = estado.pais;
 el.pais.addEventListener('change', () => {
   estado.pais = el.pais.value;
   salvarPais(estado.pais);
+  if (estado.dados) el.mapa.innerHTML = mapaHTML(estado.dados);
   if (estado.dados && !el.animal.hidden) renderAnimal();
   const corte = location.hash.split('/')[2];
-  if (el.ficha.open && corte) mostrarFicha(corte);
+  // A peça de um país não existe nos outros: fecha o painel dela.
+  if (el.ficha.open && corte) corte.startsWith('grupo-') ? el.ficha.close() : mostrarFicha(corte);
 });
 
 el.voltar.addEventListener('click', () => { location.hash = '#/'; });
@@ -385,8 +479,9 @@ el.limpar.addEventListener('click', () => {
 });
 
 const aoTocarCorte = (e) => {
-  const alvo = e.target.closest('[data-id]');
-  if (alvo) abrirCorte(alvo.dataset.id);
+  const alvo = e.target.closest('[data-id], [data-grupo]');
+  if (!alvo) return;
+  abrirCorte(alvo.dataset.id || `grupo-${alvo.dataset.grupo}`);
 };
 el.lista.addEventListener('click', aoTocarCorte);
 el.mapa.addEventListener('click', aoTocarCorte);
@@ -396,6 +491,8 @@ el.ficha.addEventListener('click', (e) => {
   if (e.target === el.ficha || e.target.closest('[data-fechar]')) el.ficha.close();
   const g = e.target.closest('[data-gigante]');
   if (g) g.classList.toggle('gigante');
+  const a = e.target.closest('[data-abrir]');
+  if (a) abrirCorte(a.dataset.abrir);
 });
 
 // Ao fechar a ficha (X, fundo, Esc), tira o corte da URL.

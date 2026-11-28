@@ -224,6 +224,202 @@
       }
     ]
   },
+  "mapas_paises": {
+    "espanha": [
+      {
+        "nome": "Lomo (alto + bajo)",
+        "regioes": [
+          9,
+          10
+        ],
+        "nota": "Lomo alto (região das costelas, onde fica o ancho) e lomo bajo (região lombar, o entrecot). Juntos equivalem ao contrafilé brasileiro completo."
+      },
+      {
+        "nome": "Costillar",
+        "regioes": [
+          8,
+          12
+        ],
+        "nota": "Parrilha costal de 3ª categoria, sem a divisão na 5ª/6ª costela usada no Brasil. A parte sem osso da parede abdominal sai como falda."
+      },
+      {
+        "nome": "Falda",
+        "regioes": [
+          15,
+          16
+        ],
+        "nota": "Parede abdominal (3ª categoria). Fraldinha e fraldão não têm nomes próprios estáveis na Espanha e caem na falda."
+      },
+      {
+        "nome": "Espaldilla",
+        "regioes": [
+          4,
+          5
+        ],
+        "nota": "A Espanha vende a paleta em subpeças (espaldilla, llana, pez, brazuelo); o miolo da paleta fica dentro da espaldilla."
+      }
+    ],
+    "mexico": [
+      {
+        "nome": "Planchuela",
+        "regioes": [
+          4,
+          5
+        ],
+        "nota": "Equivale ao shoulder clod: soma o tríceps (miolo da paleta) e a raquete. \"Paleta\" no México pode significar o dianteiro inteiro."
+      },
+      {
+        "nome": "Costillar / agujas cortas",
+        "regioes": [
+          8,
+          12
+        ],
+        "nota": "Costelas curtas do dianteiro e do costado. \"Aguja\" no México é costela, não acém. O flanco sai à parte como falda.",
+        "rotulo": [
+          585,
+          445
+        ]
+      },
+      {
+        "nome": "Falda",
+        "regioes": [
+          15,
+          16
+        ],
+        "nota": "Região do flanco. A fraldinha do Sudeste (oblíquo interno) também aparece como vacío / flap meat, nome importado."
+      }
+    ],
+    "argentina": [
+      {
+        "nome": "Asado",
+        "regioes": [
+          8,
+          12
+        ],
+        "nota": "O asado argentino é a parrilha costal inteira: junta a costela do dianteiro e a parte com osso da ponta de agulha. A parte sem osso sai como falda."
+      },
+      {
+        "nome": "Vacío",
+        "regioes": [
+          15,
+          16
+        ],
+        "nota": "O vacío reúne vários músculos da parede do flanco: inclui a fraldinha (oblíquo interno) e a região do fraldão."
+      }
+    ],
+    "uruguai": [
+      {
+        "nome": "Asado",
+        "regioes": [
+          8,
+          12
+        ],
+        "nota": "Mesmo padrão argentino (INAC: asado, rib plate). Pelo INAC, a parte sem osso da ponta de agulha é vendida como falda."
+      },
+      {
+        "nome": "Vacío",
+        "regioes": [
+          15,
+          16
+        ],
+        "nota": "Pelo INAC, o vacío abrange a fraldinha e o fraldão. Não há tradução 1:1."
+      }
+    ],
+    "eua": [
+      {
+        "nome": "Chuck",
+        "regioes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "nota": "Subprimal do dianteiro: pescoço, cupim, acém e paleta inteira (shoulder clod)."
+      },
+      {
+        "nome": "Brisket",
+        "regioes": [
+          6
+        ],
+        "nota": "Peito, vendido em duas partes: point e flat."
+      },
+      {
+        "nome": "Foreshank",
+        "regioes": [
+          7
+        ],
+        "nota": "Músculo do dianteiro (shank cross cut, osso buco)."
+      },
+      {
+        "nome": "Plate / short ribs",
+        "regioes": [
+          8,
+          12
+        ],
+        "nota": "Short plate: costelas curtas e parede abdominal. No padrão americano, as short ribs da 2ª à 5ª costela pertencem ao chuck.",
+        "rotulo": [
+          585,
+          445
+        ]
+      },
+      {
+        "nome": "Rib",
+        "regioes": [
+          9
+        ],
+        "nota": "Costelas 6 a 12: ribeye e prime rib."
+      },
+      {
+        "nome": "Short loin",
+        "regioes": [
+          10
+        ],
+        "nota": "Strip loin (New York strip); com filé e osso viram T-bone e porterhouse."
+      },
+      {
+        "nome": "Tenderloin",
+        "regioes": [
+          11
+        ],
+        "nota": "Filé mignon inteiro. No padrão americano ele atravessa o short loin e o sirloin."
+      },
+      {
+        "nome": "Flank",
+        "regioes": [
+          15,
+          16
+        ],
+        "nota": "Parede do flanco: flank steak. No padrão americano a fraldinha (flap meat) sai do bottom sirloin."
+      },
+      {
+        "nome": "Sirloin",
+        "regioes": [
+          17,
+          18,
+          19
+        ],
+        "nota": "Top sirloin, coulotte (picanha) e tri-tip (maminha)."
+      },
+      {
+        "nome": "Round",
+        "regioes": [
+          20,
+          21,
+          22,
+          23
+        ],
+        "nota": "Traseiro: knuckle, top round, bottom round e eye of round."
+      },
+      {
+        "nome": "Hind shank",
+        "regioes": [
+          24
+        ],
+        "nota": "Músculo do traseiro."
+      }
+    ]
+  },
   "cortes": [
     {
       "id": "pescoco",
