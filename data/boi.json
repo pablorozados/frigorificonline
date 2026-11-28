@@ -5,36 +5,223 @@
     "viewBox": "50 85 1145 740",
     "creditos": "Desenho: referencia/boi.png (vetorizado)",
     "atras": [
-      {"classe": "enfeite", "d": "M218,102Q218,92 221,94Q224,97 232,110Q241,122 244,129Q247,136 249,146Q251,157 259,162Q267,167 280,170Q294,173 292,186Q291,200 288,216Q284,233 275,258Q266,284 254,308Q242,331 228,352Q214,372 200,372Q186,371 164,363Q143,355 132,358Q120,362 112,361Q105,360 101,357Q97,354 88,350Q79,347 76,344Q74,342 70,334Q67,325 66,317Q66,309 68,305Q70,301 80,292Q90,283 110,257Q129,231 132,224Q135,218 137,209Q139,200 142,196Q144,191 160,174Q176,158 170,151Q163,144 158,136Q154,129 152,124Q151,119 151,112Q151,105 152,104Q152,103 153,104Q154,104 158,111Q163,118 169,124Q175,130 182,134Q190,139 195,138Q200,136 210,137Q221,138 221,132Q221,127 219,119Q217,111 218,102Z"},
-      {"classe": "enfeite", "d": "M472,697Q479,695 480,713Q481,731 484,750Q487,770 486,772Q485,773 480,774Q475,775 473,776Q471,778 470,789Q470,800 469,802Q468,804 464,807Q460,810 454,812Q448,813 435,814Q422,814 414,812Q405,811 404,809Q403,807 404,802Q406,798 416,782Q426,765 428,758Q431,752 435,724Q439,697 452,698Q466,699 472,697Z"},
-      {"classe": "enfeite", "d": "M1063,688Q1076,681 1074,694Q1073,707 1074,736Q1075,764 1074,766Q1072,768 1066,770Q1061,773 1059,786Q1057,800 1054,804Q1050,807 1042,810Q1033,813 1018,814Q1004,814 998,813Q993,812 992,809Q991,806 1005,780Q1019,755 1023,734Q1027,714 1028,699Q1030,684 1040,690Q1050,695 1063,688Z"}
+      {
+        "classe": "enfeite",
+        "d": "M218,102Q218,92 221,94Q224,97 232,110Q241,122 244,129Q247,136 249,146Q251,157 259,162Q267,167 280,170Q294,173 292,186Q291,200 288,216Q284,233 275,258Q266,284 254,308Q242,331 228,352Q214,372 200,372Q186,371 164,363Q143,355 132,358Q120,362 112,361Q105,360 101,357Q97,354 88,350Q79,347 76,344Q74,342 70,334Q67,325 66,317Q66,309 68,305Q70,301 80,292Q90,283 110,257Q129,231 132,224Q135,218 137,209Q139,200 142,196Q144,191 160,174Q176,158 170,151Q163,144 158,136Q154,129 152,124Q151,119 151,112Q151,105 152,104Q152,103 153,104Q154,104 158,111Q163,118 169,124Q175,130 182,134Q190,139 195,138Q200,136 210,137Q221,138 221,132Q221,127 219,119Q217,111 218,102Z"
+      },
+      {
+        "classe": "enfeite",
+        "d": "M472,697Q479,695 480,713Q481,731 484,750Q487,770 486,772Q485,773 480,774Q475,775 473,776Q471,778 470,789Q470,800 469,802Q468,804 464,807Q460,810 454,812Q448,813 435,814Q422,814 414,812Q405,811 404,809Q403,807 404,802Q406,798 416,782Q426,765 428,758Q431,752 435,724Q439,697 452,698Q466,699 472,697Z"
+      },
+      {
+        "classe": "enfeite",
+        "d": "M1063,688Q1076,681 1074,694Q1073,707 1074,736Q1075,764 1074,766Q1072,768 1066,770Q1061,773 1059,786Q1057,800 1054,804Q1050,807 1042,810Q1033,813 1018,814Q1004,814 998,813Q993,812 992,809Q991,806 1005,780Q1019,755 1023,734Q1027,714 1028,699Q1030,684 1040,690Q1050,695 1063,688Z"
+      }
     ],
     "regioes": [
-      {"numero": 1, "d": "M322,172Q331,170 332,170Q334,170 332,192Q331,213 324,247Q317,281 310,300Q304,318 294,338Q285,358 278,370Q270,381 263,388Q256,396 248,388Q240,380 234,377Q228,374 224,374Q219,373 228,361Q236,349 246,331Q257,313 267,290Q277,268 284,246Q291,223 294,198Q298,174 306,174Q314,174 322,172Z", "rotulo": [262, 300]},
-      {"numero": 2, "d": "M441,122Q454,119 468,120Q481,120 496,125Q510,130 517,135Q524,140 544,162Q565,184 548,192Q532,199 524,202Q515,204 502,206Q488,208 474,208Q460,208 447,206Q434,204 423,200Q412,197 402,192Q393,188 381,180Q369,172 363,166Q357,159 386,144Q414,129 421,126Q428,124 441,122Z", "rotulo": [467, 163]},
-      {"numero": 3, "d": "M344,166Q351,162 370,176Q389,191 402,197Q415,203 428,207Q441,211 450,232Q458,253 462,268Q467,283 474,319Q481,355 470,352Q459,349 452,349Q444,349 432,352Q419,354 400,362Q380,370 359,384Q338,398 330,384Q321,371 308,358Q296,345 306,323Q315,301 322,278Q328,256 332,232Q336,208 337,188Q338,169 344,166ZM555,194Q570,186 581,190Q592,195 600,196Q609,198 610,200Q611,201 611,230Q611,258 608,272Q605,287 601,296Q597,304 593,309Q589,314 584,317Q580,320 569,324Q558,327 535,328Q512,328 496,326Q481,325 474,296Q467,267 456,238Q446,210 457,212Q468,213 488,212Q507,210 524,206Q540,201 555,194Z", "rotulo": [385, 285]},
-      {"numero": 4, "d": "M427,357Q440,354 452,354Q463,354 472,357Q480,360 488,367Q495,374 500,382Q505,390 510,400Q514,411 520,432Q526,453 530,476Q534,498 536,519Q538,540 538,558Q538,576 526,583Q513,590 508,595Q503,600 500,605Q497,610 486,614Q476,617 466,618Q457,620 441,619Q425,618 422,617Q418,616 417,614Q416,613 404,574Q392,536 374,464Q357,391 360,388Q363,385 376,378Q389,370 402,365Q414,360 427,357Z", "rotulo": [430, 400]},
-      {"numero": 6, "d": "M284,366Q293,351 305,362Q317,373 326,387Q335,401 318,412Q301,424 290,428Q279,433 268,416Q258,400 267,390Q276,380 284,366ZM337,404Q352,393 353,393Q354,393 354,395Q355,397 372,470Q389,542 400,578Q412,614 400,609Q387,604 380,599Q373,594 344,561Q314,528 307,514Q300,500 295,480Q290,461 286,450Q281,438 290,434Q299,430 310,423Q322,416 337,404Z", "rotulo": [340, 495]},
-      {"numero": 7, "d": "M479,620Q495,615 488,652Q480,690 470,692Q460,695 450,694Q440,692 438,684Q436,675 430,662Q425,648 422,634Q419,621 433,623Q447,625 455,624Q463,624 479,620Z", "rotulo": [457, 655]},
-      {"numero": 8, "d": "M576,325Q587,320 588,320Q589,320 589,325Q589,330 591,336Q593,343 605,366Q617,390 619,402Q621,414 596,415Q572,416 547,418Q522,421 514,402Q506,383 502,376Q497,370 491,364Q485,358 483,344Q481,329 493,330Q505,332 524,332Q543,333 554,332Q565,330 576,325Z", "rotulo": [555, 372]},
-      {"numero": 9, "d": "M616,224Q615,200 638,203Q662,206 684,207Q706,208 710,220Q714,232 719,254Q724,277 726,290Q727,302 727,320Q727,337 725,352Q723,366 720,376Q718,385 712,401Q705,417 666,416Q626,414 623,400Q620,386 609,365Q598,344 596,336Q593,328 593,322Q593,317 600,304Q608,292 611,280Q614,267 615,258Q616,249 616,224Z", "rotulo": [660, 323]},
-      {"numero": 10, "d": "M837,196Q880,189 884,189Q889,189 897,198Q905,206 918,216Q931,227 930,229Q929,231 918,238Q908,246 887,255Q866,264 850,268Q833,271 808,272Q784,274 777,276Q770,277 766,280Q761,282 757,288Q753,294 753,300Q753,306 754,310Q756,313 760,316Q763,320 768,322Q774,325 778,326Q783,327 826,328Q869,328 880,330Q891,331 900,334Q908,337 908,341Q909,345 898,352Q888,358 879,369Q870,380 865,392Q860,403 856,423Q852,443 842,440Q832,436 814,432Q796,428 753,422Q710,417 718,395Q726,373 729,350Q732,328 732,320Q732,311 730,290Q727,268 724,253Q720,238 715,223Q710,208 732,208Q755,207 774,205Q794,203 837,196Z", "rotulo": [800, 380]},
-      {"numero": 11, "d": "M892,258Q907,251 912,256Q916,260 919,265Q922,270 926,280Q929,290 928,300Q928,310 920,318Q912,326 910,329Q909,332 902,330Q894,327 884,326Q875,324 830,324Q786,323 777,320Q768,318 763,312Q758,307 758,302Q757,296 758,292Q760,289 767,284Q774,280 811,276Q848,273 862,269Q877,265 892,258Z", "rotulo": [893, 292]},
-      {"numero": 12, "d": "M562,422Q600,419 644,420Q688,420 714,422Q739,425 742,440Q745,456 746,475Q746,494 744,512Q741,529 735,550Q729,570 721,566Q713,561 706,558Q698,556 681,555Q664,554 628,556Q592,559 579,562Q566,565 554,570Q543,574 542,554Q542,535 540,515Q538,495 536,480Q533,464 528,445Q523,426 562,422Z", "rotulo": [610, 470]},
-      {"numero": 15, "d": "M900,355Q908,350 910,350Q911,350 914,356Q918,362 931,374Q944,385 958,392Q972,399 987,403Q1002,407 991,428Q980,450 964,473Q949,496 929,482Q909,467 894,460Q879,452 868,448Q857,444 859,430Q861,415 867,399Q873,383 882,372Q892,360 900,355Z", "rotulo": [920, 420]},
-      {"numero": 16, "d": "M747,444Q744,425 781,431Q818,437 842,444Q867,452 888,462Q910,473 928,486Q946,500 939,508Q932,517 925,518Q918,518 906,522Q893,525 860,537Q826,549 794,563Q763,577 759,578Q755,579 746,578Q737,577 735,575Q733,573 733,572Q733,570 738,552Q744,535 747,516Q750,498 750,480Q750,462 747,444Z", "rotulo": [785, 525]},
-      {"numero": 17, "d": "M928,184Q959,182 984,182Q1010,182 1032,184Q1055,187 1054,201Q1054,215 1050,240Q1046,265 1042,266Q1037,266 1027,264Q1017,262 994,254Q972,246 954,236Q935,225 922,214Q908,203 902,196Q895,190 894,189Q894,188 895,188Q896,187 928,184Z", "rotulo": [1010, 221]},
-      {"numero": 18, "d": "M924,239Q936,230 942,234Q949,239 968,248Q987,257 1005,262Q1023,268 1034,270Q1044,271 1041,286Q1038,301 1016,298Q994,295 978,294Q963,294 948,295Q934,296 932,286Q929,275 920,262Q912,248 924,239Z", "rotulo": [953, 267]},
-      {"numero": 19, "d": "M944,300Q955,299 978,300Q1000,300 1018,303Q1036,306 1032,322Q1028,337 1016,370Q1004,402 990,399Q977,396 962,389Q947,382 936,374Q926,365 920,356Q914,347 913,344Q912,341 912,337Q913,333 922,324Q930,315 932,308Q934,301 944,300Z", "rotulo": [974, 346]},
-      {"numero": 20, "d": "M1131,414Q1135,397 1134,412Q1134,427 1122,454Q1109,480 1100,494Q1092,509 1088,519Q1085,529 1084,539Q1084,549 1077,548Q1070,548 1058,551Q1046,554 1035,560Q1024,565 1014,573Q1003,581 996,568Q989,554 980,543Q970,532 961,526Q952,521 945,520Q938,518 956,493Q974,468 982,454Q991,439 996,429Q1000,419 1012,428Q1023,438 1036,456Q1048,475 1048,472Q1048,468 1054,468Q1059,468 1064,466Q1070,463 1074,468Q1079,474 1084,475Q1090,476 1096,473Q1101,470 1109,460Q1117,451 1122,440Q1127,430 1131,414Z", "rotulo": [1040, 500]},
-      {"numero": 21, "d": "M1031,339Q1041,307 1058,314Q1074,320 1087,330Q1100,339 1098,358Q1095,376 1084,405Q1073,434 1072,446Q1070,458 1064,461Q1058,464 1052,464Q1045,463 1035,448Q1025,434 1014,425Q1003,416 1012,394Q1021,371 1031,339Z", "rotulo": [1048, 397]},
-      {"numero": 22, "d": "M1058,214Q1060,188 1082,194Q1103,200 1112,205Q1121,210 1129,218Q1137,225 1145,238Q1153,252 1156,263Q1160,274 1162,285Q1165,296 1161,300Q1157,305 1151,308Q1145,310 1138,296Q1132,283 1128,278Q1124,274 1120,272Q1115,269 1110,270Q1106,271 1102,277Q1099,283 1100,308Q1100,333 1090,326Q1079,318 1071,314Q1063,310 1052,306Q1042,303 1048,271Q1055,239 1058,214Z", "rotulo": [1095, 240]},
-      {"numero": 23, "d": "M1108,274Q1111,273 1114,274Q1117,274 1122,278Q1127,283 1134,295Q1140,307 1140,318Q1141,328 1140,343Q1138,358 1134,382Q1129,407 1124,422Q1119,438 1114,446Q1110,454 1104,460Q1098,467 1094,469Q1090,471 1086,471Q1083,471 1080,470Q1078,468 1076,466Q1075,463 1074,456Q1074,450 1076,440Q1079,430 1086,414Q1093,397 1096,385Q1100,373 1102,352Q1105,331 1104,309Q1103,287 1104,282Q1106,276 1108,274Z", "rotulo": [1101, 427]},
-      {"numero": 24, "d": "M1056,556Q1067,553 1076,554Q1085,554 1087,563Q1089,572 1093,580Q1097,589 1098,594Q1098,598 1088,637Q1078,676 1064,683Q1049,690 1040,684Q1030,678 1030,662Q1030,646 1029,640Q1028,635 1024,625Q1021,615 1014,600Q1006,584 1019,574Q1032,565 1038,562Q1045,559 1056,556Z", "rotulo": [1055, 599]},
-      {"numero": 25, "d": "M1158,308Q1165,303 1167,318Q1169,334 1169,350Q1169,365 1166,394Q1164,424 1164,450Q1164,476 1166,490Q1169,504 1173,518Q1177,531 1178,546Q1178,560 1172,575Q1166,590 1165,604Q1164,617 1156,602Q1149,588 1145,572Q1141,556 1141,546Q1141,535 1145,517Q1149,499 1150,490Q1151,480 1150,430Q1150,379 1148,380Q1147,381 1142,402Q1136,422 1136,407Q1136,392 1139,377Q1142,362 1144,338Q1146,314 1149,314Q1152,313 1158,308Z", "rotulo": [1160, 470]},
-      {"numero": 5, "d": "M463,468Q467,469 471,470Q474,472 477,475Q480,479 482,483Q484,488 485,493Q486,499 486,505Q486,510 485,517Q484,523 482,529Q480,534 477,540Q474,545 470,549Q467,553 463,556Q459,559 455,560Q450,562 447,562Q443,561 439,560Q436,558 433,555Q430,551 428,547Q426,542 425,537Q424,531 424,525Q424,520 425,513Q426,507 428,501Q430,496 433,490Q436,485 440,481Q443,477 447,474Q451,471 455,470Q460,468 463,468Z", "rotulo": [455, 515], "sobreposta": true},
-      {"numero": 13, "d": "M720,506Q722,509 721,512Q721,516 719,519Q718,522 715,525Q712,528 708,530Q704,533 699,535Q694,536 689,538Q683,539 678,539Q672,539 667,539Q662,539 658,537Q653,536 649,534Q646,532 643,529Q641,527 640,524Q638,521 639,518Q639,514 641,511Q642,508 645,505Q648,502 652,500Q656,497 661,495Q666,494 671,492Q677,491 682,491Q688,491 693,491Q698,491 702,493Q707,494 711,496Q714,498 717,501Q719,503 720,506Z", "rotulo": [680, 515], "sobreposta": true},
-      {"numero": 14, "d": "M907,450Q908,452 908,455Q908,458 906,461Q905,464 901,468Q898,471 894,474Q889,477 884,480Q878,482 872,484Q866,486 859,488Q853,489 847,489Q841,490 835,490Q830,489 825,488Q821,487 818,485Q815,483 813,480Q812,478 812,475Q812,472 814,469Q815,466 819,462Q822,459 826,456Q831,453 836,450Q842,448 848,446Q854,444 861,442Q867,441 873,441Q879,440 885,440Q890,441 895,442Q899,443 902,445Q905,447 907,450Z", "rotulo": [860, 465], "sobreposta": true}
+      {
+        "numero": 1,
+        "d": "M322,172Q331,170 332,170Q334,170 332,192Q331,213 324,247Q317,281 310,300Q304,318 294,338Q285,358 278,370Q270,381 263,388Q256,396 248,388Q240,380 234,377Q228,374 224,374Q219,373 228,361Q236,349 246,331Q257,313 267,290Q277,268 284,246Q291,223 294,198Q298,174 306,174Q314,174 322,172Z",
+        "rotulo": [
+          262,
+          300
+        ]
+      },
+      {
+        "numero": 2,
+        "d": "M441,122Q454,119 468,120Q481,120 496,125Q510,130 517,135Q524,140 544,162Q565,184 548,192Q532,199 524,202Q515,204 502,206Q488,208 474,208Q460,208 447,206Q434,204 423,200Q412,197 402,192Q393,188 381,180Q369,172 363,166Q357,159 386,144Q414,129 421,126Q428,124 441,122Z",
+        "rotulo": [
+          467,
+          163
+        ]
+      },
+      {
+        "numero": 3,
+        "d": "M344,166Q351,162 370,176Q389,191 402,197Q415,203 428,207Q441,211 450,232Q458,253 462,268Q467,283 474,319Q481,355 470,352Q459,349 452,349Q444,349 432,352Q419,354 400,362Q380,370 359,384Q338,398 330,384Q321,371 308,358Q296,345 306,323Q315,301 322,278Q328,256 332,232Q336,208 337,188Q338,169 344,166ZM555,194Q570,186 581,190Q592,195 600,196Q609,198 610,200Q611,201 611,230Q611,258 608,272Q605,287 601,296Q597,304 593,309Q589,314 584,317Q580,320 569,324Q558,327 535,328Q512,328 496,326Q481,325 474,296Q467,267 456,238Q446,210 457,212Q468,213 488,212Q507,210 524,206Q540,201 555,194Z",
+        "rotulo": [
+          385,
+          285
+        ]
+      },
+      {
+        "numero": 4,
+        "d": "M427,357Q440,354 452,354Q463,354 472,357Q480,360 488,367Q495,374 500,382Q505,390 510,400Q514,411 520,432Q526,453 530,476Q534,498 536,519Q538,540 538,558Q538,576 526,583Q513,590 508,595Q503,600 500,605Q497,610 486,614Q476,617 466,618Q457,620 441,619Q425,618 422,617Q418,616 417,614Q416,613 404,574Q392,536 374,464Q357,391 360,388Q363,385 376,378Q389,370 402,365Q414,360 427,357Z",
+        "rotulo": [
+          430,
+          400
+        ]
+      },
+      {
+        "numero": 6,
+        "d": "M284,366Q293,351 305,362Q317,373 326,387Q335,401 318,412Q301,424 290,428Q279,433 268,416Q258,400 267,390Q276,380 284,366ZM337,404Q352,393 353,393Q354,393 354,395Q355,397 372,470Q389,542 400,578Q412,614 400,609Q387,604 380,599Q373,594 344,561Q314,528 307,514Q300,500 295,480Q290,461 286,450Q281,438 290,434Q299,430 310,423Q322,416 337,404Z",
+        "rotulo": [
+          340,
+          495
+        ]
+      },
+      {
+        "numero": 7,
+        "d": "M479,620Q495,615 488,652Q480,690 470,692Q460,695 450,694Q440,692 438,684Q436,675 430,662Q425,648 422,634Q419,621 433,623Q447,625 455,624Q463,624 479,620Z",
+        "rotulo": [
+          457,
+          655
+        ]
+      },
+      {
+        "numero": 8,
+        "d": "M576,325Q587,320 588,320Q589,320 589,325Q589,330 591,336Q593,343 605,366Q617,390 619,402Q621,414 596,415Q572,416 547,418Q522,421 514,402Q506,383 502,376Q497,370 491,364Q485,358 483,344Q481,329 493,330Q505,332 524,332Q543,333 554,332Q565,330 576,325Z",
+        "rotulo": [
+          555,
+          372
+        ]
+      },
+      {
+        "numero": 9,
+        "d": "M616,224Q615,200 638,203Q662,206 684,207Q706,208 710,220Q714,232 719,254Q724,277 726,290Q727,302 727,320Q727,337 725,352Q723,366 720,376Q718,385 712,401Q705,417 666,416Q626,414 623,400Q620,386 609,365Q598,344 596,336Q593,328 593,322Q593,317 600,304Q608,292 611,280Q614,267 615,258Q616,249 616,224Z",
+        "rotulo": [
+          660,
+          323
+        ]
+      },
+      {
+        "numero": 10,
+        "d": "M837,196Q880,189 884,189Q889,189 897,198Q905,206 918,216Q931,227 930,229Q929,231 918,238Q908,246 887,255Q866,264 850,268Q833,271 808,272Q784,274 777,276Q770,277 766,280Q761,282 757,288Q753,294 753,300Q753,306 754,310Q756,313 760,316Q763,320 768,322Q774,325 778,326Q783,327 826,328Q869,328 880,330Q891,331 900,334Q908,337 908,341Q909,345 898,352Q888,358 879,369Q870,380 865,392Q860,403 856,423Q852,443 842,440Q832,436 814,432Q796,428 753,422Q710,417 718,395Q726,373 729,350Q732,328 732,320Q732,311 730,290Q727,268 724,253Q720,238 715,223Q710,208 732,208Q755,207 774,205Q794,203 837,196Z",
+        "rotulo": [
+          800,
+          380
+        ]
+      },
+      {
+        "numero": 11,
+        "d": "M892,258Q907,251 912,256Q916,260 919,265Q922,270 926,280Q929,290 928,300Q928,310 920,318Q912,326 910,329Q909,332 902,330Q894,327 884,326Q875,324 830,324Q786,323 777,320Q768,318 763,312Q758,307 758,302Q757,296 758,292Q760,289 767,284Q774,280 811,276Q848,273 862,269Q877,265 892,258Z",
+        "rotulo": [
+          893,
+          292
+        ]
+      },
+      {
+        "numero": 12,
+        "d": "M562,422Q600,419 644,420Q688,420 714,422Q739,425 742,440Q745,456 746,475Q746,494 744,512Q741,529 735,550Q729,570 721,566Q713,561 706,558Q698,556 681,555Q664,554 628,556Q592,559 579,562Q566,565 554,570Q543,574 542,554Q542,535 540,515Q538,495 536,480Q533,464 528,445Q523,426 562,422Z",
+        "rotulo": [
+          610,
+          470
+        ]
+      },
+      {
+        "numero": 15,
+        "d": "M900,355Q908,350 910,350Q911,350 914,356Q918,362 931,374Q944,385 958,392Q972,399 987,403Q1002,407 991,428Q980,450 964,473Q949,496 929,482Q909,467 894,460Q879,452 868,448Q857,444 859,430Q861,415 867,399Q873,383 882,372Q892,360 900,355Z",
+        "rotulo": [
+          920,
+          420
+        ]
+      },
+      {
+        "numero": 16,
+        "d": "M747,444Q744,425 781,431Q818,437 842,444Q867,452 888,462Q910,473 928,486Q946,500 939,508Q932,517 925,518Q918,518 906,522Q893,525 860,537Q826,549 794,563Q763,577 759,578Q755,579 746,578Q737,577 735,575Q733,573 733,572Q733,570 738,552Q744,535 747,516Q750,498 750,480Q750,462 747,444Z",
+        "rotulo": [
+          785,
+          525
+        ]
+      },
+      {
+        "numero": 17,
+        "d": "M928,184Q959,182 984,182Q1010,182 1032,184Q1055,187 1054,201Q1054,215 1050,240Q1046,265 1042,266Q1037,266 1027,264Q1017,262 994,254Q972,246 954,236Q935,225 922,214Q908,203 902,196Q895,190 894,189Q894,188 895,188Q896,187 928,184Z",
+        "rotulo": [
+          1010,
+          221
+        ]
+      },
+      {
+        "numero": 18,
+        "d": "M924,239Q936,230 942,234Q949,239 968,248Q987,257 1005,262Q1023,268 1034,270Q1044,271 1041,286Q1038,301 1016,298Q994,295 978,294Q963,294 948,295Q934,296 932,286Q929,275 920,262Q912,248 924,239Z",
+        "rotulo": [
+          953,
+          267
+        ]
+      },
+      {
+        "numero": 19,
+        "d": "M944,300Q955,299 978,300Q1000,300 1018,303Q1036,306 1032,322Q1028,337 1016,370Q1004,402 990,399Q977,396 962,389Q947,382 936,374Q926,365 920,356Q914,347 913,344Q912,341 912,337Q913,333 922,324Q930,315 932,308Q934,301 944,300Z",
+        "rotulo": [
+          974,
+          346
+        ]
+      },
+      {
+        "numero": 20,
+        "d": "M1131,414Q1135,397 1134,412Q1134,427 1122,454Q1109,480 1100,494Q1092,509 1088,519Q1085,529 1084,539Q1084,549 1077,548Q1070,548 1058,551Q1046,554 1035,560Q1024,565 1014,573Q1003,581 996,568Q989,554 980,543Q970,532 961,526Q952,521 945,520Q938,518 956,493Q974,468 982,454Q991,439 996,429Q1000,419 1012,428Q1023,438 1036,456Q1048,475 1048,472Q1048,468 1054,468Q1059,468 1064,466Q1070,463 1074,468Q1079,474 1084,475Q1090,476 1096,473Q1101,470 1109,460Q1117,451 1122,440Q1127,430 1131,414Z",
+        "rotulo": [
+          1040,
+          500
+        ]
+      },
+      {
+        "numero": 21,
+        "d": "M1031,339Q1041,307 1058,314Q1074,320 1087,330Q1100,339 1098,358Q1095,376 1084,405Q1073,434 1072,446Q1070,458 1064,461Q1058,464 1052,464Q1045,463 1035,448Q1025,434 1014,425Q1003,416 1012,394Q1021,371 1031,339Z",
+        "rotulo": [
+          1048,
+          397
+        ]
+      },
+      {
+        "numero": 22,
+        "d": "M1058,214Q1060,188 1082,194Q1103,200 1112,205Q1121,210 1129,218Q1137,225 1145,238Q1153,252 1156,263Q1160,274 1162,285Q1165,296 1161,300Q1157,305 1151,308Q1145,310 1138,296Q1132,283 1128,278Q1124,274 1120,272Q1115,269 1110,270Q1106,271 1102,277Q1099,283 1100,308Q1100,333 1090,326Q1079,318 1071,314Q1063,310 1052,306Q1042,303 1048,271Q1055,239 1058,214Z",
+        "rotulo": [
+          1095,
+          240
+        ]
+      },
+      {
+        "numero": 23,
+        "d": "M1108,274Q1111,273 1114,274Q1117,274 1122,278Q1127,283 1134,295Q1140,307 1140,318Q1141,328 1140,343Q1138,358 1134,382Q1129,407 1124,422Q1119,438 1114,446Q1110,454 1104,460Q1098,467 1094,469Q1090,471 1086,471Q1083,471 1080,470Q1078,468 1076,466Q1075,463 1074,456Q1074,450 1076,440Q1079,430 1086,414Q1093,397 1096,385Q1100,373 1102,352Q1105,331 1104,309Q1103,287 1104,282Q1106,276 1108,274Z",
+        "rotulo": [
+          1101,
+          427
+        ]
+      },
+      {
+        "numero": 24,
+        "d": "M1056,556Q1067,553 1076,554Q1085,554 1087,563Q1089,572 1093,580Q1097,589 1098,594Q1098,598 1088,637Q1078,676 1064,683Q1049,690 1040,684Q1030,678 1030,662Q1030,646 1029,640Q1028,635 1024,625Q1021,615 1014,600Q1006,584 1019,574Q1032,565 1038,562Q1045,559 1056,556Z",
+        "rotulo": [
+          1055,
+          599
+        ]
+      },
+      {
+        "numero": 25,
+        "d": "M1158,308Q1165,303 1167,318Q1169,334 1169,350Q1169,365 1166,394Q1164,424 1164,450Q1164,476 1166,490Q1169,504 1173,518Q1177,531 1178,546Q1178,560 1172,575Q1166,590 1165,604Q1164,617 1156,602Q1149,588 1145,572Q1141,556 1141,546Q1141,535 1145,517Q1149,499 1150,490Q1151,480 1150,430Q1150,379 1148,380Q1147,381 1142,402Q1136,422 1136,407Q1136,392 1139,377Q1142,362 1144,338Q1146,314 1149,314Q1152,313 1158,308Z",
+        "rotulo": [
+          1160,
+          470
+        ]
+      },
+      {
+        "numero": 5,
+        "d": "M463,468Q467,469 471,470Q474,472 477,475Q480,479 482,483Q484,488 485,493Q486,499 486,505Q486,510 485,517Q484,523 482,529Q480,534 477,540Q474,545 470,549Q467,553 463,556Q459,559 455,560Q450,562 447,562Q443,561 439,560Q436,558 433,555Q430,551 428,547Q426,542 425,537Q424,531 424,525Q424,520 425,513Q426,507 428,501Q430,496 433,490Q436,485 440,481Q443,477 447,474Q451,471 455,470Q460,468 463,468Z",
+        "rotulo": [
+          455,
+          515
+        ],
+        "sobreposta": true
+      },
+      {
+        "numero": 13,
+        "d": "M720,506Q722,509 721,512Q721,516 719,519Q718,522 715,525Q712,528 708,530Q704,533 699,535Q694,536 689,538Q683,539 678,539Q672,539 667,539Q662,539 658,537Q653,536 649,534Q646,532 643,529Q641,527 640,524Q638,521 639,518Q639,514 641,511Q642,508 645,505Q648,502 652,500Q656,497 661,495Q666,494 671,492Q677,491 682,491Q688,491 693,491Q698,491 702,493Q707,494 711,496Q714,498 717,501Q719,503 720,506Z",
+        "rotulo": [
+          680,
+          515
+        ],
+        "sobreposta": true
+      },
+      {
+        "numero": 14,
+        "d": "M907,450Q908,452 908,455Q908,458 906,461Q905,464 901,468Q898,471 894,474Q889,477 884,480Q878,482 872,484Q866,486 859,488Q853,489 847,489Q841,490 835,490Q830,489 825,488Q821,487 818,485Q815,483 813,480Q812,478 812,475Q812,472 814,469Q815,466 819,462Q822,459 826,456Q831,453 836,450Q842,448 848,446Q854,444 861,442Q867,441 873,441Q879,440 885,440Q890,441 895,442Q899,443 902,445Q905,447 907,450Z",
+        "rotulo": [
+          860,
+          465
+        ],
+        "sobreposta": true
+      }
     ]
   },
   "cortes": [
@@ -46,14 +233,35 @@
       "apelidos_br": [],
       "nome_us": "Neck (raro no varejo; costuma virar stew meat ou ground beef)",
       "nomes_es": {
-        "espanha": { "nome": "Cuello / pescuezo", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "Pescuezo", "equivalencia": "equivalente", "nota": "" },
-        "argentina": { "nome": "Cogote", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Cogote", "equivalencia": "equivalente", "nota": "" }
+        "espanha": {
+          "nome": "Pescuezo / cuello",
+          "equivalencia": "aproximado",
+          "nota": "Vendido como pescuezo (3ª categoria); morrillo é a parte dorsal, vendida à parte. Músculos não confirmados em fonte espanhola."
+        },
+        "mexico": {
+          "nome": "Pescuezo",
+          "equivalencia": "aproximado",
+          "nota": "No México parte do pescoço pode vir junto com o diezmillo (acém); no Noroeste, \"cogote\"."
+        },
+        "argentina": {
+          "nome": "Cogote",
+          "equivalencia": "equivalente",
+          "nota": "SENASA 2304: mesma base (vértebras cervicais). A porção do trapézio é vendida à parte como \"azotillo\"."
+        },
+        "uruguai": {
+          "nome": "Cogote",
+          "equivalencia": "equivalente",
+          "nota": ""
+        }
       },
       "maciez": 1,
       "gordura": "media",
-      "preparos": ["pressao", "lento", "moido", "caldo"],
+      "preparos": [
+        "pressao",
+        "lento",
+        "moido",
+        "caldo"
+      ],
       "sugestao": "Muito colágeno: ragu, ensopado e caldo encorpado. Pressão 40–50 min em pedaços; braseado 3 h+."
     },
     {
@@ -64,14 +272,35 @@
       "apelidos_br": [],
       "nome_us": "Hump — sem retail cut (só gado zebuíno); substituto: brisket",
       "nomes_es": {
-        "espanha": { "nome": "Não existe no varejo", "equivalencia": "aproximado", "nota": "Corte de zebuínos (Bos indicus). Para assar lento, alternativa: pecho." },
-        "mexico": { "nome": "Giba (pouco comum)", "equivalencia": "aproximado", "nota": "Há zebuínos no México tropical, mas não é corte de supermercado. Verificar; alternativa: pecho." },
-        "argentina": { "nome": "Não existe no varejo", "equivalencia": "aproximado", "nota": "Gado taurino, sem cupim. Alternativa para fogo lento: pecho ou asado." },
-        "uruguai": { "nome": "Não existe no varejo", "equivalencia": "aproximado", "nota": "Gado taurino, sem cupim. Alternativa para fogo lento: pecho ou asado." }
+        "espanha": {
+          "nome": "Sem equivalente",
+          "equivalencia": "aproximado",
+          "nota": "Nenhuma tabela de despiece espanhola traz giba: o gado de corte é taurino. O \"morrillo\" não é cupim."
+        },
+        "mexico": {
+          "nome": "Giba / joroba",
+          "equivalencia": "equivalente",
+          "nota": "Mesma corcova zebuína. Nenhuma fonte mexicana a descreve por músculo; a identificação vem da localização."
+        },
+        "argentina": {
+          "nome": "Sem equivalente",
+          "equivalencia": "aproximado",
+          "nota": "Não há no nomenclador oficial. A giba só aparece em gado zebuíno do Norte e é marginal."
+        },
+        "uruguai": {
+          "nome": "Não existe no varejo",
+          "equivalencia": "aproximado",
+          "nota": "Gado taurino, sem cupim. Alternativa para fogo lento: pecho ou asado."
+        }
       },
       "maciez": 3,
       "gordura": "alta",
-      "preparos": ["lento", "forno", "defumacao", "grelha"],
+      "preparos": [
+        "lento",
+        "forno",
+        "defumacao",
+        "grelha"
+      ],
       "sugestao": "Fogo baixo e longo: 6–8 h embrulhado no papel-manteiga/alumínio ou defumado a 110–120 °C. Fatiar contra a fibra."
     },
     {
@@ -79,17 +308,41 @@
       "animal": "boi",
       "numero_no_mapa": 3,
       "nome_br": "Acém",
-      "apelidos_br": ["miolo do acém"],
+      "apelidos_br": [
+        "miolo do acém"
+      ],
       "nome_us": "Chuck roll / chuck eye (bifes: chuck eye steak, Denver steak)",
       "nomes_es": {
-        "espanha": { "nome": "Aguja", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "Diezmillo", "equivalencia": "equivalente", "nota": "" },
-        "argentina": { "nome": "Aguja", "equivalencia": "aproximado", "nota": "Costuma vir com osso (aguja con hueso); o acém brasileiro é desossado." },
-        "uruguai": { "nome": "Aguja", "equivalencia": "aproximado", "nota": "Costuma vir com osso; o acém brasileiro é desossado." }
+        "espanha": {
+          "nome": "Aguja",
+          "equivalencia": "equivalente",
+          "nota": "Ocupa as 5 primeiras vértebras dorsais, como o acém. Alguns açougues incluem o morrillo. Categoria 1ª B."
+        },
+        "mexico": {
+          "nome": "Diezmillo / rollo de diezmillo",
+          "equivalencia": "aproximado",
+          "nota": "Equivale ao chuck roll. Pode incluir o cogote e não tem o serrátil ventral do acém brasileiro. Cuidado: \"aguja\" no México é costela, não acém."
+        },
+        "argentina": {
+          "nome": "Aguja",
+          "equivalencia": "aproximado",
+          "nota": "SENASA 2303: D1–D3, com subescapular opcional. O acém brasileiro vai até a 5ª torácica e inclui o trapézio torácico. O balcão também diz \"roast beef\"."
+        },
+        "uruguai": {
+          "nome": "Aguja",
+          "equivalencia": "equivalente",
+          "nota": "Manual do INAC: aguja = chuck roll (sem osso) e chuck square cut (com osso)."
+        }
       },
       "maciez": 2,
       "gordura": "media",
-      "preparos": ["pressao", "lento", "moido", "forno", "grelha"],
+      "preparos": [
+        "pressao",
+        "lento",
+        "moido",
+        "forno",
+        "grelha"
+      ],
       "sugestao": "Base de carne de panela e ensopado (pressão ~35 min em cubos). O miolo, em bifes grossos, aguenta grelha como chuck eye."
     },
     {
@@ -97,17 +350,41 @@
       "animal": "boi",
       "numero_no_mapa": 4,
       "nome_br": "Paleta",
-      "apelidos_br": ["braço", "pá"],
+      "apelidos_br": [
+        "braço",
+        "pá"
+      ],
       "nome_us": "Shoulder clod (chuck shoulder / shoulder roast)",
       "nomes_es": {
-        "espanha": { "nome": "Espaldilla", "equivalencia": "aproximado", "nota": "Na Espanha a região é vendida em peças menores; verificar qual pedir." },
-        "mexico": { "nome": "Paleta / espaldilla", "equivalencia": "equivalente", "nota": "" },
-        "argentina": { "nome": "Paleta", "equivalencia": "equivalente", "nota": "Subdividida em centro de paleta, marucha, chingolo etc." },
-        "uruguai": { "nome": "Paleta", "equivalencia": "equivalente", "nota": "" }
+        "espanha": {
+          "nome": "Espaldilla / paletilla",
+          "equivalencia": "aproximado",
+          "nota": "A Espanha vende subpeças (espaldilla, llana, pez, brazuelo, morcillo), não a paleta inteira."
+        },
+        "mexico": {
+          "nome": "Planchuela (shoulder clod)",
+          "equivalencia": "aproximado",
+          "nota": "\"Paleta\" no México pode significar o dianteiro inteiro. A planchuela soma o tríceps e a raquete (infraespinhoso)."
+        },
+        "argentina": {
+          "nome": "Paleta (carnaza de paleta)",
+          "equivalencia": "aproximado",
+          "nota": "Na Argentina a paleta é dividida músculo a músculo: carnaza de paleta, chingolo, marucha, tapa de aguja e brazuelo. No balcão, \"paleta\" costuma ser só a carnaza."
+        },
+        "uruguai": {
+          "nome": "Paleta",
+          "equivalencia": "equivalente",
+          "nota": ""
+        }
       },
       "maciez": 2,
       "gordura": "baixa",
-      "preparos": ["pressao", "lento", "forno", "moido"],
+      "preparos": [
+        "pressao",
+        "lento",
+        "forno",
+        "moido"
+      ],
       "sugestao": "Carne de panela, desfiada e moída magra. Assada inteira: forno coberto 160 °C, 2 h 30+."
     },
     {
@@ -115,17 +392,39 @@
       "animal": "boi",
       "numero_no_mapa": 5,
       "nome_br": "Miolo da paleta",
-      "apelidos_br": ["raquete", "coração da paleta"],
-      "nome_us": "Top blade / flat iron steak",
+      "apelidos_br": [
+        "coração da paleta"
+      ],
+      "nome_us": "Clod heart / shoulder center (IMPS 114E). A raquete é outro músculo: top blade / flat iron",
       "nomes_es": {
-        "espanha": { "nome": "Sem nome padronizado (pedir 'flat iron')", "equivalencia": "aproximado", "nota": "Sai da espaldilla; verificar. Açougues modernos entendem 'flat iron'." },
-        "mexico": { "nome": "Flat iron", "equivalencia": "aproximado", "nota": "Aparece com o nome americano em cortes finos; verificar." },
-        "argentina": { "nome": "Marucha (verificar)", "equivalencia": "aproximado", "nota": "Algumas tabelas associam marucha ao flat iron, outras a outro músculo da paleta. Verificar." },
-        "uruguai": { "nome": "Marucha (verificar)", "equivalencia": "aproximado", "nota": "Mesma dúvida da Argentina. Verificar." }
+        "espanha": {
+          "nome": "Espaldilla (cantero)",
+          "equivalencia": "aproximado",
+          "nota": "Não há nome próprio confirmado para o tríceps; fica dentro da espaldilla. A raquete (infraespinhoso) é provavelmente a \"llana\", mas as fontes se contradizem."
+        },
+        "mexico": {
+          "nome": "Planchuela",
+          "equivalencia": "aproximado",
+          "nota": "Sem nome tradicional para o tríceps isolado: é vendido dentro da planchuela. A raquete aparece como top blade / flat iron."
+        },
+        "argentina": {
+          "nome": "Centro de carnaza de paleta",
+          "equivalencia": "equivalente",
+          "nota": "SENASA 2306: tríceps braquial. A marucha NÃO é o miolo: é o infraespinhoso, a raquete."
+        },
+        "uruguai": {
+          "nome": "Marucha (= raquete)",
+          "equivalencia": "aproximado",
+          "nota": "Pelo INAC, a marucha (cód. 2303, blade oyster) é o infraespinhoso, ou seja, a raquete e não o miolo. O nome do tríceps não foi confirmado para o Uruguai."
+        }
       },
       "maciez": 4,
       "gordura": "media",
-      "preparos": ["grelha", "bife", "frigideira"],
+      "preparos": [
+        "grelha",
+        "bife",
+        "frigideira"
+      ],
       "sugestao": "Tirar o nervo central e tratar como bife alto: selar forte e servir mal passado."
     },
     {
@@ -133,17 +432,41 @@
       "animal": "boi",
       "numero_no_mapa": 6,
       "nome_br": "Peito",
-      "apelidos_br": ["ponta de peito"],
+      "apelidos_br": [
+        "ponta de peito"
+      ],
       "nome_us": "Brisket (point / flat)",
       "nomes_es": {
-        "espanha": { "nome": "Pecho", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "Pecho", "equivalencia": "equivalente", "nota": "" },
-        "argentina": { "nome": "Pecho", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Pecho", "equivalencia": "equivalente", "nota": "" }
+        "espanha": {
+          "nome": "Pecho + aleta",
+          "equivalencia": "aproximado",
+          "nota": "Pecho (esterno e cartilagens) + aleta (\"bajada de pecho\"); o peito brasileiro é a soma dos dois."
+        },
+        "mexico": {
+          "nome": "Pecho / brisket",
+          "equivalencia": "equivalente",
+          "nota": "Peitorais profundo e superficial (Montero et al., 2014)."
+        },
+        "argentina": {
+          "nome": "Pecho",
+          "equivalencia": "equivalente",
+          "nota": "SENASA 2312/2314: peitorais e intercostais. Em Mendoza, \"pecho\" pode designar a tapa de asado."
+        },
+        "uruguai": {
+          "nome": "Pecho",
+          "equivalencia": "equivalente",
+          "nota": ""
+        }
       },
       "maciez": 2,
       "gordura": "alta",
-      "preparos": ["defumacao", "lento", "forno", "pressao", "caldo"],
+      "preparos": [
+        "defumacao",
+        "lento",
+        "forno",
+        "pressao",
+        "caldo"
+      ],
       "sugestao": "Defumado estilo texano a 110–120 °C até ~95 °C interno, descanso longo. Também ótimo em cozido e na pressão."
     },
     {
@@ -151,17 +474,39 @@
       "animal": "boi",
       "numero_no_mapa": 7,
       "nome_br": "Músculo dianteiro",
-      "apelidos_br": ["ossobuco (fatia com osso)"],
+      "apelidos_br": [
+        "ossobuco (fatia com osso)"
+      ],
       "nome_us": "Fore shank (shank cross cut / osso buco)",
       "nomes_es": {
-        "espanha": { "nome": "Morcillo", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "Chambarete", "equivalencia": "equivalente", "nota": "Geralmente sem distinção entre dianteiro e traseiro." },
-        "argentina": { "nome": "Brazuelo / osobuco", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Brazuelo / osobuco", "equivalencia": "aproximado", "nota": "Verificar: 'garrón' pode ser usado para os dois." }
+        "espanha": {
+          "nome": "Morcillo (delantero)",
+          "equivalencia": "aproximado",
+          "nota": "Músculos do antebraço (CITA-Aragón). O brazuelo tem definição conflitante entre fontes."
+        },
+        "mexico": {
+          "nome": "Chambarete de mano",
+          "equivalencia": "equivalente",
+          "nota": "Foreshank: rádio e ulna, extensores e flexores. \"Brazuelo\" é termo argentino, não mexicano."
+        },
+        "argentina": {
+          "nome": "Brazuelo / osobuco",
+          "equivalencia": "equivalente",
+          "nota": "SENASA 2310: úmero, rádio, ulna. Com osso em rodelas: osobuco (também \"caracú\" em Santa Fe)."
+        },
+        "uruguai": {
+          "nome": "Brazuelo / osobuco",
+          "equivalencia": "equivalente",
+          "nota": "O INAC separa brazuelo (dianteiro, 'shin') de garrón (traseiro, 'shank'); no varejo 'garrón' às vezes serve para os dois."
+        }
       },
       "maciez": 1,
       "gordura": "baixa",
-      "preparos": ["pressao", "lento", "caldo"],
+      "preparos": [
+        "pressao",
+        "lento",
+        "caldo"
+      ],
       "sugestao": "Ossobuco braseado 2 h 30–3 h ou 45 min na pressão. Base excelente para caldo e sopa."
     },
     {
@@ -169,17 +514,42 @@
       "animal": "boi",
       "numero_no_mapa": 8,
       "nome_br": "Costela",
-      "apelidos_br": ["costela de ripa", "costela janela", "costela do dianteiro"],
+      "apelidos_br": [
+        "costela de ripa",
+        "costela janela",
+        "costela do dianteiro"
+      ],
       "nome_us": "Chuck short ribs / rib short ribs (só osso: back ribs)",
       "nomes_es": {
-        "espanha": { "nome": "Costillar / costilla", "equivalencia": "aproximado", "nota": "Costuma ser vendida em porções ou tiras; verificar o recorte." },
-        "mexico": { "nome": "Costilla / agujas", "equivalencia": "aproximado", "nota": "'Agujas' são tiras transversais de costela para grelha." },
-        "argentina": { "nome": "Asado / tira de asado", "equivalencia": "aproximado", "nota": "Asado é a costela em tiras transversais finas; peça inteira: 'costillar' ou 'asado entero'." },
-        "uruguai": { "nome": "Asado de tira", "equivalencia": "aproximado", "nota": "Mesmo padrão argentino; peça inteira: 'asado entero'." }
+        "espanha": {
+          "nome": "Costillar",
+          "equivalencia": "aproximado",
+          "nota": "O costillar espanhol (3ª categoria) não é separado na 5ª/6ª costela como no Brasil."
+        },
+        "mexico": {
+          "nome": "Costillas cortas de espaldilla",
+          "equivalencia": "aproximado",
+          "nota": "Chuck short ribs (costelas 2 a 5). \"Costilla cargada\" tem sentidos conflitantes entre fontes."
+        },
+        "argentina": {
+          "nome": "Asado / tira de asado",
+          "equivalencia": "aproximado",
+          "nota": "O asado argentino é a parrilha costal inteira; a costela do dianteiro corresponde à porção cranial. \"Costillar\" é o outro nome."
+        },
+        "uruguai": {
+          "nome": "Asado de tira",
+          "equivalencia": "aproximado",
+          "nota": "Mesmo padrão argentino; INAC: asado (cód. 1695, rib plate). Peça inteira: 'asado entero'."
+        }
       },
       "maciez": 2,
       "gordura": "alta",
-      "preparos": ["grelha", "lento", "defumacao", "pressao"],
+      "preparos": [
+        "grelha",
+        "lento",
+        "defumacao",
+        "pressao"
+      ],
       "sugestao": "Fogo de chão ou bafo, 4–6 h, osso para o fogo. Em tira de asado: brasa forte direta, poucos minutos."
     },
     {
@@ -187,17 +557,42 @@
       "animal": "boi",
       "numero_no_mapa": 9,
       "nome_br": "Bife ancho",
-      "apelidos_br": ["entrecôte", "ancho", "contrafilé do dianteiro"],
+      "apelidos_br": [
+        "entrecôte",
+        "ancho",
+        "contrafilé do dianteiro"
+      ],
       "nome_us": "Ribeye steak (com osso: bone-in ribeye, cowboy, tomahawk; peça: prime rib)",
       "nomes_es": {
-        "espanha": { "nome": "Lomo alto / entrecot", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "Rib eye", "equivalencia": "equivalente", "nota": "" },
-        "argentina": { "nome": "Ojo de bife / bife ancho", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Ojo de bife / bife ancho", "equivalencia": "equivalente", "nota": "" }
+        "espanha": {
+          "nome": "Lomo alto / chuletón",
+          "equivalencia": "aproximado",
+          "nota": "O lomo alto cobre da 6ª à 13ª costela, mais que o ancho (6ª–10ª). Com osso: chuletón."
+        },
+        "mexico": {
+          "nome": "Rib eye / ojo de costilla",
+          "equivalencia": "aproximado",
+          "nota": "O rib eye americano vai da 6ª à 12ª costela, o ancho brasileiro só até a 10ª. \"Lomo alto\" é termo espanhol."
+        },
+        "argentina": {
+          "nome": "Ojo de bife / bife ancho",
+          "equivalencia": "aproximado",
+          "nota": "O núcleo muscular é o mesmo, mas o SENASA admite de 4 a 7 costelas, a partir da D4. \"Ojo de bife\" é o ancho sem a tapa."
+        },
+        "uruguai": {
+          "nome": "Ojo de bife / bife ancho",
+          "equivalencia": "equivalente",
+          "nota": ""
+        }
       },
       "maciez": 4,
       "gordura": "alta",
-      "preparos": ["grelha", "bife", "frigideira", "forno"],
+      "preparos": [
+        "grelha",
+        "bife",
+        "frigideira",
+        "forno"
+      ],
       "sugestao": "Bife de 3–4 cm em brasa forte ou chapa muito quente, 5 min de descanso. Prime rib: forno 120 °C até 52–54 °C e selagem no fim."
     },
     {
@@ -205,17 +600,41 @@
       "animal": "boi",
       "numero_no_mapa": 10,
       "nome_br": "Contrafilé",
-      "apelidos_br": ["chorizo", "New York"],
+      "apelidos_br": [
+        "chorizo",
+        "New York"
+      ],
       "nome_us": "Strip loin / New York strip steak (com filé e osso: T-bone, porterhouse)",
       "nomes_es": {
-        "espanha": { "nome": "Lomo bajo", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "New York", "equivalencia": "equivalente", "nota": "Nome americano é o usual no açougue mexicano." },
-        "argentina": { "nome": "Bife de chorizo / bife angosto", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Bife angosto / bife de chorizo", "equivalencia": "equivalente", "nota": "" }
+        "espanha": {
+          "nome": "Lomo bajo / entrecot",
+          "equivalencia": "aproximado",
+          "nota": "Lomo bajo = região lombar. Pela definição brasileira (que inclui o ancho), o contrafilé equivale a lomo alto + lomo bajo."
+        },
+        "mexico": {
+          "nome": "New York / lomo (strip loin)",
+          "equivalencia": "aproximado",
+          "nota": "Equivale ao contrafilé lombar do varejo brasileiro. T-bone e porterhouse são o strip com filete e osso."
+        },
+        "argentina": {
+          "nome": "Bife angosto / bife de chorizo",
+          "equivalencia": "aproximado",
+          "nota": "O bife angosto é o contrafilé sem o ancho. O contrafilé brasileiro inteiro = bife ancho + bife angosto."
+        },
+        "uruguai": {
+          "nome": "Bife angosto / bife de chorizo",
+          "equivalencia": "equivalente",
+          "nota": ""
+        }
       },
       "maciez": 4,
       "gordura": "media",
-      "preparos": ["grelha", "bife", "frigideira", "forno"],
+      "preparos": [
+        "grelha",
+        "bife",
+        "frigideira",
+        "forno"
+      ],
       "sugestao": "Manter a capa e cortar alto (3 cm+); riscar a gordura antes. Peça inteira: 180 °C até 52 °C interno."
     },
     {
@@ -223,17 +642,40 @@
       "animal": "boi",
       "numero_no_mapa": 11,
       "nome_br": "Filé mignon",
-      "apelidos_br": ["filé"],
+      "apelidos_br": [
+        "filé"
+      ],
       "nome_us": "Tenderloin (filet mignon; peça: whole tenderloin)",
       "nomes_es": {
-        "espanha": { "nome": "Solomillo", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "Filete", "equivalencia": "equivalente", "nota": "" },
-        "argentina": { "nome": "Lomo", "equivalencia": "equivalente", "nota": "Atenção: 'lomo' aqui é o filé, não o lombo." },
-        "uruguai": { "nome": "Lomo", "equivalencia": "equivalente", "nota": "Atenção: 'lomo' aqui é o filé, não o lombo." }
+        "espanha": {
+          "nome": "Solomillo",
+          "equivalencia": "equivalente",
+          "nota": "Mesma peça (psoas e ilíaco). A \"aleta del solomillo\" é a ponta dele, não a aleta do peito."
+        },
+        "mexico": {
+          "nome": "Filete",
+          "equivalencia": "equivalente",
+          "nota": "Psoas maior, psoas menor e ilíaco. No Noroeste: caña de filete, cabrería."
+        },
+        "argentina": {
+          "nome": "Lomo",
+          "equivalencia": "equivalente",
+          "nota": "SENASA 2454: psoas maior, menor e ilíaco. \"Solomillo\" é termo espanhol."
+        },
+        "uruguai": {
+          "nome": "Lomo",
+          "equivalencia": "equivalente",
+          "nota": "Atenção: 'lomo' aqui é o filé, não o lombo."
+        }
       },
       "maciez": 5,
       "gordura": "baixa",
-      "preparos": ["bife", "frigideira", "grelha", "forno"],
+      "preparos": [
+        "bife",
+        "frigideira",
+        "grelha",
+        "forno"
+      ],
       "sugestao": "Medalhões de 4 cm selados e finalizados no forno; inteiro a 200 °C até 50–52 °C interno."
     },
     {
@@ -241,17 +683,42 @@
       "animal": "boi",
       "numero_no_mapa": 12,
       "nome_br": "Ponta de agulha",
-      "apelidos_br": ["costela minga", "costela do traseiro"],
+      "apelidos_br": [
+        "costela minga",
+        "costela do traseiro"
+      ],
       "nome_us": "Short plate (plate short ribs; desossada: navel)",
       "nomes_es": {
-        "espanha": { "nome": "Falda (parte com costela)", "equivalencia": "aproximado", "nota": "A falda espanhola abrange toda a parede abdominal; verificar." },
-        "mexico": { "nome": "Costilla (parte baixa)", "equivalencia": "aproximado", "nota": "Sem nome de varejo padronizado; verificar. 'Falda' no México é o flank." },
-        "argentina": { "nome": "Falda", "equivalencia": "aproximado", "nota": "Parte ventral da costela; verificar o recorte." },
-        "uruguai": { "nome": "Falda", "equivalencia": "aproximado", "nota": "Verificar o recorte." }
+        "espanha": {
+          "nome": "Falda + costillar",
+          "equivalencia": "aproximado",
+          "nota": "Falda = parede abdominal; a parte com costelas é o costillar. Ambos são 3ª categoria."
+        },
+        "mexico": {
+          "nome": "Costillar / agujas cortas + falda",
+          "equivalencia": "aproximado",
+          "nota": "As agujas cortas têm 7 costelas e excluem o flanco, vendido à parte como falda. \"Aguja\" no México é costela, não acém."
+        },
+        "argentina": {
+          "nome": "Asado + falda + vacío",
+          "equivalencia": "aproximado",
+          "nota": "Na Argentina a região é vendida em três peças separadas: porção caudal do asado, falda e vacío."
+        },
+        "uruguai": {
+          "nome": "Falda (con hueso / sin hueso)",
+          "equivalencia": "equivalente",
+          "nota": "INAC: falda sin hueso (2473) e con hueso (1473) = 'brisket navel plate'."
+        }
       },
       "maciez": 2,
       "gordura": "alta",
-      "preparos": ["grelha", "lento", "pressao", "caldo", "defumacao"],
+      "preparos": [
+        "grelha",
+        "lento",
+        "pressao",
+        "caldo",
+        "defumacao"
+      ],
       "sugestao": "Costela minga no fogo de chão ou bafo, 4–5 h. A gordura entremeada é ótima para cozido e puchero."
     },
     {
@@ -262,14 +729,34 @@
       "apelidos_br": [],
       "nome_us": "Outside skirt steak (skirt steak)",
       "nomes_es": {
-        "espanha": { "nome": "Entraña", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "Arrachera (de diafragma)", "equivalencia": "equivalente", "nota": "A tradicional é o diafragma, mas no supermercado muita 'arrachera' é flap/inside skirt. Verificar." },
-        "argentina": { "nome": "Entraña", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Entraña", "equivalencia": "equivalente", "nota": "" }
+        "espanha": {
+          "nome": "Entraña",
+          "equivalencia": "equivalente",
+          "nota": "Mesmo músculo. Entraña fina = porção costal; gruesa = pilares."
+        },
+        "mexico": {
+          "nome": "Arrachera",
+          "equivalencia": "equivalente",
+          "nota": "Porção costal do diafragma (outside skirt). No varejo o nome também cobre a inside skirt. Os pilares são a \"arrachera gallo\"."
+        },
+        "argentina": {
+          "nome": "Entraña (fina)",
+          "equivalencia": "equivalente",
+          "nota": "Porção carnosa costal do diafragma. A entraña gruesa são os pilares, o lombinho brasileiro."
+        },
+        "uruguai": {
+          "nome": "Entraña (fina)",
+          "equivalencia": "equivalente",
+          "nota": "INAC: entraña fina (cód. 2190) = outside skirt. 'Entraña gruesa' (2180) é o hanging tender."
+        }
       },
       "maciez": 3,
       "gordura": "media",
-      "preparos": ["grelha", "frigideira", "bife"],
+      "preparos": [
+        "grelha",
+        "frigideira",
+        "bife"
+      ],
       "sugestao": "Tirar a membrana; brasa fortíssima, 2–3 min por lado. Fatiar contra a fibra, na diagonal."
     },
     {
@@ -278,16 +765,36 @@
       "numero_no_mapa": 14,
       "nome_br": "Matambre",
       "apelidos_br": [],
-      "nome_us": "Rose meat / cutaneous trunci (raro no varejo — verificar)",
+      "nome_us": "Rose meat (cutaneus trunci; raro no varejo)",
       "nomes_es": {
-        "espanha": { "nome": "Sem corte de varejo equivalente", "equivalencia": "aproximado", "nota": "Músculo fino sob o couro, sobre as costelas; raramente separado. Verificar." },
-        "mexico": { "nome": "Matambre (pouco comum)", "equivalencia": "aproximado", "nota": "Aparece em açougues de estilo argentino. Verificar." },
-        "argentina": { "nome": "Matambre", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Matambre", "equivalencia": "equivalente", "nota": "" }
+        "espanha": {
+          "nome": "Sem equivalente",
+          "equivalencia": "aproximado",
+          "nota": "Não há corte espanhol do cutâneo do tronco. Os \"equivalentes\" que circulam (secreto, aleta, falda, vacío) são contraditórios."
+        },
+        "mexico": {
+          "nome": "Suadero",
+          "equivalencia": "equivalente",
+          "nota": "Mesmo músculo (cutaneus trunci; Huerta-Leidenz et al., 2016). Nas taquerias o nome às vezes cobre outras peças gordurosas."
+        },
+        "argentina": {
+          "nome": "Matambre",
+          "equivalencia": "equivalente",
+          "nota": "SENASA 2317: músculo cutâneo do tronco. Em Córdoba: \"manta\"."
+        },
+        "uruguai": {
+          "nome": "Matambre",
+          "equivalencia": "equivalente",
+          "nota": "INAC: matambre = cutaneus trunci (cód. 2196, 'rose meat')."
+        }
       },
       "maciez": 2,
       "gordura": "media",
-      "preparos": ["grelha", "lento", "forno"],
+      "preparos": [
+        "grelha",
+        "lento",
+        "forno"
+      ],
       "sugestao": "Grelha em fogo baixo e longo, gordura para baixo, até amaciar; ou enrolado recheado (arrollado), cozido e assado."
     },
     {
@@ -295,17 +802,39 @@
       "animal": "boi",
       "numero_no_mapa": 15,
       "nome_br": "Fraldinha",
-      "apelidos_br": ["vazio (RS)"],
+      "apelidos_br": [
+        "vazio (RS)"
+      ],
       "nome_us": "Bottom sirloin flap (flap meat / sirloin flap)",
       "nomes_es": {
-        "espanha": { "nome": "Vacío", "equivalencia": "aproximado", "nota": "Pode incluir a falda; verificar se é a parte grossa. Verificar também 'bavette'." },
-        "mexico": { "nome": "Arrachera (comercial)", "equivalencia": "aproximado", "nota": "Muita 'arrachera' de supermercado é este corte; a tradicional é o diafragma. Verificar." },
-        "argentina": { "nome": "Vacío", "equivalencia": "aproximado", "nota": "Vacío é peça maior (flap + flank + parede abdominal); a fraldinha é a parte mais grossa. Não confundir com entraña." },
-        "uruguai": { "nome": "Vacío", "equivalencia": "aproximado", "nota": "Vacío é peça maior; a fraldinha é a parte mais grossa." }
+        "espanha": {
+          "nome": "Entraña / vacío",
+          "equivalencia": "aproximado",
+          "nota": "No sentido oficial (diafragma) = entraña. No sentido do Sudeste (oblíquo interno) não há nome tradicional; \"vacío/bavette\" é termo de churrasco importado."
+        },
+        "mexico": {
+          "nome": "Arrachera / vacío",
+          "equivalencia": "aproximado",
+          "nota": "Sentido oficial (diafragma) = arrachera. Sentido do Sudeste (oblíquo interno) = vacío / flap meat, nome importado."
+        },
+        "argentina": {
+          "nome": "Medialuna de vacío",
+          "equivalencia": "aproximado",
+          "nota": "O vacío argentino reúne 4 músculos; a fraldinha do Sudeste (oblíquo interno) é só uma parte dele. No sentido oficial (diafragma) = entraña fina."
+        },
+        "uruguai": {
+          "nome": "Vacío",
+          "equivalencia": "aproximado",
+          "nota": "Mesmo critério do INAC: o vacío abrange fraldinha e fraldão. Não há tradução 1:1."
+        }
       },
       "maciez": 3,
       "gordura": "media",
-      "preparos": ["grelha", "forno", "frigideira"],
+      "preparos": [
+        "grelha",
+        "forno",
+        "frigideira"
+      ],
       "sugestao": "Inteira em fogo médio-alto, mal passada a ao ponto; fatiar contra a fibra. Aceita bem marinada."
     },
     {
@@ -314,16 +843,37 @@
       "numero_no_mapa": 16,
       "nome_br": "Fraldão",
       "apelidos_br": [],
-      "nome_us": "Flank steak",
+      "nome_us": "Sem equivalente oficial (o flank steak americano é o bife do vazio)",
       "nomes_es": {
-        "espanha": { "nome": "Falda", "equivalencia": "aproximado", "nota": "A falda espanhola é mais ampla; verificar." },
-        "mexico": { "nome": "Falda", "equivalencia": "equivalente", "nota": "" },
-        "argentina": { "nome": "Parte do vacío", "equivalencia": "aproximado", "nota": "Raramente vendido separado; pedir a parte fina do vacío. Verificar." },
-        "uruguai": { "nome": "Parte do vacío", "equivalencia": "aproximado", "nota": "Raramente vendido separado. Verificar." }
+        "espanha": {
+          "nome": "Sem equivalente claro",
+          "equivalencia": "aproximado",
+          "nota": "O fraldão não tem definição estável; na Espanha tudo isso cai em \"falda\"."
+        },
+        "mexico": {
+          "nome": "Falda / aldilla",
+          "equivalencia": "aproximado",
+          "nota": "Classificação provisória: se o fraldão for o flanco, a falda mexicana é a peça mais próxima."
+        },
+        "argentina": {
+          "nome": "Sem equivalente claro",
+          "equivalencia": "aproximado",
+          "nota": "Sem definição oficial no Brasil nem na Argentina. Se for a parede abdominal inteira, aproxima-se do vacío (não confirmado)."
+        },
+        "uruguai": {
+          "nome": "Sem equivalente claro",
+          "equivalencia": "aproximado",
+          "nota": "O fraldão não tem definição oficial. O vacío do INAC abrange a região, mas não há tradução 1:1."
+        }
       },
       "maciez": 3,
       "gordura": "baixa",
-      "preparos": ["grelha", "frigideira", "caldo", "lento"],
+      "preparos": [
+        "grelha",
+        "frigideira",
+        "caldo",
+        "lento"
+      ],
       "sugestao": "Marinar e grelhar rápido em fogo alto, fatiar fino contra a fibra; ou cozinhar e desfiar (falda deshebrada)."
     },
     {
@@ -334,14 +884,34 @@
       "apelidos_br": [],
       "nome_us": "Top sirloin cap / coulotte (picanha)",
       "nomes_es": {
-        "espanha": { "nome": "Picaña / tapilla", "equivalencia": "aproximado", "nota": "'Tapilla' é o nome tradicional (verificar); confirmar se mantêm a capa de gordura." },
-        "mexico": { "nome": "Picaña", "equivalencia": "equivalente", "nota": "Comum em cortes finos e churrascarias." },
-        "argentina": { "nome": "Tapa de cuadril", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Picaña / tapa de cuadril", "equivalencia": "equivalente", "nota": "" }
+        "espanha": {
+          "nome": "Tapilla / picaña",
+          "equivalencia": "equivalente",
+          "nota": "Porção cranial do glúteo-bíceps. A tapilla tradicional é vendida sem a capa de gordura. Não confundir com \"tapa\", que é o coxão mole."
+        },
+        "mexico": {
+          "nome": "Tapa de aguayón / picaña",
+          "equivalencia": "equivalente",
+          "nota": "Bíceps femoral proximal (IMPS 184D). \"Tapa de cuadril\" é termo argentino."
+        },
+        "argentina": {
+          "nome": "Tapa de cuadril (picanha)",
+          "equivalencia": "equivalente",
+          "nota": "SENASA 2460: porção dorsal do bíceps femoral. O próprio nomenclador inclui \"Picanha\" no nome."
+        },
+        "uruguai": {
+          "nome": "Picaña / tapa de cuadril",
+          "equivalencia": "equivalente",
+          "nota": ""
+        }
       },
       "maciez": 4,
       "gordura": "alta",
-      "preparos": ["grelha", "forno", "bife"],
+      "preparos": [
+        "grelha",
+        "forno",
+        "bife"
+      ],
       "sugestao": "Bifes de dois dedos no espeto com sal grosso, ou inteira em fogo indireto até 52–54 °C. Fatiar contra a fibra."
     },
     {
@@ -349,17 +919,42 @@
       "animal": "boi",
       "numero_no_mapa": 18,
       "nome_br": "Alcatra",
-      "apelidos_br": ["miolo da alcatra", "baby beef (recorte)", "bombom (recorte)"],
+      "apelidos_br": [
+        "miolo da alcatra",
+        "baby beef (recorte)",
+        "bombom (recorte)"
+      ],
       "nome_us": "Top sirloin (top sirloin butt / top sirloin steak)",
       "nomes_es": {
-        "espanha": { "nome": "Cadera", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "Aguayón", "equivalencia": "aproximado", "nota": "O recorte do aguayón varia; verificar." },
-        "argentina": { "nome": "Corazón de cuadril", "equivalencia": "aproximado", "nota": "O cuadril inteiro inclui picanha e maminha; pedir 'corazón de cuadril' para o miolo." },
-        "uruguai": { "nome": "Corazón de cuadril", "equivalencia": "aproximado", "nota": "O cuadril inteiro inclui picanha e maminha." }
+        "espanha": {
+          "nome": "Cadera + rabillo + tapilla",
+          "equivalencia": "aproximado",
+          "nota": "A cadera em sentido estrito é só o coração da alcatra. A alcatra brasileira inteira = cadera + rabillo (maminha) + tapilla (picanha)."
+        },
+        "mexico": {
+          "nome": "Aguayón (con tapa) + empuje",
+          "equivalencia": "aproximado",
+          "nota": "A alcatra brasileira completa = aguayón com tapa + empuje (a maminha fica no bottom sirloin). \"Cuadril\" é termo argentino."
+        },
+        "argentina": {
+          "nome": "Cuadril con colita",
+          "equivalencia": "equivalente",
+          "nota": "SENASA 2456 (peça completa). No balcão, \"cuadril\" costuma ser a peça sem colita; \"corazón de cuadril\" = só o glúteo médio."
+        },
+        "uruguai": {
+          "nome": "Cuadril sin tapa / corazón de cuadril",
+          "equivalencia": "aproximado",
+          "nota": "INAC: cuadril sin tapa (cód. 2121) = alcatra sem picanha; corazón de cuadril (2093) = só o miolo."
+        }
       },
       "maciez": 4,
       "gordura": "baixa",
-      "preparos": ["grelha", "bife", "frigideira", "forno"],
+      "preparos": [
+        "grelha",
+        "bife",
+        "frigideira",
+        "forno"
+      ],
       "sugestao": "Miolo em bifes altos ou peça na grelha; baby beef e bombom são as partes mais macias. Pouca gordura: até ao ponto."
     },
     {
@@ -367,17 +962,39 @@
       "animal": "boi",
       "numero_no_mapa": 19,
       "nome_br": "Maminha",
-      "apelidos_br": ["maminha da alcatra"],
+      "apelidos_br": [
+        "maminha da alcatra"
+      ],
       "nome_us": "Tri-tip",
       "nomes_es": {
-        "espanha": { "nome": "Rabillo de cadera", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "Tri-tip", "equivalencia": "equivalente", "nota": "Nome em espanhol varia por região; verificar." },
-        "argentina": { "nome": "Colita de cuadril", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Colita de cuadril", "equivalencia": "equivalente", "nota": "" }
+        "espanha": {
+          "nome": "Rabillo de cadera",
+          "equivalencia": "equivalente",
+          "nota": "Vendido também como \"maminha\" por importadores. O músculo (tensor da fáscia lata) só está confirmado em fonte argentina."
+        },
+        "mexico": {
+          "nome": "Empuje",
+          "equivalencia": "equivalente",
+          "nota": "Tensor da fáscia lata = tri-tip (Montero et al., 2014). Um site usa \"empuje\" para outra peça."
+        },
+        "argentina": {
+          "nome": "Colita de cuadril",
+          "equivalencia": "equivalente",
+          "nota": "SENASA 2461: tensor da fáscia lata. \"Colita\" sozinha é a maminha, não o rabo."
+        },
+        "uruguai": {
+          "nome": "Colita de cuadril",
+          "equivalencia": "equivalente",
+          "nota": ""
+        }
       },
       "maciez": 4,
       "gordura": "media",
-      "preparos": ["grelha", "forno", "defumacao"],
+      "preparos": [
+        "grelha",
+        "forno",
+        "defumacao"
+      ],
       "sugestao": "Inteira em fogo indireto até 54 °C interno. A fibra muda de direção no meio: fatiar em duas partes."
     },
     {
@@ -388,14 +1005,35 @@
       "apelidos_br": [],
       "nome_us": "Knuckle / sirloin tip (round tip)",
       "nomes_es": {
-        "espanha": { "nome": "Babilla", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "Pulpa bola", "equivalencia": "equivalente", "nota": "" },
-        "argentina": { "nome": "Bola de lomo", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Bola de lomo", "equivalencia": "equivalente", "nota": "" }
+        "espanha": {
+          "nome": "Babilla",
+          "equivalencia": "equivalente",
+          "nota": "Quadríceps (reto femoral e vastos). Pliego IGP Cecina de León. \"Bola\" na Espanha é a perna inteira."
+        },
+        "mexico": {
+          "nome": "Pulpa bola / bola",
+          "equivalencia": "equivalente",
+          "nota": "Reto femoral e vastos (knuckle)."
+        },
+        "argentina": {
+          "nome": "Bola de lomo",
+          "equivalencia": "equivalente",
+          "nota": "SENASA 2462: quadríceps femoral."
+        },
+        "uruguai": {
+          "nome": "Bola de lomo",
+          "equivalencia": "equivalente",
+          "nota": ""
+        }
       },
       "maciez": 3,
       "gordura": "baixa",
-      "preparos": ["moido", "bife", "frigideira", "lento"],
+      "preparos": [
+        "moido",
+        "bife",
+        "frigideira",
+        "lento"
+      ],
       "sugestao": "Moído magro (hambúrguer, quibe cru), bife fino e milanesa. Seca rápido: não passar do ponto."
     },
     {
@@ -403,17 +1041,43 @@
       "animal": "boi",
       "numero_no_mapa": 21,
       "nome_br": "Coxão mole",
-      "apelidos_br": ["chã de dentro", "chã", "polpa"],
+      "apelidos_br": [
+        "chã de dentro",
+        "chã",
+        "polpa"
+      ],
       "nome_us": "Top round (inside round; London broil)",
       "nomes_es": {
-        "espanha": { "nome": "Tapa", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "Pulpa (verificar: negra/blanca)", "equivalencia": "aproximado", "nota": "A nomenclatura das 'pulpas' varia por região; pedir 'top round' e verificar." },
-        "argentina": { "nome": "Nalga", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Nalga", "equivalencia": "equivalente", "nota": "" }
+        "espanha": {
+          "nome": "Tapa",
+          "equivalencia": "equivalente",
+          "nota": "Sartório, pectíneo, grácil, adutor, semimembranoso (Pliego IGP Cecina de León). Não confundir com \"tapilla\"."
+        },
+        "mexico": {
+          "nome": "Pulpa negra",
+          "equivalencia": "equivalente",
+          "nota": "Grácil, sartório, adutor, pectíneo e parte do semimembranoso."
+        },
+        "argentina": {
+          "nome": "Nalga de adentro",
+          "equivalencia": "equivalente",
+          "nota": "SENASA 2463. A \"tapa de nalga\" é a capa: grácil + sartório + pectíneo."
+        },
+        "uruguai": {
+          "nome": "Nalga",
+          "equivalencia": "equivalente",
+          "nota": ""
+        }
       },
       "maciez": 3,
       "gordura": "baixa",
-      "preparos": ["bife", "frigideira", "moido", "lento", "forno"],
+      "preparos": [
+        "bife",
+        "frigideira",
+        "moido",
+        "lento",
+        "forno"
+      ],
       "sugestao": "Milanesa, rolê e escalope; peça inteira para rosbife fatiado fino."
     },
     {
@@ -421,17 +1085,40 @@
       "animal": "boi",
       "numero_no_mapa": 22,
       "nome_br": "Coxão duro",
-      "apelidos_br": ["chã de fora"],
-      "nome_us": "Bottom round (outside round / bottom round flat)",
+      "apelidos_br": [
+        "chã de fora"
+      ],
+      "nome_us": "Outside round, flat (IMPS 171B)",
       "nomes_es": {
-        "espanha": { "nome": "Contra / contratapa", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "Pulpa (verificar: negra/blanca)", "equivalencia": "aproximado", "nota": "A nomenclatura das 'pulpas' varia por região; pedir 'bottom round' e verificar." },
-        "argentina": { "nome": "Cuadrada", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Cuadrada", "equivalencia": "aproximado", "nota": "Verificar o nome local." }
+        "espanha": {
+          "nome": "Contra",
+          "equivalencia": "equivalente",
+          "nota": "Bíceps femoral (glúteo-bíceps). Vendida sem o redondo e sem a tapilla."
+        },
+        "mexico": {
+          "nome": "Contra / contracara",
+          "equivalencia": "equivalente",
+          "nota": "Bíceps femoral (outside round flat). Cuidado: \"pulpa blanca\" costuma ser coxão duro + lagarto juntos."
+        },
+        "argentina": {
+          "nome": "Cuadrada (carnaza de cola)",
+          "equivalencia": "equivalente",
+          "nota": "SENASA 2467: bíceps femoral. A \"nalga de afuera\" é cuadrada + peceto."
+        },
+        "uruguai": {
+          "nome": "Cuadrada",
+          "equivalencia": "equivalente",
+          "nota": "INAC: cuadrada (cód. 2050) = 'outside flat', músculo bíceps femoral."
+        }
       },
       "maciez": 2,
       "gordura": "baixa",
-      "preparos": ["lento", "pressao", "moido", "forno"],
+      "preparos": [
+        "lento",
+        "pressao",
+        "moido",
+        "forno"
+      ],
       "sugestao": "Carne de panela, assado de panela e picadinho; fibra longa pede cozimento úmido e longo."
     },
     {
@@ -439,17 +1126,40 @@
       "animal": "boi",
       "numero_no_mapa": 23,
       "nome_br": "Lagarto",
-      "apelidos_br": ["lagarto redondo", "tatu"],
+      "apelidos_br": [
+        "lagarto redondo",
+        "tatu"
+      ],
       "nome_us": "Eye of round",
       "nomes_es": {
-        "espanha": { "nome": "Redondo", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "Cuete", "equivalencia": "equivalente", "nota": "" },
-        "argentina": { "nome": "Peceto", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Peceto", "equivalencia": "equivalente", "nota": "" }
+        "espanha": {
+          "nome": "Redondo",
+          "equivalencia": "equivalente",
+          "nota": "Formado só pelo semitendinoso (Pliego IGP Cecina de León)."
+        },
+        "mexico": {
+          "nome": "Cuete",
+          "equivalencia": "equivalente",
+          "nota": "Semitendinoso. No Noroeste: gusano."
+        },
+        "argentina": {
+          "nome": "Peceto",
+          "equivalencia": "equivalente",
+          "nota": "SENASA 2469: semitendinoso."
+        },
+        "uruguai": {
+          "nome": "Peceto",
+          "equivalencia": "equivalente",
+          "nota": ""
+        }
       },
       "maciez": 2,
       "gordura": "baixa",
-      "preparos": ["forno", "lento", "pressao"],
+      "preparos": [
+        "forno",
+        "lento",
+        "pressao"
+      ],
       "sugestao": "Rosbife ou assado recheado; cru, fatiado bem fino, vira carpaccio. Lagarto ao molho: ~1 h na pressão."
     },
     {
@@ -457,17 +1167,39 @@
       "animal": "boi",
       "numero_no_mapa": 24,
       "nome_br": "Músculo traseiro",
-      "apelidos_br": ["ossobuco (fatia com osso)"],
-      "nome_us": "Hind shank (shank cross cut / osso buco)",
+      "apelidos_br": [
+        "ossobuco (fatia com osso)"
+      ],
+      "nome_us": "Hind shank (IMPS 157); o músculo mole vai no \"heel of round\"",
       "nomes_es": {
-        "espanha": { "nome": "Jarrete", "equivalencia": "equivalente", "nota": "'Morcillo' às vezes é usado para os dois; verificar." },
-        "mexico": { "nome": "Chambarete", "equivalencia": "equivalente", "nota": "Geralmente sem distinção entre dianteiro e traseiro." },
-        "argentina": { "nome": "Garrón / osobuco", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Garrón / osobuco", "equivalencia": "equivalente", "nota": "" }
+        "espanha": {
+          "nome": "Morcillo (trasero) / jarrete",
+          "equivalencia": "aproximado",
+          "nota": "A Espanha não separa músculo duro e mole: o morcillo trasero cobre a perna inteira."
+        },
+        "mexico": {
+          "nome": "Chambarete de pierna",
+          "equivalencia": "aproximado",
+          "nota": "No México o músculo mole (gastrocnêmio) sai com o copete/talón, não com o chambarete."
+        },
+        "argentina": {
+          "nome": "Garrón + tortuguita",
+          "equivalencia": "aproximado",
+          "nota": "Garrón = músculo duro. O músculo mole é vendido à parte como tortuguita. Com osso: osobuco."
+        },
+        "uruguai": {
+          "nome": "Garrón / osobuco",
+          "equivalencia": "equivalente",
+          "nota": ""
+        }
       },
       "maciez": 1,
       "gordura": "baixa",
-      "preparos": ["pressao", "lento", "caldo"],
+      "preparos": [
+        "pressao",
+        "lento",
+        "caldo"
+      ],
       "sugestao": "Como o dianteiro, um pouco mais carnudo: ossobuco braseado, sopa e caldo."
     },
     {
@@ -475,17 +1207,39 @@
       "animal": "boi",
       "numero_no_mapa": 25,
       "nome_br": "Rabo",
-      "apelidos_br": ["rabada"],
+      "apelidos_br": [
+        "rabada"
+      ],
       "nome_us": "Oxtail",
       "nomes_es": {
-        "espanha": { "nome": "Rabo", "equivalencia": "equivalente", "nota": "" },
-        "mexico": { "nome": "Cola de res", "equivalencia": "equivalente", "nota": "" },
-        "argentina": { "nome": "Rabo", "equivalencia": "equivalente", "nota": "" },
-        "uruguai": { "nome": "Rabo", "equivalencia": "equivalente", "nota": "" }
+        "espanha": {
+          "nome": "Rabo",
+          "equivalencia": "equivalente",
+          "nota": "Vértebras coccígeas."
+        },
+        "mexico": {
+          "nome": "Cola de res",
+          "equivalencia": "equivalente",
+          "nota": "Vértebras coccígeas e músculos."
+        },
+        "argentina": {
+          "nome": "Rabo",
+          "equivalencia": "equivalente",
+          "nota": "SENASA 600. \"Colita\" não é rabo: é a maminha."
+        },
+        "uruguai": {
+          "nome": "Rabo",
+          "equivalencia": "equivalente",
+          "nota": ""
+        }
       },
       "maciez": 2,
       "gordura": "alta",
-      "preparos": ["pressao", "lento", "caldo"],
+      "preparos": [
+        "pressao",
+        "lento",
+        "caldo"
+      ],
       "sugestao": "Dourar e cozinhar 3–4 h ou 50–60 min na pressão; desengordurar de um dia para o outro."
     }
   ]
