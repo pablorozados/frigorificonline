@@ -447,7 +447,7 @@
         "uruguai": {
           "nome": "Cogote",
           "equivalencia": "equivalente",
-          "nota": ""
+          "nota": "INAC 2280: vértebras cervicais. No açougue, a base do pescoço (4ª–7ª) é vendida como \"aguja\"."
         }
       },
       "maciez": 1,
@@ -465,7 +465,9 @@
       "animal": "boi",
       "numero_no_mapa": 2,
       "nome_br": "Cupim",
-      "apelidos_br": [],
+      "apelidos_br": [
+        "giba"
+      ],
       "nome_us": "Hump — sem retail cut (só gado zebuíno); substituto: brisket",
       "nomes_es": {
         "espanha": {
@@ -484,9 +486,9 @@
           "nota": "Não há no nomenclador oficial. A giba só aparece em gado zebuíno do Norte e é marginal."
         },
         "uruguai": {
-          "nome": "Não existe no varejo",
+          "nome": "Sem equivalente",
           "equivalencia": "aproximado",
-          "nota": "Gado taurino, sem cupim. Alternativa para fogo lento: pecho ou asado."
+          "nota": "Não existe nos manuais do INAC: mais de 90% do gado abatido é Hereford e Angus, sem giba."
         }
       },
       "maciez": 3,
@@ -527,7 +529,7 @@
         "uruguai": {
           "nome": "Aguja",
           "equivalencia": "equivalente",
-          "nota": "Manual do INAC: aguja = chuck roll (sem osso) e chuck square cut (com osso)."
+          "nota": "INAC 2275 (chuck roll): 1ª–5ª dorsais, como o acém. Com osso: aguja con hueso."
         }
       },
       "maciez": 2,
@@ -569,8 +571,8 @@
         },
         "uruguai": {
           "nome": "Paleta",
-          "equivalencia": "equivalente",
-          "nota": ""
+          "equivalencia": "aproximado",
+          "nota": "INAC 2300: exclui o músculo do dianteiro (o brazuelo é outro corte). A paleta brasileira inclui o brazuelo."
         }
       },
       "maciez": 2,
@@ -609,9 +611,9 @@
           "nota": "SENASA 2306: tríceps braquial. A marucha NÃO é o miolo: é o infraespinhoso, a raquete."
         },
         "uruguai": {
-          "nome": "Marucha (= raquete)",
-          "equivalencia": "aproximado",
-          "nota": "Pelo INAC, a marucha (cód. 2303, blade oyster) é o infraespinhoso, ou seja, a raquete e não o miolo. O nome do tríceps não foi confirmado para o Uruguai."
+          "nome": "Centro de carnaza de paleta",
+          "equivalencia": "equivalente",
+          "nota": "INAC 2302: só tríceps braquial. A raquete é a marucha (2303, infraespinhoso), outro corte. No açougue, \"pulpa de paleta\" é aproximado."
         }
       },
       "maciez": 4,
@@ -651,7 +653,7 @@
         "uruguai": {
           "nome": "Pecho",
           "equivalencia": "equivalente",
-          "nota": ""
+          "nota": "INAC 2323: peitorais superficial e profundo. Subdivide em pecho solapa e pecho sin solapa."
         }
       },
       "maciez": 2,
@@ -691,9 +693,9 @@
           "nota": "SENASA 2310: úmero, rádio, ulna. Com osso em rodelas: osobuco (também \"caracú\" em Santa Fe)."
         },
         "uruguai": {
-          "nome": "Brazuelo / osobuco",
+          "nome": "Brazuelo",
           "equivalencia": "equivalente",
-          "nota": "O INAC separa brazuelo (dianteiro, 'shin') de garrón (traseiro, 'shank'); no varejo 'garrón' às vezes serve para os dois."
+          "nota": "INAC 2361: úmero, rádio e ulna. Cuidado: \"lagarto\" no Uruguai é o bíceps braquial, não o lagarto brasileiro."
         }
       },
       "maciez": 1,
@@ -733,9 +735,9 @@
           "nota": "O asado argentino é a parrilha costal inteira; a costela do dianteiro corresponde à porção cranial. \"Costillar\" é o outro nome."
         },
         "uruguai": {
-          "nome": "Asado de tira",
+          "nome": "Asado delantero (5 costillas)",
           "equivalencia": "aproximado",
-          "nota": "Mesmo padrão argentino; INAC: asado (cód. 1695, rib plate). Peça inteira: 'asado entero'."
+          "nota": "INAC 1960. O \"asado\" uruguaio é a parrilha costal inteira; o recorte de 5 costelas só aparece numa fonte (não confirmado)."
         }
       },
       "maciez": 2,
@@ -776,9 +778,9 @@
           "nota": "O núcleo muscular é o mesmo, mas o SENASA admite de 4 a 7 costelas, a partir da D4. \"Ojo de bife\" é o ancho sem a tapa."
         },
         "uruguai": {
-          "nome": "Ojo de bife / bife ancho",
+          "nome": "Bife ancho",
           "equivalencia": "equivalente",
-          "nota": ""
+          "nota": "INAC 2230 (com tapa) e 2240 (sin tapa): 5ª–10ª dorsais, até uma costela a mais que o ancho brasileiro. \"Ojo de bife\" é o longo dorsal, não um corte."
         }
       },
       "maciez": 4,
@@ -818,9 +820,9 @@
           "nota": "O bife angosto é o contrafilé sem o ancho. O contrafilé brasileiro inteiro = bife ancho + bife angosto."
         },
         "uruguai": {
-          "nome": "Bife angosto / bife de chorizo",
-          "equivalencia": "equivalente",
-          "nota": ""
+          "nome": "Bife ancho + bife angosto (entrecot)",
+          "equivalencia": "aproximado",
+          "nota": "Não existe peça única. O bife angosto (lombares + últimas dorsais) é vendido como \"entrecot\" no Uruguai; o bife ancho cobre o resto."
         }
       },
       "maciez": 4,
@@ -861,7 +863,7 @@
         "uruguai": {
           "nome": "Lomo",
           "equivalencia": "equivalente",
-          "nota": "Atenção: 'lomo' aqui é o filé, não o lombo."
+          "nota": "INAC 2150: psoas maior, menor, ilíaco e quadrado lombar. \"Solomillo\" é nome espanhol."
         }
       },
       "maciez": 5,
@@ -881,7 +883,9 @@
       "nome_br": "Ponta de agulha",
       "apelidos_br": [
         "costela minga",
-        "costela do traseiro"
+        "costela do traseiro",
+        "costelão",
+        "pandorga"
       ],
       "nome_us": "Short plate (plate short ribs; desossada: navel)",
       "nomes_es": {
@@ -901,9 +905,9 @@
           "nota": "Na Argentina a região é vendida em três peças separadas: porção caudal do asado, falda e vacío."
         },
         "uruguai": {
-          "nome": "Falda (con hueso / sin hueso)",
-          "equivalencia": "equivalente",
-          "nota": "INAC: falda sin hueso (2473) e con hueso (1473) = 'brisket navel plate'."
+          "nome": "Asado trasero + vacío + falda",
+          "equivalencia": "aproximado",
+          "nota": "O Uruguai separa a parede torácica (asado, 8 costelas), o flanco (vacío) e a falda."
         }
       },
       "maciez": 2,
@@ -922,7 +926,11 @@
       "animal": "boi",
       "numero_no_mapa": 13,
       "nome_br": "Diafragma",
-      "apelidos_br": [],
+      "apelidos_br": [
+        "entranha",
+        "entranha fina",
+        "fraldinha (nome oficial)"
+      ],
       "nome_us": "Outside skirt steak (skirt steak)",
       "nomes_es": {
         "espanha": {
@@ -941,9 +949,9 @@
           "nota": "Porção carnosa costal do diafragma. A entraña gruesa são os pilares, o lombinho brasileiro."
         },
         "uruguai": {
-          "nome": "Entraña (fina)",
+          "nome": "Entraña fina",
           "equivalencia": "equivalente",
-          "nota": "INAC: entraña fina (cód. 2190) = outside skirt. 'Entraña gruesa' (2180) é o hanging tender."
+          "nota": "INAC 2190: porção costal do diafragma. A entraña gruesa (2180) são os pilares, o lombinho brasileiro."
         }
       },
       "maciez": 3,
@@ -981,7 +989,7 @@
         "uruguai": {
           "nome": "Matambre",
           "equivalencia": "equivalente",
-          "nota": "INAC: matambre = cutaneus trunci (cód. 2196, 'rose meat')."
+          "nota": "INAC 2196: cutâneo do tronco."
         }
       },
       "maciez": 2,
@@ -999,7 +1007,8 @@
       "numero_no_mapa": 15,
       "nome_br": "Fraldinha",
       "apelidos_br": [
-        "vazio (RS)"
+        "vazio (RS)",
+        "fralda (oblíquo interno)"
       ],
       "nome_us": "Bottom sirloin flap (flap meat / sirloin flap)",
       "nomes_es": {
@@ -1019,9 +1028,9 @@
           "nota": "O vacío argentino reúne 4 músculos; a fraldinha do Sudeste (oblíquo interno) é só uma parte dele. No sentido oficial (diafragma) = entraña fina."
         },
         "uruguai": {
-          "nome": "Vacío",
-          "equivalencia": "aproximado",
-          "nota": "Mesmo critério do INAC: o vacío abrange fraldinha e fraldão. Não há tradução 1:1."
+          "nome": "Bife grande de vacío / entraña fina",
+          "equivalencia": "equivalente",
+          "nota": "Oblíquo interno = bife grande de vacío (INAC 2203). Diafragma = entraña fina. Não confundir com bife de vacío (reto abdominal) nem com falsa entraña (transverso)."
         }
       },
       "maciez": 3,
@@ -1059,7 +1068,7 @@
         "uruguai": {
           "nome": "Sem equivalente claro",
           "equivalencia": "aproximado",
-          "nota": "O fraldão não tem definição oficial. O vacío do INAC abrange a região, mas não há tradução 1:1."
+          "nota": "Sem definição anatômica no Brasil. No Uruguai o flanco se divide em vacío, bife de vacío, bife grande de vacío e falsa entraña."
         }
       },
       "maciez": 3,
@@ -1096,9 +1105,9 @@
           "nota": "SENASA 2460: porção dorsal do bíceps femoral. O próprio nomenclador inclui \"Picanha\" no nome."
         },
         "uruguai": {
-          "nome": "Picaña / tapa de cuadril",
+          "nome": "Tapa de cuadril (picaña)",
           "equivalencia": "equivalente",
-          "nota": ""
+          "nota": "INAC 2091: porção proximal do bíceps femoral."
         }
       },
       "maciez": 4,
@@ -1138,9 +1147,9 @@
           "nota": "SENASA 2456 (peça completa). No balcão, \"cuadril\" costuma ser a peça sem colita; \"corazón de cuadril\" = só o glúteo médio."
         },
         "uruguai": {
-          "nome": "Cuadril sin tapa / corazón de cuadril",
-          "equivalencia": "aproximado",
-          "nota": "INAC: cuadril sin tapa (cód. 2121) = alcatra sem picanha; corazón de cuadril (2093) = só o miolo."
+          "nome": "Cuadril",
+          "equivalencia": "equivalente",
+          "nota": "INAC 2090 (completo). O \"cuadril\" do açougue vem sem a colita. Corazón de cuadril (2093) = só glúteo médio."
         }
       },
       "maciez": 4,
@@ -1181,7 +1190,7 @@
         "uruguai": {
           "nome": "Colita de cuadril",
           "equivalencia": "equivalente",
-          "nota": ""
+          "nota": "INAC 2131 (tri-tip): tensor da fáscia lata."
         }
       },
       "maciez": 4,
@@ -1219,7 +1228,7 @@
         "uruguai": {
           "nome": "Bola de lomo",
           "equivalencia": "equivalente",
-          "nota": ""
+          "nota": "INAC 2070 (knuckle): quadríceps."
         }
       },
       "maciez": 3,
@@ -1260,9 +1269,9 @@
           "nota": "SENASA 2463. A \"tapa de nalga\" é a capa: grácil + sartório + pectíneo."
         },
         "uruguai": {
-          "nome": "Nalga",
+          "nome": "Nalga de adentro",
           "equivalencia": "equivalente",
-          "nota": ""
+          "nota": "INAC 2010: sartório, grácil, pectíneo, adutor e semimembranoso. A \"tapa de nalga\" (2012) é a capa."
         }
       },
       "maciez": 3,
@@ -1282,7 +1291,10 @@
       "numero_no_mapa": 22,
       "nome_br": "Coxão duro",
       "apelidos_br": [
-        "chã de fora"
+        "chã de fora",
+        "coxão de fora",
+        "lagarto plano",
+        "posta vermelha"
       ],
       "nome_us": "Outside round, flat (IMPS 171B)",
       "nomes_es": {
@@ -1304,7 +1316,7 @@
         "uruguai": {
           "nome": "Cuadrada",
           "equivalencia": "equivalente",
-          "nota": "INAC: cuadrada (cód. 2050) = 'outside flat', músculo bíceps femoral."
+          "nota": "INAC 2050: bíceps femoral. O açougue também chama de \"cadera\". A \"nalga de afuera\" é cuadrada + peceto."
         }
       },
       "maciez": 2,
@@ -1346,7 +1358,7 @@
         "uruguai": {
           "nome": "Peceto",
           "equivalencia": "equivalente",
-          "nota": ""
+          "nota": "INAC 2040: semitendinoso. Cuidado: \"lagarto\" no Uruguai é o bíceps braquial."
         }
       },
       "maciez": 2,
@@ -1384,9 +1396,9 @@
           "nota": "Garrón = músculo duro. O músculo mole é vendido à parte como tortuguita. Com osso: osobuco."
         },
         "uruguai": {
-          "nome": "Garrón / osobuco",
-          "equivalencia": "equivalente",
-          "nota": ""
+          "nome": "Garrón + tortuguita",
+          "equivalencia": "aproximado",
+          "nota": "Garrón = músculo duro; tortuguita = gastrocnêmio e flexor superficial (músculo mole). Com osso: ossobuco."
         }
       },
       "maciez": 1,
@@ -1426,7 +1438,7 @@
         "uruguai": {
           "nome": "Rabo",
           "equivalencia": "equivalente",
-          "nota": ""
+          "nota": "Vértebras coccígeas, vendido como achura/miúdo."
         }
       },
       "maciez": 2,
