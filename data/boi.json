@@ -289,24 +289,53 @@
         "nota": "Região do flanco. A fraldinha do Sudeste (oblíquo interno) também aparece como vacío / flap meat, nome importado."
       }
     ],
-    "argentina": [
-      {
-        "nome": "Asado",
-        "regioes": [
-          8,
-          12
-        ],
-        "nota": "O asado argentino é a parrilha costal inteira: junta a costela do dianteiro e a parte com osso da ponta de agulha. A parte sem osso sai como falda."
-      },
-      {
-        "nome": "Vacío",
-        "regioes": [
-          15,
-          16
-        ],
-        "nota": "O vacío reúne vários músculos da parede do flanco: inclui a fraldinha (oblíquo interno) e a região do fraldão."
-      }
-    ],
+    "argentina": {
+      "grupos": [
+        {
+          "nome": "Asado",
+          "regioes": [
+            8,
+            12
+          ],
+          "nota": "O asado argentino é a parrilha costal inteira: junta a costela do dianteiro e a parte com osso da ponta de agulha. A parte sem osso sai como falda."
+        },
+        {
+          "nome": "Vacío",
+          "regioes": [
+            15,
+            16
+          ],
+          "nota": "O vacío reúne vários músculos da parede do flanco: inclui a fraldinha (oblíquo interno) e a região do fraldão."
+        }
+      ],
+      "subdivisoes": [
+        {
+          "nome": "Marucha",
+          "forma": "marucha",
+          "nota": "Infraespinhoso (SENASA 2308). É a raquete, e não o miolo da paleta."
+        },
+        {
+          "nome": "Chingolo",
+          "forma": "chingolo",
+          "nota": "Supraespinhoso (SENASA 2307). É o peixinho."
+        },
+        {
+          "nome": "Corazón de cuadril",
+          "forma": "corazon_de_cuadril",
+          "nota": "Só o glúteo médio. O 'cuadril' do açougue costuma vir sem a colita."
+        },
+        {
+          "nome": "Tortuguita",
+          "forma": "tortuguita",
+          "nota": "Gastrocnêmio e flexor digital superficial (IPCVA 2473). É o músculo mole. A 'bananita' é o flexor superficial."
+        },
+        {
+          "nome": "Garrón",
+          "forma": "garron",
+          "nota": "Flexores e extensores da perna e do pé, músculo duro (IPCVA 2475, sem osso). Com osso: garrón/brazuelo (osobuco, 1014)."
+        }
+      ]
+    },
     "uruguai": {
       "grupos": [
         {
@@ -329,65 +358,32 @@
       "subdivisoes": [
         {
           "nome": "Marucha",
-          "dentro_de": 4,
-          "d": "M452,368Q470,364 482,372Q490,380 490,394Q491,420 492,440Q492,456 481,460Q466,463 456,452Q446,440 447,420Q446,390 448,376Q449,369 452,368Z",
-          "rotulo": [
-            469,
-            414,
-            -88
-          ],
+          "forma": "marucha",
           "nota": "Infraespinhoso (INAC 2303). É a raquete, e não o miolo da paleta."
         },
         {
           "nome": "Chingolo",
-          "dentro_de": 4,
-          "d": "M376,392Q388,384 402,379Q412,376 413,385Q412,410 403,446Q399,458 394,448Q382,424 377,405Q374,396 376,392Z",
-          "rotulo": [
-            395,
-            416,
-            -85
-          ],
+          "forma": "chingolo",
           "nota": "Supraespinhoso (INAC 2310). É o peixinho."
         },
         {
           "nome": "Tierno de paleta",
-          "dentro_de": 4,
-          "d": "M500,394Q505,398 507,410Q510,422 513,434Q518,452 521,470Q525,490 527,506Q528,518 522,520Q516,520 514,510Q511,490 507,472Q503,452 500,436Q497,422 495,410Q493,398 496,394Q498,392 500,394Z",
-          "rotulo": [
-            510,
-            456,
-            -102
-          ],
+          "forma": "tierno_de_paleta",
           "nota": "Redondo maior (INAC 2306)."
         },
         {
           "nome": "Corazón de cuadril",
-          "dentro_de": 18,
-          "d": "M1005,269Q1018,269 1025,273Q1030,276 1030,280Q1030,284 1025,287Q1018,291 1005,291Q992,291 985,287Q980,284 980,280Q980,276 985,273Q992,269 1005,269Z",
-          "rotulo": [
-            1009,
-            280
-          ],
+          "forma": "corazon_de_cuadril",
           "nota": "Só o glúteo médio (INAC 2093). O 'cuadril' do açougue vem sem a colita."
         },
         {
           "nome": "Tortuguita",
-          "dentro_de": 24,
-          "d": "M1056,562Q1066,559 1074,560Q1081,560 1082,567Q1084,575 1088,583Q1092,591 1092,595Q1092,602 1088,620Q1086,629 1078,627Q1060,622 1034,616Q1027,614 1024,607Q1021,601 1019,598Q1013,586 1024,579Q1034,571 1040,568Q1046,565 1056,562Z",
-          "rotulo": [
-            1056,
-            592
-          ],
+          "forma": "tortuguita",
           "nota": "Gastrocnêmio e flexor superficial (INAC 2364). É o músculo mole."
         },
         {
           "nome": "Garrón",
-          "dentro_de": 24,
-          "d": "M1036,626Q1058,631 1078,636Q1085,638 1083,645Q1075,672 1062,677Q1050,683 1043,678Q1036,673 1036,662Q1036,648 1035,642Q1034,636 1032,631Q1030,625 1036,626Z",
-          "rotulo": [
-            1058,
-            655
-          ],
+          "forma": "garron",
           "nota": "Flexores e extensores do pé, músculo duro (INAC 2362)."
         }
       ]
@@ -486,6 +482,59 @@
         "nota": "Músculo do traseiro."
       }
     ]
+  },
+  "formas_subdivisoes": {
+    "marucha": {
+      "dentro_de": 4,
+      "d": "M452,368Q470,364 482,372Q490,380 490,394Q491,420 492,440Q492,456 481,460Q466,463 456,452Q446,440 447,420Q446,390 448,376Q449,369 452,368Z",
+      "rotulo": [
+        469,
+        414,
+        -88
+      ]
+    },
+    "chingolo": {
+      "dentro_de": 4,
+      "d": "M376,392Q388,384 402,379Q412,376 413,385Q412,410 403,446Q399,458 394,448Q382,424 377,405Q374,396 376,392Z",
+      "rotulo": [
+        395,
+        416,
+        -85
+      ]
+    },
+    "tierno_de_paleta": {
+      "dentro_de": 4,
+      "d": "M500,394Q505,398 507,410Q510,422 513,434Q518,452 521,470Q525,490 527,506Q528,518 522,520Q516,520 514,510Q511,490 507,472Q503,452 500,436Q497,422 495,410Q493,398 496,394Q498,392 500,394Z",
+      "rotulo": [
+        510,
+        456,
+        -102
+      ]
+    },
+    "corazon_de_cuadril": {
+      "dentro_de": 18,
+      "d": "M1005,269Q1018,269 1025,273Q1030,276 1030,280Q1030,284 1025,287Q1018,291 1005,291Q992,291 985,287Q980,284 980,280Q980,276 985,273Q992,269 1005,269Z",
+      "rotulo": [
+        1009,
+        280
+      ]
+    },
+    "tortuguita": {
+      "dentro_de": 24,
+      "d": "M1056,562Q1066,559 1074,560Q1081,560 1082,567Q1084,575 1088,583Q1092,591 1092,595Q1092,602 1088,620Q1086,629 1078,627Q1060,622 1034,616Q1027,614 1024,607Q1021,601 1019,598Q1013,586 1024,579Q1034,571 1040,568Q1046,565 1056,562Z",
+      "rotulo": [
+        1056,
+        592
+      ]
+    },
+    "garron": {
+      "dentro_de": 24,
+      "d": "M1036,626Q1058,631 1078,636Q1085,638 1083,645Q1075,672 1062,677Q1050,683 1043,678Q1036,673 1036,662Q1036,648 1035,642Q1034,636 1032,631Q1030,625 1036,626Z",
+      "rotulo": [
+        1058,
+        655
+      ]
+    }
   },
   "cortes": [
     {

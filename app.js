@@ -210,11 +210,15 @@ function centro(pontosStr) {
 // "mapas_paises[pais]" pode ser a lista de grupos ou { grupos, subdivisoes }.
 // "subdivisoes" faz o contrário: divide uma região brasileira ("dentro_de") em peças menores,
 // desenhadas por cima dela só naquele país. O desenho original não muda.
+// Uma subdivisão pode trazer "forma": nome de um desenho guardado em "formas_subdivisoes"
+// (com "dentro_de", "d" e "rotulo"), para vários países usarem o mesmo desenho.
 function mapaDoPais(d, pais) {
   const m = pais === 'brasil' ? null : d.mapas_paises?.[pais];
   if (!m) return { grupos: [], subdivisoes: [] };
   if (Array.isArray(m)) return { grupos: m, subdivisoes: [] };
-  return { grupos: m.grupos || [], subdivisoes: m.subdivisoes || [] };
+  const formas = d.formas_subdivisoes || {};
+  const subdivisoes = (m.subdivisoes || []).map((s) => (s.forma ? { ...formas[s.forma], ...s } : s));
+  return { grupos: m.grupos || [], subdivisoes };
 }
 const gruposDoPais = (d, pais) => mapaDoPais(d, pais).grupos;
 const subdivisoesDoPais = (d, pais) => mapaDoPais(d, pais).subdivisoes;
