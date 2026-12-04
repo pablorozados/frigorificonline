@@ -31,6 +31,11 @@ const PREPAROS = {
   caldo: 'Caldo/fervura',
 };
 const GORDURAS = { baixa: 'Baixa', media: 'Média', alta: 'Alta' };
+// Corte ainda sem um dado (ex.: porco recém-cadastrado, só com nome): o app mostra isto no lugar.
+const SEM_DADOS = 'ainda sem dados';
+const semDados = () => `<span class="sem-dados">${SEM_DADOS}</span>`;
+const temMaciez = (c) => Number.isInteger(c.maciez) && c.maciez >= 1 && c.maciez <= 5;
+const nomeGordura = (c) => GORDURAS[c.gordura] || c.gordura;
 
 const $ = (s) => document.querySelector(s);
 const el = {
@@ -112,7 +117,7 @@ function passaFiltros(c) {
   const f = estado.filtros;
   if (f.maciez.size && !f.maciez.has(c.maciez)) return false;
   if (f.gordura.size && !f.gordura.has(c.gordura)) return false;
-  if (f.preparo.size && !c.preparos.some((p) => f.preparo.has(p))) return false;
+  if (f.preparo.size && !(c.preparos || []).some((p) => f.preparo.has(p))) return false;
   return true;
 }
 
@@ -142,14 +147,15 @@ function itemHTML(c, termo) {
   } else {
     const e = c.nomes_es?.[estado.pais];
     const aprox = e?.equivalencia === 'aproximado' ? ' <em class="aprox">≈ aprox.</em>' : '';
-    linha = `<span class="local">${esc(nomeLocal(c, estado.pais) || '—')}${aprox}</span>`;
+    const nome = nomeLocal(c, estado.pais);
+    linha = nome ? `<span class="local">${esc(nome)}${aprox}</span>` : `<span class="local">${semDados()}</span>`;
   }
   const achado = termo && termo.texto !== c.nome_br
     ? `<span class="achado">achado como “${esc(termo.texto)}” · ${nomePais(termo.pais)}</span>` : '';
   return `<li><button type="button" class="corte" data-id="${c.id}">
     <span class="num">${c.numero_no_mapa}</span>
     <span class="nomes"><strong>${esc(c.nome_br)}</strong>${linha}${achado}</span>
-    <span class="meta">${pontos(c.maciez)}<span>gord. ${GORDURAS[c.gordura] || c.gordura}</span></span>
+    <span class="meta">${temMaciez(c) ? pontos(c.maciez) : ''}${c.gordura ? `<span>gord. ${esc(nomeGordura(c))}</span>` : ''}</span>
   </button></li>`;
 }
 
@@ -166,7 +172,7 @@ function linhaPais(c, p) {
     if (e) extra = selo(e.equivalencia) + (e.nota ? `<span class="nota">${esc(e.nota)}</span>` : '');
   }
   return `<div class="pais-linha${p.id === estado.pais ? ' atual' : ''}">
-    <dt>${p.nome}</dt><dd><strong>${esc(nome || '—')}</strong>${extra}</dd></div>`;
+    <dt>${p.nome}</dt><dd>${nome ? `<strong>${esc(nome)}</strong>` : semDados()}${extra}</dd></div>`;
 }
 
 function fichaHTML(c) {
@@ -182,19 +188,21 @@ function fichaHTML(c) {
       <span><strong>Atenção ao nome</strong>${esc(c.aviso_br)}</span></p>` : ''}
     <button type="button" class="destaque" data-gigante>
       <span class="rotulo">Peça assim — ${nomePais(p)}:</span>
-      <span class="grande">${esc(nomeLocal(c, p) || '—')}</span>
+      <span class="grande">${esc(nomeLocal(c, p) || SEM_DADOS)}</span>
       ${e ? selo(e.equivalencia) : ''}
       <span class="dica">toque para ampliar e mostrar ao açougueiro</span>
     </button>
     <dl class="paises">${PAISES.map((pp) => linhaPais(c, pp)).join('')}</dl>
     <div class="atributos">
-      <div><h3>Maciez</h3>${pontos(c.maciez)} ${c.maciez}/5</div>
-      <div><h3>Gordura</h3>${GORDURAS[c.gordura] || c.gordura}</div>
+      <div><h3>Maciez</h3>${temMaciez(c) ? `${pontos(c.maciez)} ${c.maciez}/5` : semDados()}</div>
+      <div><h3>Gordura</h3>${c.gordura ? esc(nomeGordura(c)) : semDados()}</div>
     </div>
     <h3>Preparo</h3>
-    <ul class="tags">${c.preparos.map((x) => `<li>${PREPAROS[x] || esc(x)}</li>`).join('')}</ul>
+    ${c.preparos?.length
+      ? `<ul class="tags">${c.preparos.map((x) => `<li>${PREPAROS[x] || esc(x)}</li>`).join('')}</ul>`
+      : `<p>${semDados()}</p>`}
     <h3>Sugestão</h3>
-    <p class="sugestao">${esc(c.sugestao)}</p>`;
+    <p class="sugestao">${c.sugestao ? esc(c.sugestao) : semDados()}</p>`;
 }
 
 function centro(pontosStr) {
@@ -255,7 +263,8 @@ function mapaHTML(d) {
     const g = grupos[i];
     const membros = m.regioes.filter((r) => g.regioes.includes(r.numero) && porNumero[r.numero]);
     const cortes = membros.map((r) => porNumero[r.numero]);
-    const maciez = Math.round(cortes.reduce((s, c) => s + c.maciez, 0) / cortes.length);
+    const comMaciez = cortes.filter(temMaciez);
+    const maciez = comMaciez.length ? Math.round(comMaciez.reduce((s, c) => s + c.maciez, 0) / comMaciez.length) : 0;
     // Nome na posição do rótulo da maior região (ou em "rotulo" do grupo, se o JSON trouxer).
     const maior = membros.reduce((a, b) => (area(b) > area(a) ? b : a));
     const [x, y] = g.rotulo || maior.rotulo || centro(maior.pontos);
@@ -287,7 +296,7 @@ function mapaHTML(d) {
     if (!c) return '';
     const [x, y] = r.rotulo || centro(r.pontos);
     const forma = r.d ? `<path class="forma" d="${r.d}"/>` : `<polygon class="forma" points="${r.pontos}"/>`;
-    return `<g class="regiao m${c.maciez}${r.sobreposta ? ' sobreposta' : ''}" data-id="${c.id}" tabindex="0" role="button" aria-label="${r.numero}. ${esc(c.nome_br)}">
+    return `<g class="regiao m${temMaciez(c) ? c.maciez : 0}${r.sobreposta ? ' sobreposta' : ''}" data-id="${c.id}" tabindex="0" role="button" aria-label="${r.numero}. ${esc(c.nome_br)}">
       ${forma}<text x="${x}" y="${y}">${r.numero}</text></g>`;
   };
   // Peças menores do país, por cima da região brasileira em que ficam. Os nomes vão para a
@@ -305,9 +314,11 @@ function mapaHTML(d) {
     }).join('');
     return lista ? `<g class="subdivisoes">${lista}</g>` : '';
   };
+  // Sem maciez em nenhum corte (animal recém-cadastrado), a cor não quer dizer nada: a legenda não fala dela.
+  const cor = d.cortes.some(temMaciez) ? ' · cor mais escura = mais macio' : '';
   const legenda = grupos.length || subdivisoesDoPais(d, estado.pais).length
-    ? `<figcaption>Peças como são cortadas em: ${esc(nomePais(estado.pais))} · toque numa região · cor mais escura = mais macio</figcaption>`
-    : '<figcaption>Toque numa região · cor mais escura = mais macio</figcaption>';
+    ? `<figcaption>Peças como são cortadas em: ${esc(nomePais(estado.pais))} · toque numa região${cor}</figcaption>`
+    : `<figcaption>Toque numa região${cor}</figcaption>`;
   const abre = `<svg viewBox="${m.viewBox}" role="img" aria-label="Mapa de cortes: ${esc(d.nome)}">`;
   if (!m.contorno) {
     return `${abre}${defsFundir ? `<defs>${defsFundir}</defs>` : ''}${enfeites(m.atras)}${pecas(m.regioes)}${subdivisoes()}${enfeites(m.frente)}${camadaNomes()}</svg>${legenda}`;
@@ -361,7 +372,7 @@ function montarAnimal() {
   Object.values(estado.filtros).forEach((f) => f.clear());
 
   // Só oferece filtros que existem nos dados deste animal.
-  const preparos = Object.keys(PREPAROS).filter((p) => d.cortes.some((c) => c.preparos.includes(p)));
+  const preparos = Object.keys(PREPAROS).filter((p) => d.cortes.some((c) => (c.preparos || []).includes(p)));
   const opcoes = {
     maciez: [1, 2, 3, 4, 5].map((n) => [n, String(n)]),
     gordura: Object.entries(GORDURAS),

@@ -112,6 +112,8 @@ main { max-width: 760px; margin: 0 auto; padding: .75rem .75rem 3rem; }
 .m3 .forma { fill: #93412c; stroke: #93412c; }
 .m4 .forma { fill: #74291b; stroke: #74291b; }
 .m5 .forma { fill: #561a10; stroke: #561a10; }
+/* Corte ainda sem maciez nos dados: cor neutra (a do desenho de referência) */
+.m0 .forma { fill: #c4704f; stroke: #c4704f; }
 .regiao:hover .forma, .regiao:focus .forma { fill: #d9a441; stroke: #d9a441; }
 .regiao.apagado { opacity: .2; }
 /* Peça de outro país (várias regiões brasileiras fundidas numa só) */
@@ -206,3 +208,6 @@ main { max-width: 760px; margin: 0 auto; padding: .75rem .75rem 3rem; }
   .lista.grade { grid-template-columns: repeat(3, 1fr); }
   .ficha { margin: auto; border-radius: 18px; }
 }
+
+/* Campo que o JSON ainda não traz para este corte/país */
+.sem-dados { color: var(--suave); font-style: italic; font-weight: 400; }
