@@ -1,7 +1,8 @@
 'use strict';
 
 // Para adicionar um animal: crie data/<id>.json no mesmo formato de data/boi.json.
-// Enquanto o arquivo não existir, o botão aparece como "em breve".
+// Enquanto o arquivo não existir, a aba aparece esmaecida como "em breve".
+// O primeiro da lista é o animal que abre quando o endereço não diz qual.
 const ANIMAIS = [
   { id: 'boi', nome: 'Boi', arquivo: 'data/boi.json' },
   { id: 'porco', nome: 'Porco', arquivo: 'data/porco.json' },
@@ -33,8 +34,7 @@ const GORDURAS = { baixa: 'Baixa', media: 'Média', alta: 'Alta' };
 
 const $ = (s) => document.querySelector(s);
 const el = {
-  voltar: $('#voltar'), pais: $('#pais'),
-  home: $('#home'), animais: $('#animais'),
+  pais: $('#pais'), abas: $('#abas'),
   animal: $('#animal'), busca: $('#busca'), contagem: $('#contagem'),
   filtros: $('#filtros'), filtrosAtivos: $('#filtros-ativos'), limpar: $('#limpar'),
   mapa: $('#mapa'), lista: $('#lista'), vazio: $('#vazio'),
@@ -320,20 +320,31 @@ function mapaHTML(d) {
 
 /* ---------- Telas ---------- */
 
-function mostrarTela(qual) {
-  el.home.hidden = qual !== 'home';
-  el.animal.hidden = qual !== 'animal';
-  el.voltar.hidden = qual === 'home';
+const ANIMAL_PADRAO = ANIMAIS[0].id;
+
+// Abas no topo. Quem tem arquivo de dados vira link; quem não tem fica esmaecido, "em breve".
+// Enquanto o arquivo carrega, a aba aparece esmaecida e sem etiqueta.
+const situacao = {}; // id -> 'ok' | 'em-breve'
+
+function abaHTML(a) {
+  const atual = a.id === estado.animal;
+  if (situacao[a.id] === 'ok' || atual) {
+    return `<a class="aba" href="#/${a.id}" data-animal="${a.id}"${atual ? ' aria-current="page"' : ''}>${a.nome}</a>`;
+  }
+  const etiqueta = situacao[a.id] === 'em-breve' ? ' <small>em breve</small>' : '';
+  return `<span class="aba indisponivel" aria-disabled="true">${a.nome}${etiqueta}</span>`;
 }
 
-function montarHome() {
-  el.animais.innerHTML = ANIMAIS.map((a) =>
-    `<button type="button" class="animal" data-animal="${a.id}" disabled>${a.nome}<small>…</small></button>`).join('');
+function montarAbas() {
+  el.abas.innerHTML = ANIMAIS.map(abaHTML).join('');
+}
+
+function verificarAnimais() {
   for (const a of ANIMAIS) {
-    const b = el.animais.querySelector(`[data-animal="${a.id}"]`);
     carregar(a.id)
-      .then((d) => { b.disabled = false; b.querySelector('small').textContent = `${d.cortes.length} cortes`; })
-      .catch(() => { b.querySelector('small').textContent = 'em breve'; });
+      .then(() => { situacao[a.id] = 'ok'; })
+      .catch(() => { situacao[a.id] = 'em-breve'; })
+      .finally(montarAbas);
   }
 }
 
@@ -448,25 +459,23 @@ function mostrarFicha(id) {
 
 /* ---------- Rotas: #/boi  e  #/boi/fraldinha ---------- */
 
+// Sem animal no endereço (site recém-aberto, "#" ou "#/"): mostra o animal padrão (boi).
 async function rota() {
-  const [, animal, corte] = location.hash.split('/');
-  if (!animal) {
-    if (el.ficha.open) el.ficha.close();
-    estado.animal = null;
-    mostrarTela('home');
-    return;
-  }
+  const [, pedido, corte] = location.hash.split('/');
+  const animal = pedido || ANIMAL_PADRAO;
   if (estado.animal !== animal) {
     try {
       estado.dados = await carregar(animal);
     } catch {
-      location.hash = '#/';
+      // Animal sem dados (ou endereço errado): volta para o padrão sem criar passo extra no "voltar".
+      history.replaceState(null, '', `#/${ANIMAL_PADRAO}`);
+      if (animal !== ANIMAL_PADRAO) rota();
       return;
     }
     estado.animal = animal;
     montarAnimal();
+    montarAbas();
   }
-  mostrarTela('animal');
   if (corte) {
     mostrarFicha(corte);
   } else {
@@ -488,17 +497,19 @@ el.pais.addEventListener('change', () => {
   estado.pais = el.pais.value;
   salvarPais(estado.pais);
   if (estado.dados) el.mapa.innerHTML = mapaHTML(estado.dados);
-  if (estado.dados && !el.animal.hidden) renderAnimal();
+  if (estado.dados) renderAnimal();
   const corte = location.hash.split('/')[2];
   // A peça de um país não existe nos outros: fecha o painel dela.
   if (el.ficha.open && corte) /^(grupo|sub)-/.test(corte) ? el.ficha.close() : mostrarFicha(corte);
 });
 
-el.voltar.addEventListener('click', () => { location.hash = '#/'; });
-
-el.animais.addEventListener('click', (e) => {
-  const b = e.target.closest('[data-animal]');
-  if (b && !b.disabled) location.hash = `#/${b.dataset.animal}`;
+// Tocar na aba do animal que já está aberto só volta ao topo (sem criar passo no "voltar").
+el.abas.addEventListener('click', (e) => {
+  const a = e.target.closest('[aria-current]');
+  if (!a) return;
+  e.preventDefault();
+  if (el.ficha.open) el.ficha.close();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 });
 
 el.busca.addEventListener('input', () => { estado.busca = el.busca.value; renderAnimal(); });
@@ -560,8 +571,9 @@ el.ficha.addEventListener('close', () => {
 
 window.addEventListener('hashchange', rota);
 
-montarHome();
+montarAbas();
 rota();
+verificarAnimais();
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));

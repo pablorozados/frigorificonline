@@ -13,20 +13,18 @@
 </head>
 <body>
 <header class="topo">
-  <button id="voltar" class="btn-voltar" type="button" aria-label="Voltar para animais" hidden>‹</button>
-  <h1><a href="#/">Frigorífico Online</a></h1>
+  <h1><a href="#/boi">Frigorífico Online</a></h1>
   <label class="pais">Estou comprando em:
     <select id="pais"></select>
   </label>
 </header>
 
-<main>
-  <section id="home" class="tela">
-    <p class="lema">Um corte, vários países.</p>
-    <div id="animais" class="animais"></div>
-  </section>
+<nav class="abas" aria-label="Animais">
+  <div id="abas" class="abas-lista"></div>
+</nav>
 
-  <section id="animal" class="tela" hidden>
+<main>
+  <section id="animal" class="tela">
     <input id="busca" class="busca" type="search" placeholder="Buscar: fraldinha, arrachera, skirt, entraña…"
            autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
 
