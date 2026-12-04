@@ -207,9 +207,17 @@ function centro(pontosStr) {
 // "sobreposta": true = região desenhada por cima de outra (corte sem área própria no desenho).
 // Fora do Brasil, "mapas_paises[pais]" agrupa regiões brasileiras numa peça só daquele país:
 // mesma cor, uma área clicável e sem os traços internos (o filtro "fundir" fecha as frestas).
-function gruposDoPais(d, pais) {
-  return pais === 'brasil' ? [] : (d.mapas_paises?.[pais] || []);
+// "mapas_paises[pais]" pode ser a lista de grupos ou { grupos, subdivisoes }.
+// "subdivisoes" faz o contrário: divide uma região brasileira ("dentro_de") em peças menores,
+// desenhadas por cima dela só naquele país. O desenho original não muda.
+function mapaDoPais(d, pais) {
+  const m = pais === 'brasil' ? null : d.mapas_paises?.[pais];
+  if (!m) return { grupos: [], subdivisoes: [] };
+  if (Array.isArray(m)) return { grupos: m, subdivisoes: [] };
+  return { grupos: m.grupos || [], subdivisoes: m.subdivisoes || [] };
 }
+const gruposDoPais = (d, pais) => mapaDoPais(d, pais).grupos;
+const subdivisoesDoPais = (d, pais) => mapaDoPais(d, pais).subdivisoes;
 
 // Área aproximada de um caminho (fórmula do laço sobre os pontos), para achar a maior região do grupo.
 function area(r) {
@@ -276,12 +284,27 @@ function mapaHTML(d) {
     return `<g class="regiao m${c.maciez}${r.sobreposta ? ' sobreposta' : ''}" data-id="${c.id}" tabindex="0" role="button" aria-label="${r.numero}. ${esc(c.nome_br)}">
       ${forma}<text x="${x}" y="${y}">${r.numero}</text></g>`;
   };
-  const legenda = grupos.length
+  // Peças menores do país, por cima da região brasileira em que ficam. Os nomes vão para a
+  // camada de cima; "data-membros" faz a peça apagar junto com a região na busca/filtros.
+  const subdivisoes = () => {
+    const lista = subdivisoesDoPais(d, estado.pais).map((s, i) => {
+      const c = porNumero[s.dentro_de];
+      if (!c) return '';
+      // Rótulo curto (primeira palavra do nome). "rotulo": [x, y] ou [x, y, giro em graus] para peças estreitas.
+      const [x, y, giro] = s.rotulo || [];
+      const girar = giro ? ` transform="rotate(${giro} ${x} ${y})"` : '';
+      if (s.rotulo) nomes.push(`<text class="nome-sub" data-membros="${c.id}" x="${x}" y="${y}"${girar}>${esc(s.nome.split(' ')[0])}</text>`);
+      return `<g class="regiao subdivisao" data-sub="${i}" data-membros="${c.id}" tabindex="0" role="button"
+        aria-label="${esc(s.nome)} (dentro de ${esc(c.nome_br)})"><path class="forma" d="${s.d}"/></g>`;
+    }).join('');
+    return lista ? `<g class="subdivisoes">${lista}</g>` : '';
+  };
+  const legenda = grupos.length || subdivisoesDoPais(d, estado.pais).length
     ? `<figcaption>Peças como são cortadas em: ${esc(nomePais(estado.pais))} · toque numa região · cor mais escura = mais macio</figcaption>`
     : '<figcaption>Toque numa região · cor mais escura = mais macio</figcaption>';
   const abre = `<svg viewBox="${m.viewBox}" role="img" aria-label="Mapa de cortes: ${esc(d.nome)}">`;
   if (!m.contorno) {
-    return `${abre}${defsFundir ? `<defs>${defsFundir}</defs>` : ''}${enfeites(m.atras)}${pecas(m.regioes)}${enfeites(m.frente)}${camadaNomes()}</svg>${legenda}`;
+    return `${abre}${defsFundir ? `<defs>${defsFundir}</defs>` : ''}${enfeites(m.atras)}${pecas(m.regioes)}${subdivisoes()}${enfeites(m.frente)}${camadaNomes()}</svg>${legenda}`;
   }
   const soltas = pecas(m.regioes.filter((r) => r.recortar === false));
   const internas = pecas(m.regioes.filter((r) => r.recortar !== false));
@@ -289,7 +312,7 @@ function mapaHTML(d) {
     <defs><clipPath id="${clip}"><path d="${m.contorno}"/></clipPath>${defsFundir}</defs>
     ${enfeites(m.atras)}${soltas}
     <path class="corpo" d="${m.contorno}"/>
-    <g clip-path="url(#${clip})">${internas}</g>
+    <g clip-path="url(#${clip})">${internas}${subdivisoes()}</g>
     <path class="contorno" d="${m.contorno}"/>
     ${enfeites(m.frente)}${camadaNomes()}
   </svg>${legenda}`;
@@ -376,6 +399,35 @@ function grupoHTML(g) {
     </button></li>`).join('')}</ul>`;
 }
 
+// Painel de uma peça menor do país (subdivisão de uma região brasileira).
+function subdivisaoHTML(s) {
+  const c = estado.dados.cortes.find((x) => x.numero_no_mapa === s.dentro_de);
+  return `
+    <div class="ficha-topo">
+      <h2>${esc(s.nome)}</h2>
+      <button type="button" class="fechar" data-fechar aria-label="Fechar">✕</button>
+    </div>
+    <button type="button" class="destaque" data-gigante>
+      <span class="rotulo">Peça assim — ${nomePais(estado.pais)}:</span>
+      <span class="grande">${esc(s.nome)}</span>
+      <span class="dica">toque para ampliar e mostrar ao açougueiro</span>
+    </button>
+    ${s.nota ? `<p class="sugestao">${esc(s.nota)}</p>` : ''}
+    <h3>No Brasil, isso fica dentro de: ${esc(c?.nome_br || '—')}</h3>
+    ${c ? `<ul class="membros"><li><button type="button" class="corte" data-abrir="${c.id}">
+      <span class="num">${c.numero_no_mapa}</span>
+      <span class="nomes"><strong>${esc(c.nome_br)}</strong><span class="local">${esc(nomeLocal(c, estado.pais) || '—')}</span></span>
+    </button></li></ul>` : ''}`;
+}
+
+function mostrarSubdivisao(i) {
+  const s = subdivisoesDoPais(estado.dados, estado.pais)[i];
+  if (!s) { history.replaceState(null, '', `#/${estado.animal}`); if (el.ficha.open) el.ficha.close(); return; }
+  el.fichaConteudo.innerHTML = subdivisaoHTML(s);
+  if (!el.ficha.open) el.ficha.showModal();
+  el.ficha.scrollTop = 0;
+}
+
 function mostrarGrupo(i) {
   const g = gruposDoPais(estado.dados, estado.pais)[i];
   if (!g) { history.replaceState(null, '', `#/${estado.animal}`); if (el.ficha.open) el.ficha.close(); return; }
@@ -386,6 +438,7 @@ function mostrarGrupo(i) {
 
 function mostrarFicha(id) {
   if (id.startsWith('grupo-')) { mostrarGrupo(Number(id.slice(6))); return; }
+  if (id.startsWith('sub-')) { mostrarSubdivisao(Number(id.slice(4))); return; }
   const c = estado.dados.cortes.find((x) => x.id === id);
   if (!c) return;
   el.fichaConteudo.innerHTML = fichaHTML(c);
@@ -438,7 +491,7 @@ el.pais.addEventListener('change', () => {
   if (estado.dados && !el.animal.hidden) renderAnimal();
   const corte = location.hash.split('/')[2];
   // A peça de um país não existe nos outros: fecha o painel dela.
-  if (el.ficha.open && corte) corte.startsWith('grupo-') ? el.ficha.close() : mostrarFicha(corte);
+  if (el.ficha.open && corte) /^(grupo|sub)-/.test(corte) ? el.ficha.close() : mostrarFicha(corte);
 });
 
 el.voltar.addEventListener('click', () => { location.hash = '#/'; });
@@ -479,9 +532,9 @@ el.limpar.addEventListener('click', () => {
 });
 
 const aoTocarCorte = (e) => {
-  const alvo = e.target.closest('[data-id], [data-grupo]');
+  const alvo = e.target.closest('[data-id], [data-grupo], [data-sub]');
   if (!alvo) return;
-  abrirCorte(alvo.dataset.id || `grupo-${alvo.dataset.grupo}`);
+  abrirCorte(alvo.dataset.id || (alvo.dataset.sub ? `sub-${alvo.dataset.sub}` : `grupo-${alvo.dataset.grupo}`));
 };
 el.lista.addEventListener('click', aoTocarCorte);
 el.mapa.addEventListener('click', aoTocarCorte);

@@ -113,6 +113,15 @@ main { max-width: 760px; margin: 0 auto; padding: .75rem .75rem 3rem; }
   paint-order: stroke; stroke: rgba(40, 10, 5, .55); stroke-width: 6px;
 }
 .nome-grupo.apagado { opacity: .2; }
+/* Peça menor de outro país, desenhada por cima de uma região brasileira (como os ovais 5 e 13) */
+.subdivisao .forma { fill: #4f7a74; stroke: var(--fundo); stroke-width: 4; stroke-linejoin: round; }
+.subdivisao.apagado { opacity: .2; }
+.nome-sub {
+  font-size: 18px; font-weight: 800; text-anchor: middle; dominant-baseline: central;
+  pointer-events: none; fill: #fff;
+  paint-order: stroke; stroke: rgba(20, 35, 33, .7); stroke-width: 5px;
+}
+.nome-sub.apagado { opacity: .2; }
 .membros { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
 
 /* Lista / grade */
