@@ -167,6 +167,15 @@ main { max-width: 760px; margin: 0 auto; padding: .75rem .75rem 3rem; }
 #ficha-conteudo { padding: .9rem 1rem calc(2rem + env(safe-area-inset-bottom)); }
 .ficha-topo { display: flex; align-items: center; gap: .6rem; }
 .ficha-topo h2 { flex: 1; margin: 0; font-size: 1.45rem; }
+/* Aviso de nome ambíguo: caixa suave, mesmas cores do selo "aproximado". */
+.aviso {
+  display: flex; gap: .55rem; align-items: flex-start;
+  margin: .8rem 0 0; padding: .6rem .8rem; border-radius: 12px;
+  background: var(--aprox-bg); color: var(--aprox); border: 1px solid #e3c27a;
+  font-size: .9rem; line-height: 1.4;
+}
+.aviso-icone { font-size: 1.1rem; line-height: 1.2; }
+.aviso strong { display: block; font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; }
 .fechar { min-width: 46px; min-height: 46px; border: 0; border-radius: 50%; background: var(--linha); font-size: 1.2rem; }
 .destaque {
   display: block; width: 100%; text-align: left; margin: .8rem 0; padding: .8rem 1rem;

@@ -706,6 +706,7 @@
       "animal": "boi",
       "numero_no_mapa": 5,
       "nome_br": "Miolo da paleta",
+      "aviso_br": "Não confundir com a raquete (infraespinhoso), que é outro músculo e tem nome próprio em outros países.",
       "apelidos_br": [
         "coração da paleta"
       ],
@@ -1041,7 +1042,8 @@
       "id": "diafragma",
       "animal": "boi",
       "numero_no_mapa": 13,
-      "nome_br": "Diafragma",
+      "nome_br": "Entranha (diafragma)",
+      "aviso_br": "O nome varia: 'entranha' é comum no Sul e na região do Prata; em outras regiões, o mesmo músculo pode ser chamado de fraldinha.",
       "apelidos_br": [
         "entranha",
         "entranha fina",
@@ -1122,6 +1124,7 @@
       "animal": "boi",
       "numero_no_mapa": 15,
       "nome_br": "Fraldinha",
+      "aviso_br": "O nome pode designar duas peças: o diafragma (uso oficial) ou o oblíquo interno (comum no Sudeste).",
       "apelidos_br": [
         "vazio (RS)",
         "fralda (oblíquo interno)"
@@ -1163,6 +1166,7 @@
       "animal": "boi",
       "numero_no_mapa": 16,
       "nome_br": "Fraldão",
+      "aviso_br": "Não tem definição oficial; o nome varia de região para região.",
       "apelidos_br": [],
       "nome_us": "Sem equivalente oficial (o flank steak americano é o bife do vazio)",
       "nomes_es": {

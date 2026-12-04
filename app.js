@@ -178,6 +178,8 @@ function fichaHTML(c) {
       <h2>${esc(c.nome_br)}</h2>
       <button type="button" class="fechar" data-fechar aria-label="Fechar">✕</button>
     </div>
+    ${c.aviso_br ? `<p class="aviso" role="note"><span class="aviso-icone" aria-hidden="true">⚠</span>
+      <span><strong>Atenção ao nome</strong>${esc(c.aviso_br)}</span></p>` : ''}
     <button type="button" class="destaque" data-gigante>
       <span class="rotulo">Peça assim — ${nomePais(p)}:</span>
       <span class="grande">${esc(nomeLocal(c, p) || '—')}</span>
