@@ -173,121 +173,363 @@
       "id": "orelha",
       "animal": "porco",
       "numero_no_mapa": 1,
-      "nome_br": "Orelha"
+      "nome_br": "Orelha",
+      "nome_us": "Pork ear (sem item na Série 400 do IMPS)",
+      "maciez": 1,
+      "gordura": "baixa",
+      "preparos": [
+        "lento",
+        "pressao",
+        "caldo"
+      ],
+      "sugestao": "Cartilagem e pele. Cozida lenta e depois frita em tiras até ficar crocante, ou na feijoada."
     },
     {
       "id": "mascara",
       "animal": "porco",
       "numero_no_mapa": 2,
-      "nome_br": "Máscara"
+      "nome_br": "Máscara",
+      "apelidos_br": [
+        "focinho"
+      ],
+      "nome_us": "Pork face / head mask (sem item na Série 400 do IMPS)",
+      "maciez": 2,
+      "gordura": "alta",
+      "preparos": [
+        "lento",
+        "pressao",
+        "caldo"
+      ],
+      "sugestao": "Pele, gordura e tecidos moles da face. Cozida longa em caldo, depois prensada ou frita."
     },
     {
       "id": "papada",
       "animal": "porco",
       "numero_no_mapa": 3,
-      "nome_br": "Papada"
+      "nome_br": "Papada",
+      "nome_us": "Jowl (IMPS 419)",
+      "maciez": 2,
+      "gordura": "alta",
+      "preparos": [
+        "defumacao",
+        "frigideira",
+        "lento"
+      ],
+      "sugestao": "Quase só gordura e pele. Defumada, em cubos para refogados, ou frita como toucinho."
     },
     {
       "id": "sobrepaleta",
       "animal": "porco",
       "numero_no_mapa": 4,
-      "nome_br": "Sobrepaleta"
+      "nome_br": "Sobrepaleta",
+      "apelidos_br": [
+        "copa-lombo",
+        "nuca",
+        "copa"
+      ],
+      "nome_us": "Boston butt / collar butt (IMPS 406A, 407)",
+      "maciez": 3,
+      "gordura": "media",
+      "preparos": [
+        "grelha",
+        "forno",
+        "lento",
+        "defumacao"
+      ],
+      "sugestao": "Marmoreio generoso. Em bifes na chapa ou grelha, inteira no forno, ou defumada e desfiada.",
+      "aviso_br": "Copa-lombo, sobrepaleta e nuca são o mesmo corte com três nomes. \"Ancho suíno\" é marketing de algumas marcas. Fica acima da escápula, na continuação do músculo do lombo."
     },
     {
       "id": "paleta",
       "animal": "porco",
       "numero_no_mapa": 5,
-      "nome_br": "Paleta"
+      "nome_br": "Paleta",
+      "apelidos_br": [
+        "pá"
+      ],
+      "nome_us": "Picnic shoulder / shoulder (IMPS 403B, 405)",
+      "maciez": 2,
+      "gordura": "media",
+      "preparos": [
+        "lento",
+        "forno",
+        "pressao",
+        "moido"
+      ],
+      "sugestao": "Carne de panela, desfiada ou moída. Inteira no forno coberto, cozimento lento."
     },
     {
       "id": "joelho-dianteiro",
       "animal": "porco",
       "numero_no_mapa": 6,
-      "nome_br": "Joelho dianteiro"
+      "nome_br": "Joelho dianteiro",
+      "apelidos_br": [
+        "joelho da paleta"
+      ],
+      "nome_us": "Shoulder hock (IMPS 417A)",
+      "maciez": 1,
+      "gordura": "media",
+      "preparos": [
+        "caldo",
+        "lento",
+        "pressao"
+      ],
+      "sugestao": "Osso, tendão e pele. Base de caldos, feijoada e sopas; cozimento longo."
     },
     {
       "id": "pe-dianteiro",
       "animal": "porco",
       "numero_no_mapa": 7,
-      "nome_br": "Pé dianteiro"
+      "nome_br": "Pé dianteiro",
+      "apelidos_br": [
+        "pé"
+      ],
+      "nome_us": "Front foot / trotter (IMPS 420)",
+      "maciez": 1,
+      "gordura": "baixa",
+      "preparos": [
+        "caldo",
+        "lento",
+        "pressao"
+      ],
+      "sugestao": "Tendões, pele e osso. Caldos, feijoada e cozidos de panela."
     },
     {
       "id": "lombo",
       "animal": "porco",
       "numero_no_mapa": 8,
-      "nome_br": "Lombo / carré"
+      "nome_br": "Lombo / carré",
+      "apelidos_br": [
+        "carré",
+        "bisteca"
+      ],
+      "nome_us": "Loin (IMPS 410; boneless 413; chops 1410)",
+      "maciez": 4,
+      "gordura": "baixa",
+      "preparos": [
+        "grelha",
+        "forno",
+        "frigideira",
+        "bife"
+      ],
+      "sugestao": "Magro. Assado inteiro com cuidado para não secar, ou em bisteca na chapa ou grelha.",
+      "aviso_br": "Lombo é a peça sem osso; carré é a mesma peça com osso; bisteca é o carré fatiado com osso. A bisteca da região lombar pode levar o filé (T-bone)."
     },
     {
       "id": "file-mignon",
       "animal": "porco",
       "numero_no_mapa": 9,
-      "nome_br": "Filé mignon"
+      "nome_br": "Filé mignon",
+      "apelidos_br": [
+        "filezinho",
+        "lombinho"
+      ],
+      "nome_us": "Tenderloin (IMPS 415)",
+      "maciez": 5,
+      "gordura": "baixa",
+      "preparos": [
+        "frigideira",
+        "forno",
+        "grelha",
+        "bife"
+      ],
+      "sugestao": "O mais macio e magro. Medalhões na frigideira ou inteiro no forno, sem passar do ponto."
     },
     {
       "id": "costela",
       "animal": "porco",
       "numero_no_mapa": 10,
-      "nome_br": "Costela"
+      "nome_br": "Costela",
+      "apelidos_br": [
+        "costelinha"
+      ],
+      "nome_us": "Spareribs (IMPS 416); St. Louis (416A)",
+      "maciez": 3,
+      "gordura": "media",
+      "preparos": [
+        "forno",
+        "lento",
+        "grelha",
+        "defumacao"
+      ],
+      "sugestao": "Assada lenta e coberta ou defumada. A carne solta do osso depois de horas.",
+      "aviso_br": "A portaria não diz se \"costela\" é a dorsal ou a ventral. A costela do lombo (baby back) tem nome próprio nos EUA (IMPS 422)."
     },
     {
       "id": "barriga",
       "animal": "porco",
       "numero_no_mapa": 11,
-      "nome_br": "Barriga"
+      "nome_br": "Barriga",
+      "apelidos_br": [
+        "panceta",
+        "pancetta"
+      ],
+      "nome_us": "Pork belly (IMPS 408, 409)",
+      "maciez": 3,
+      "gordura": "alta",
+      "preparos": [
+        "forno",
+        "lento",
+        "defumacao",
+        "frigideira"
+      ],
+      "sugestao": "Assada lenta com a pele crocante, em cubos para churrasco, ou base do bacon.",
+      "aviso_br": "No varejo, \"panceta\" é a barriga fresca, homônimo da pancetta italiana curada. Bacon é produto curado e defumado, não um corte."
     },
     {
       "id": "alcatra",
       "animal": "porco",
       "numero_no_mapa": 12,
-      "nome_br": "Alcatra"
+      "nome_br": "Alcatra",
+      "nome_us": "Sirloin (IMPS 413D, 410A)",
+      "maciez": 3,
+      "gordura": "baixa",
+      "preparos": [
+        "grelha",
+        "forno",
+        "bife"
+      ],
+      "sugestao": "Bifes ou assada inteira. Magra, vai bem marinada.",
+      "aviso_br": "Nome emprestado do boi. Região inferida pelo glúteo médio (nenhuma fonte suína define). Nos EUA essa massa pertence ao lombo."
     },
     {
       "id": "picanha",
       "animal": "porco",
       "numero_no_mapa": 13,
-      "nome_br": "Picanha"
+      "nome_br": "Picanha",
+      "nome_us": "Sem item próprio no IMPS (parte do outside round, 402D/402E)",
+      "maciez": 3,
+      "gordura": "media",
+      "preparos": [
+        "grelha",
+        "forno"
+      ],
+      "sugestao": "Em bifes grossos ou assada em peça, como no churrasco.",
+      "aviso_br": "Nome emprestado do boi, pela posição (porção proximal do bíceps femoral). Região inferida, sem fonte suína."
     },
     {
       "id": "coxao-duro",
       "animal": "porco",
       "numero_no_mapa": 14,
-      "nome_br": "Coxão duro"
+      "nome_br": "Coxão duro",
+      "apelidos_br": [
+        "chã de fora",
+        "coxão de fora"
+      ],
+      "nome_us": "Outside round, flat (IMPS 402E)",
+      "maciez": 2,
+      "gordura": "baixa",
+      "preparos": [
+        "lento",
+        "forno",
+        "pressao",
+        "moido"
+      ],
+      "sugestao": "Magro e firme. Cozimento lento, assado coberto ou fatiado fino."
     },
     {
       "id": "coxao-mole",
       "animal": "porco",
       "numero_no_mapa": 15,
-      "nome_br": "Coxão mole"
+      "nome_br": "Coxão mole",
+      "apelidos_br": [
+        "chã de dentro",
+        "coxão de dentro"
+      ],
+      "nome_us": "Inside round / top round (IMPS 402F)",
+      "maciez": 3,
+      "gordura": "baixa",
+      "preparos": [
+        "bife",
+        "forno",
+        "frigideira"
+      ],
+      "sugestao": "Bifes, escalopes e assado inteiro. É o mais macio do pernil."
     },
     {
       "id": "patinho",
       "animal": "porco",
       "numero_no_mapa": 16,
-      "nome_br": "Patinho"
+      "nome_br": "Patinho",
+      "nome_us": "Knuckle / tip (IMPS 402H)",
+      "maciez": 3,
+      "gordura": "baixa",
+      "preparos": [
+        "bife",
+        "forno",
+        "moido"
+      ],
+      "sugestao": "Bifes, cubos e assado. Magro e uniforme."
     },
     {
       "id": "lagarto",
       "animal": "porco",
       "numero_no_mapa": 17,
-      "nome_br": "Lagarto"
+      "nome_br": "Lagarto",
+      "apelidos_br": [
+        "tatu"
+      ],
+      "nome_us": "Eye of round (IMPS 402K)",
+      "maciez": 2,
+      "gordura": "baixa",
+      "preparos": [
+        "lento",
+        "forno",
+        "pressao"
+      ],
+      "sugestao": "Peça cilíndrica e magra. Recheado e assado, ou fatiado fino depois de cozido."
     },
     {
       "id": "joelho-traseiro",
       "animal": "porco",
       "numero_no_mapa": 18,
-      "nome_br": "Joelho traseiro"
+      "nome_br": "Joelho traseiro",
+      "apelidos_br": [
+        "ossobuco"
+      ],
+      "nome_us": "Hind shank / leg hock (IMPS 417B, 401D)",
+      "maciez": 1,
+      "gordura": "media",
+      "preparos": [
+        "caldo",
+        "lento",
+        "pressao"
+      ],
+      "sugestao": "Em rodelas vira ossobuco. Panela longa ou pressão, ou base de caldo.",
+      "aviso_br": "Ossobuco não consta na portaria brasileira para suínos. Aqui é nome de uso."
     },
     {
       "id": "pe-traseiro",
       "animal": "porco",
       "numero_no_mapa": 19,
-      "nome_br": "Pé traseiro"
+      "nome_br": "Pé traseiro",
+      "apelidos_br": [
+        "pé"
+      ],
+      "nome_us": "Hind foot / trotter (IMPS 420A)",
+      "maciez": 1,
+      "gordura": "baixa",
+      "preparos": [
+        "caldo",
+        "lento",
+        "pressao"
+      ],
+      "sugestao": "Tendões, pele e osso. Caldos, feijoada e cozidos."
     },
     {
       "id": "rabo",
       "animal": "porco",
       "numero_no_mapa": 20,
-      "nome_br": "Rabo"
+      "nome_br": "Rabo",
+      "nome_us": "Pork tail (sem item na Série 400 do IMPS)",
+      "maciez": 1,
+      "gordura": "media",
+      "preparos": [
+        "lento",
+        "caldo",
+        "forno"
+      ],
+      "sugestao": "Osso e cartilagem com pouca carne. Cozido longo e finalizado no forno, ou na feijoada."
     }
   ]
 }
