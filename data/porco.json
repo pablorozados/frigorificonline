@@ -182,7 +182,14 @@
         "pressao",
         "caldo"
       ],
-      "sugestao": "Cartilagem e pele. Cozida lenta e depois frita em tiras até ficar crocante, ou na feijoada."
+      "sugestao": "Cartilagem e pele. Cozida lenta e depois frita em tiras até ficar crocante, ou na feijoada.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Cabeza (menudencia)",
+          "equivalencia": "aproximado",
+          "nota": "A oreja não é corte separado no manual do INAC. Vai dentro da cabeza (cód. 4420001)."
+        }
+      }
     },
     {
       "id": "mascara",
@@ -200,7 +207,14 @@
         "pressao",
         "caldo"
       ],
-      "sugestao": "Pele, gordura e tecidos moles da face. Cozida longa em caldo, depois prensada ou frita."
+      "sugestao": "Pele, gordura e tecidos moles da face. Cozida longa em caldo, depois prensada ou frita.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Cabeza (menudencia)",
+          "equivalencia": "aproximado",
+          "nota": "O INAC trata a cabeza inteira como subproduto comestível (cód. 4420001); as bochechas podem ser guisadas ou braseadas."
+        }
+      }
     },
     {
       "id": "papada",
@@ -215,7 +229,14 @@
         "frigideira",
         "lento"
       ],
-      "sugestao": "Quase só gordura e pele. Defumada, em cubos para refogados, ou frita como toucinho."
+      "sugestao": "Quase só gordura e pele. Defumada, em cubos para refogados, ou frita como toucinho.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Sem equivalente",
+          "equivalencia": "aproximado",
+          "nota": "Não encontrei corte próprio nas fontes uruguaias (manual do INAC, varejo). Isso é \"não encontrei\", não \"não existe\"."
+        }
+      }
     },
     {
       "id": "sobrepaleta",
@@ -237,7 +258,14 @@
         "defumacao"
       ],
       "sugestao": "Marmoreio generoso. Em bifes na chapa ou grelha, inteira no forno, ou defumada e desfiada.",
-      "aviso_br": "Copa-lombo, sobrepaleta e nuca são o mesmo corte com três nomes. \"Ancho suíno\" é marketing de algumas marcas. Fica acima da escápula, na continuação do músculo do lombo."
+      "aviso_br": "Copa-lombo, sobrepaleta e nuca são o mesmo corte com três nomes. \"Ancho suíno\" é marketing de algumas marcas. Fica acima da escápula, na continuação do músculo do lombo.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Bondiola",
+          "equivalencia": "equivalente",
+          "nota": "INAC cód. 1422003: sem osso, região cervicodorsal, entre a cabeza, o espinazo e a paleta. É a mesma posição da copa-lombo. O INAC não nomeia músculos."
+        }
+      }
     },
     {
       "id": "paleta",
@@ -256,7 +284,14 @@
         "pressao",
         "moido"
       ],
-      "sugestao": "Carne de panela, desfiada ou moída. Inteira no forno coberto, cozimento lento."
+      "sugestao": "Carne de panela, desfiada ou moída. Inteira no forno coberto, cozimento lento.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Paleta",
+          "equivalencia": "equivalente",
+          "nota": "INAC cód. 1421005: com osso, separa escápula, úmero, cúbito e rádio. No varejo, \"pulpa de paleta\" é a versão sem osso."
+        }
+      }
     },
     {
       "id": "joelho-dianteiro",
@@ -274,7 +309,14 @@
         "lento",
         "pressao"
       ],
-      "sugestao": "Osso, tendão e pele. Base de caldos, feijoada e sopas; cozimento longo."
+      "sugestao": "Osso, tendão e pele. Base de caldos, feijoada e sopas; cozimento longo.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Sem corte próprio (vai com a paleta)",
+          "equivalencia": "aproximado",
+          "nota": "O INAC inclui cúbito e rádio na paleta, então o joelho dianteiro não é vendido à parte."
+        }
+      }
     },
     {
       "id": "pe-dianteiro",
@@ -292,7 +334,14 @@
         "lento",
         "pressao"
       ],
-      "sugestao": "Tendões, pele e osso. Caldos, feijoada e cozidos de panela."
+      "sugestao": "Tendões, pele e osso. Caldos, feijoada e cozidos de panela.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Patas y manos (menudencia)",
+          "equivalencia": "equivalente",
+          "nota": "INAC cód. 4420002, subproduto para guisados e cazuelas."
+        }
+      }
     },
     {
       "id": "lombo",
@@ -313,7 +362,14 @@
         "bife"
       ],
       "sugestao": "Magro. Assado inteiro com cuidado para não secar, ou em bisteca na chapa ou grelha.",
-      "aviso_br": "Lombo é a peça sem osso; carré é a mesma peça com osso; bisteca é o carré fatiado com osso. A bisteca da região lombar pode levar o filé (T-bone)."
+      "aviso_br": "Lombo é a peça sem osso; carré é a mesma peça com osso; bisteca é o carré fatiado com osso. A bisteca da região lombar pode levar o filé (T-bone).",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Carré (con hueso / deshuesado)",
+          "equivalencia": "equivalente",
+          "nota": "INAC: carré sem osso (cód. 1424002) sai do espinazo sem o lomo; o espinazo (1423003) é a versão com osso. \"Chuletas\" aparecem no índice do manual, sem descrição. Cuidado: o \"lomo\" uruguaio é outro corte (veja filé mignon)."
+        }
+      }
     },
     {
       "id": "file-mignon",
@@ -333,7 +389,14 @@
         "grelha",
         "bife"
       ],
-      "sugestao": "O mais macio e magro. Medalhões na frigideira ou inteiro no forno, sem passar do ponto."
+      "sugestao": "O mais macio e magro. Medalhões na frigideira ou inteiro no forno, sem passar do ponto.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Lomo (varejo: solomillo)",
+          "equivalencia": "equivalente",
+          "nota": "INAC cód. 1424004: face interna do espinazo, ou seja, o filé. No varejo uruguaio chama-se solomillo. Atenção: o \"lomo\" daqui não é o lombo brasileiro."
+        }
+      }
     },
     {
       "id": "costela",
@@ -353,7 +416,14 @@
         "defumacao"
       ],
       "sugestao": "Assada lenta e coberta ou defumada. A carne solta do osso depois de horas.",
-      "aviso_br": "A portaria não diz se \"costela\" é a dorsal ou a ventral. A costela do lombo (baby back) tem nome próprio nos EUA (IMPS 422)."
+      "aviso_br": "A portaria não diz se \"costela\" é a dorsal ou a ventral. A costela do lombo (baby back) tem nome próprio nos EUA (IMPS 422).",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Costilla / asado (con vacío)",
+          "equivalencia": "aproximado",
+          "nota": "A costilla aparece no manual só como variante do espinazo. O asado con vacío (cód. 1421002) é a região costoabdominal com osso, e o pechito (1421006) é a região esternal."
+        }
+      }
     },
     {
       "id": "barriga",
@@ -374,7 +444,14 @@
         "frigideira"
       ],
       "sugestao": "Assada lenta com a pele crocante, em cubos para churrasco, ou base do bacon.",
-      "aviso_br": "No varejo, \"panceta\" é a barriga fresca, homônimo da pancetta italiana curada. Bacon é produto curado e defumado, não um corte."
+      "aviso_br": "No varejo, \"panceta\" é a barriga fresca, homônimo da pancetta italiana curada. Bacon é produto curado e defumado, não um corte.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Vacío de cerdo (panceta parrillera)",
+          "equivalencia": "aproximado",
+          "nota": "O vacío faz parte do asado con vacío do INAC. O matambrito (cód. 1422004) é a parte externa do asado, o flanco costal, e não tem equivalente no Brasil."
+        }
+      }
     },
     {
       "id": "alcatra",
@@ -390,7 +467,14 @@
         "bife"
       ],
       "sugestao": "Bifes ou assada inteira. Magra, vai bem marinada.",
-      "aviso_br": "Nome emprestado do boi. Região inferida pelo glúteo médio (nenhuma fonte suína define). Nos EUA essa massa pertence ao lombo."
+      "aviso_br": "Nome emprestado do boi. Região inferida pelo glúteo médio (nenhuma fonte suína define). Nos EUA essa massa pertence ao lombo.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Cuadril",
+          "equivalencia": "aproximado",
+          "nota": "INAC cód. 1424006: sem osso, região da garupa; variantes com colita, sem tapa, ou só a tapa. O INAC não nomeia o músculo."
+        }
+      }
     },
     {
       "id": "picanha",
@@ -405,7 +489,14 @@
         "forno"
       ],
       "sugestao": "Em bifes grossos ou assada em peça, como no churrasco.",
-      "aviso_br": "Nome emprestado do boi, pela posição (porção proximal do bíceps femoral). Região inferida, sem fonte suína."
+      "aviso_br": "Nome emprestado do boi, pela posição (porção proximal do bíceps femoral). Região inferida, sem fonte suína.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Tapa de cuadril (\"picanha\")",
+          "equivalencia": "aproximado",
+          "nota": "O INAC chama a tapa do cuadril de \"picanha\". É nome emprestado do boi; região inferida pela posição."
+        }
+      }
     },
     {
       "id": "coxao-duro",
@@ -425,7 +516,14 @@
         "pressao",
         "moido"
       ],
-      "sugestao": "Magro e firme. Cozimento lento, assado coberto ou fatiado fino."
+      "sugestao": "Magro e firme. Cozimento lento, assado coberto ou fatiado fino.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Cuadrada",
+          "equivalencia": "aproximado",
+          "nota": "INAC cód. 1424009: sem osso, face externa do muslo. Equivalência pela posição, o músculo não é nomeado."
+        }
+      }
     },
     {
       "id": "coxao-mole",
@@ -444,7 +542,14 @@
         "forno",
         "frigideira"
       ],
-      "sugestao": "Bifes, escalopes e assado inteiro. É o mais macio do pernil."
+      "sugestao": "Bifes, escalopes e assado inteiro. É o mais macio do pernil.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Nalga",
+          "equivalencia": "aproximado",
+          "nota": "INAC cód. 1424005: sem osso, face interna do muslo. Equivalência pela posição, o músculo não é nomeado."
+        }
+      }
     },
     {
       "id": "patinho",
@@ -459,7 +564,14 @@
         "forno",
         "moido"
       ],
-      "sugestao": "Bifes, cubos e assado. Magro e uniforme."
+      "sugestao": "Bifes, cubos e assado. Magro e uniforme.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Bola de lomo",
+          "equivalencia": "aproximado",
+          "nota": "INAC cód. 1424007: sem osso, face anterior do muslo. Equivalência pela posição, o músculo não é nomeado."
+        }
+      }
     },
     {
       "id": "lagarto",
@@ -477,7 +589,14 @@
         "forno",
         "pressao"
       ],
-      "sugestao": "Peça cilíndrica e magra. Recheado e assado, ou fatiado fino depois de cozido."
+      "sugestao": "Peça cilíndrica e magra. Recheado e assado, ou fatiado fino depois de cozido.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Peceto",
+          "equivalencia": "aproximado",
+          "nota": "INAC cód. 1424008: sem osso, face posterior do muslo. Homônimo: no boi uruguaio, \"lagarto\" é outro corte. Equivalência pela posição."
+        }
+      }
     },
     {
       "id": "joelho-traseiro",
@@ -496,7 +615,14 @@
         "pressao"
       ],
       "sugestao": "Em rodelas vira ossobuco. Panela longa ou pressão, ou base de caldo.",
-      "aviso_br": "Ossobuco não consta na portaria brasileira para suínos. Aqui é nome de uso."
+      "aviso_br": "Ossobuco não consta na portaria brasileira para suínos. Aqui é nome de uso.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Sem corte próprio",
+          "equivalencia": "aproximado",
+          "nota": "O manual do INAC não tem garrón de porco (só o ovino). A perna traseira sai dentro do pernil/pistola."
+        }
+      }
     },
     {
       "id": "pe-traseiro",
@@ -514,7 +640,14 @@
         "lento",
         "pressao"
       ],
-      "sugestao": "Tendões, pele e osso. Caldos, feijoada e cozidos."
+      "sugestao": "Tendões, pele e osso. Caldos, feijoada e cozidos.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Patas y manos (menudencia)",
+          "equivalencia": "equivalente",
+          "nota": "INAC cód. 4420002, subproduto para guisados e cazuelas."
+        }
+      }
     },
     {
       "id": "rabo",
@@ -529,7 +662,76 @@
         "caldo",
         "forno"
       ],
-      "sugestao": "Osso e cartilagem com pouca carne. Cozido longo e finalizado no forno, ou na feijoada."
+      "sugestao": "Osso e cartilagem com pouca carne. Cozido longo e finalizado no forno, ou na feijoada.",
+      "nomes_es": {
+        "uruguai": {
+          "nome": "Sem equivalente",
+          "equivalencia": "aproximado",
+          "nota": "Não aparece no manual do INAC. Não encontrei como corte de varejo."
+        }
+      }
     }
-  ]
+  ],
+  "mapas_paises": {
+    "uruguai": {
+      "grupos": [
+        {
+          "nome": "Cabeza",
+          "regioes": [
+            1,
+            2
+          ],
+          "nota": "O INAC trata a cabeza inteira como subproduto (cód. 4420001). A orelha e a máscara não são vendidas separadas."
+        },
+        {
+          "nome": "Paleta",
+          "regioes": [
+            5,
+            6
+          ],
+          "nota": "O INAC inclui cúbito e rádio na paleta (cód. 1421005), então o joelho dianteiro não é vendido à parte."
+        },
+        {
+          "nome": "Asado con vacío",
+          "regioes": [
+            10,
+            11
+          ],
+          "nota": "INAC cód. 1421002: região costoabdominal com osso. Dentro dele ficam o pechito (esternal, cód. 1421006) e o matambrito (parte externa, cód. 1422004), que não têm equivalente no Brasil."
+        },
+        {
+          "nome": "Cuadril",
+          "regioes": [
+            12,
+            13
+          ],
+          "nota": "INAC cód. 1424006: região da garupa. A tapa de cuadril é chamada de \"picanha\" no manual, e a alcatra sai como cuadril sem tapa."
+        }
+      ],
+      "subdivisoes": []
+    },
+    "eua": [
+      {
+        "nome": "Loin (com sirloin e tenderloin)",
+        "regioes": [
+          8,
+          9,
+          12
+        ],
+        "nota": "No padrão americano, o lombo, o filé (tenderloin, IMPS 415) e a alcatra (sirloin, IMPS 410A/413D) pertencem ao mesmo primal, o loin."
+      },
+      {
+        "nome": "Leg (fresh ham)",
+        "rotulo": [1010, 420],
+        "regioes": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "nota": "IMPS 401: a perna inteira. Os subcortes (402E outside, 402F inside, 402H knuckle, 402K eye of round) existem na especificação, mas o varejo vende o ham inteiro ou em fatias. A picanha cai dentro do outside round."
+      }
+    ]
+  }
 }

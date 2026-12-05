@@ -423,7 +423,7 @@ function grupoHTML(g) {
     <h3>No Brasil isso corresponde a:</h3>
     <ul class="membros">${cortes.map((c) => `<li><button type="button" class="corte" data-abrir="${c.id}">
       <span class="num">${c.numero_no_mapa}</span>
-      <span class="nomes"><strong>${esc(c.nome_br)}</strong><span class="local">${esc(nomeLocal(c, estado.pais) || '—')}</span></span>
+      <span class="nomes"><strong>${esc(c.nome_br)}</strong><span class="local">${nomeLocal(c, estado.pais) ? esc(nomeLocal(c, estado.pais)) : semDados()}</span></span>
     </button></li>`).join('')}</ul>`;
 }
 
@@ -444,7 +444,7 @@ function subdivisaoHTML(s) {
     <h3>No Brasil, isso fica dentro de: ${esc(c?.nome_br || '—')}</h3>
     ${c ? `<ul class="membros"><li><button type="button" class="corte" data-abrir="${c.id}">
       <span class="num">${c.numero_no_mapa}</span>
-      <span class="nomes"><strong>${esc(c.nome_br)}</strong><span class="local">${esc(nomeLocal(c, estado.pais) || '—')}</span></span>
+      <span class="nomes"><strong>${esc(c.nome_br)}</strong><span class="local">${nomeLocal(c, estado.pais) ? esc(nomeLocal(c, estado.pais)) : semDados()}</span></span>
     </button></li></ul>` : ''}`;
 }
 
