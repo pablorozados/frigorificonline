@@ -733,7 +733,7 @@
           "nota": "INAC 2302: só tríceps braquial. A raquete é a marucha (2303, infraespinhoso), outro corte. No açougue, \"pulpa de paleta\" é aproximado."
         }
       },
-      "maciez": 4,
+      "maciez": 5,
       "gordura": "media",
       "preparos": [
         "grelha",
@@ -1272,7 +1272,7 @@
           "nota": "INAC 2090 (completo). O \"cuadril\" do açougue vem sem a colita. Corazón de cuadril (2093) = só glúteo médio."
         }
       },
-      "maciez": 4,
+      "maciez": 3,
       "gordura": "baixa",
       "preparos": [
         "grelha",
@@ -1351,7 +1351,7 @@
           "nota": "INAC 2070 (knuckle): quadríceps."
         }
       },
-      "maciez": 3,
+      "maciez": 2,
       "gordura": "baixa",
       "preparos": [
         "moido",

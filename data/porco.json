@@ -624,7 +624,7 @@
       "numero_no_mapa": 12,
       "nome_br": "Alcatra",
       "nome_us": "Sirloin (IMPS 413D, 410A)",
-      "maciez": 3,
+      "maciez": 2,
       "gordura": "baixa",
       "preparos": [
         "grelha",
@@ -752,7 +752,7 @@
         "forno",
         "frigideira"
       ],
-      "sugestao": "Bifes, escalopes e assado inteiro. É o mais macio do pernil.",
+      "sugestao": "Bifes, escalopes e assado inteiro. Um dos mais macios do pernil.",
       "nomes_es": {
         "uruguai": {
           "nome": "Nalga",
