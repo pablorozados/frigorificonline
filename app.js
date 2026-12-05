@@ -31,9 +31,16 @@ const PREPAROS = {
   caldo: 'Caldo/fervura',
 };
 const GORDURAS = { baixa: 'Baixa', media: 'Média', alta: 'Alta' };
-// Corte ainda sem um dado (ex.: porco recém-cadastrado, só com nome): o app mostra isto no lugar.
+// Atributo do corte ainda vazio (maciez, gordura, preparo, sugestão).
 const SEM_DADOS = 'ainda sem dados';
 const semDados = () => `<span class="sem-dados">${SEM_DADOS}</span>`;
+// País que ainda não foi pesquisado para o corte (ex.: Espanha no porco).
+// Já "Sem equivalente" é um resultado de pesquisa: vem do JSON como nome e não leva selo
+// (nem "≈ aproximado"), mesmo que o JSON diga equivalencia "aproximado" — o nome já diz tudo.
+const NAO_PESQUISADO = 'ainda não pesquisado';
+const naoPesquisado = () => `<span class="sem-dados">${NAO_PESQUISADO}</span>`;
+// Inclui "Sem corte próprio": também é ausência de corte, não uma aproximação.
+const ehSemEquivalente = (nome) => /^sem (equivalente|corte próprio)/i.test(nome || '');
 const temMaciez = (c) => Number.isInteger(c.maciez) && c.maciez >= 1 && c.maciez <= 5;
 const nomeGordura = (c) => GORDURAS[c.gordura] || c.gordura;
 
@@ -146,9 +153,9 @@ function itemHTML(c, termo) {
     if (c.apelidos_br?.length) linha = `<span class="sub">${esc(c.apelidos_br.join(', '))}</span>`;
   } else {
     const e = c.nomes_es?.[estado.pais];
-    const aprox = e?.equivalencia === 'aproximado' ? ' <em class="aprox">≈ aprox.</em>' : '';
     const nome = nomeLocal(c, estado.pais);
-    linha = nome ? `<span class="local">${esc(nome)}${aprox}</span>` : `<span class="local">${semDados()}</span>`;
+    const aprox = e?.equivalencia === 'aproximado' && !ehSemEquivalente(nome) ? ' <em class="aprox">≈ aprox.</em>' : '';
+    linha = nome ? `<span class="local">${esc(nome)}${aprox}</span>` : `<span class="local">${naoPesquisado()}</span>`;
   }
   const achado = termo && termo.texto !== c.nome_br
     ? `<span class="achado">achado como “${esc(termo.texto)}” · ${nomePais(termo.pais)}</span>` : '';
@@ -169,10 +176,10 @@ function linhaPais(c, p) {
   } else {
     const e = c.nomes_es?.[p.id];
     nome = e?.nome;
-    if (e) extra = selo(e.equivalencia) + (e.nota ? `<span class="nota">${esc(e.nota)}</span>` : '');
+    if (e) extra = (ehSemEquivalente(nome) ? '' : selo(e.equivalencia)) + (e.nota ? `<span class="nota">${esc(e.nota)}</span>` : '');
   }
   return `<div class="pais-linha${p.id === estado.pais ? ' atual' : ''}">
-    <dt>${p.nome}</dt><dd>${nome ? `<strong>${esc(nome)}</strong>` : semDados()}${extra}</dd></div>`;
+    <dt>${p.nome}</dt><dd>${nome ? `<strong>${esc(nome)}</strong>` : naoPesquisado()}${extra}</dd></div>`;
 }
 
 function fichaHTML(c) {
@@ -188,8 +195,8 @@ function fichaHTML(c) {
       <span><strong>Atenção ao nome</strong>${esc(c.aviso_br)}</span></p>` : ''}
     <button type="button" class="destaque" data-gigante>
       <span class="rotulo">Peça assim — ${nomePais(p)}:</span>
-      <span class="grande">${esc(nomeLocal(c, p) || SEM_DADOS)}</span>
-      ${e ? selo(e.equivalencia) : ''}
+      <span class="grande">${nomeLocal(c, p) ? esc(nomeLocal(c, p)) : naoPesquisado()}</span>
+      ${e && !ehSemEquivalente(nomeLocal(c, p)) ? selo(e.equivalencia) : ''}
       <span class="dica">toque para ampliar e mostrar ao açougueiro</span>
     </button>
     <dl class="paises">${PAISES.map((pp) => linhaPais(c, pp)).join('')}</dl>
@@ -423,7 +430,7 @@ function grupoHTML(g) {
     <h3>No Brasil isso corresponde a:</h3>
     <ul class="membros">${cortes.map((c) => `<li><button type="button" class="corte" data-abrir="${c.id}">
       <span class="num">${c.numero_no_mapa}</span>
-      <span class="nomes"><strong>${esc(c.nome_br)}</strong><span class="local">${nomeLocal(c, estado.pais) ? esc(nomeLocal(c, estado.pais)) : semDados()}</span></span>
+      <span class="nomes"><strong>${esc(c.nome_br)}</strong><span class="local">${nomeLocal(c, estado.pais) ? esc(nomeLocal(c, estado.pais)) : naoPesquisado()}</span></span>
     </button></li>`).join('')}</ul>`;
 }
 
@@ -444,7 +451,7 @@ function subdivisaoHTML(s) {
     <h3>No Brasil, isso fica dentro de: ${esc(c?.nome_br || '—')}</h3>
     ${c ? `<ul class="membros"><li><button type="button" class="corte" data-abrir="${c.id}">
       <span class="num">${c.numero_no_mapa}</span>
-      <span class="nomes"><strong>${esc(c.nome_br)}</strong><span class="local">${nomeLocal(c, estado.pais) ? esc(nomeLocal(c, estado.pais)) : semDados()}</span></span>
+      <span class="nomes"><strong>${esc(c.nome_br)}</strong><span class="local">${nomeLocal(c, estado.pais) ? esc(nomeLocal(c, estado.pais)) : naoPesquisado()}</span></span>
     </button></li></ul>` : ''}`;
 }
 

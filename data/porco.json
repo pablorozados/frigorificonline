@@ -234,7 +234,7 @@
         "uruguai": {
           "nome": "Sem equivalente",
           "equivalencia": "aproximado",
-          "nota": "Não encontrei corte próprio nas fontes uruguaias (manual do INAC, varejo). Isso é \"não encontrei\", não \"não existe\"."
+          "nota": "Não achei corte próprio com esse nome nas fontes uruguaias (manual do INAC e varejo). Pode existir sob outro nome ou vir junto com a cabeza."
         }
       }
     },
@@ -667,7 +667,7 @@
         "uruguai": {
           "nome": "Sem equivalente",
           "equivalencia": "aproximado",
-          "nota": "Não aparece no manual do INAC. Não encontrei como corte de varejo."
+          "nota": "Não aparece no manual do INAC nem no varejo que consultei."
         }
       }
     }
@@ -722,7 +722,10 @@
       },
       {
         "nome": "Leg (fresh ham)",
-        "rotulo": [1010, 420],
+        "rotulo": [
+          1010,
+          420
+        ],
         "regioes": [
           13,
           14,
