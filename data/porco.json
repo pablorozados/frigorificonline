@@ -188,6 +188,16 @@
           "nome": "Cabeza (menudencia)",
           "equivalencia": "aproximado",
           "nota": "A oreja não é corte separado no manual do INAC. Vai dentro da cabeza (cód. 4420001)."
+        },
+        "argentina": {
+          "nome": "Cabeza",
+          "equivalencia": "aproximado",
+          "nota": "A ficha do Ministerio só lista a cabeza (pouca carne, para guisos, patês e queso de chancho). A oreja não é corte separado."
+        },
+        "espanha": {
+          "nome": "Orejas",
+          "equivalencia": "equivalente",
+          "nota": "Interporc (p. 54): orelhas, com carne, gordura e cartilagem, vendidas à parte."
         }
       }
     },
@@ -213,6 +223,16 @@
           "nome": "Cabeza (menudencia)",
           "equivalencia": "aproximado",
           "nota": "O INAC trata a cabeza inteira como subproduto comestível (cód. 4420001); as bochechas podem ser guisadas ou braseadas."
+        },
+        "argentina": {
+          "nome": "Cabeza",
+          "equivalencia": "aproximado",
+          "nota": "A ficha do Ministerio só lista a cabeza inteira, sem separar a face."
+        },
+        "espanha": {
+          "nome": "Careta",
+          "equivalencia": "aproximado",
+          "nota": "Interporc (p. 55): pele da cabeça toda, incluindo as orelhas. A carrillera (músculos maseteros, p. 48) e o morro (p. 54) são vendidos como peças próprias. A carrillera (músculo masseter) é uma peça nobre à parte."
         }
       }
     },
@@ -235,6 +255,16 @@
           "nome": "Sem equivalente",
           "equivalencia": "aproximado",
           "nota": "Não achei corte próprio com esse nome nas fontes uruguaias (manual do INAC e varejo). Pode existir sob outro nome ou vir junto com a cabeza."
+        },
+        "argentina": {
+          "nome": "Sem equivalente",
+          "equivalencia": "aproximado",
+          "nota": "Não achei papada na ficha do Ministerio nem em fonte oficial argentina. O tocino que a ficha lista é só a gordura."
+        },
+        "espanha": {
+          "nome": "Papada",
+          "equivalencia": "equivalente",
+          "nota": "Interporc (p. 48): parte baixa do pescoço, com carne, tecido conjuntivo e gordura. Há também \"magro de papada\"."
         }
       }
     },
@@ -264,6 +294,16 @@
           "nome": "Bondiola",
           "equivalencia": "equivalente",
           "nota": "INAC cód. 1422003: sem osso, região cervicodorsal, entre a cabeza, o espinazo e a paleta. É a mesma posição da copa-lombo. O INAC não nomeia músculos."
+        },
+        "argentina": {
+          "nome": "Bondiola",
+          "equivalencia": "equivalente",
+          "nota": "Na ficha do Ministerio: corte gordo e saboroso, para parrilla ou forno. A ficha do Ministerio de Agricultura não descreve a posição; vale a descrição do INAC (Uruguai) para o mesmo nome."
+        },
+        "espanha": {
+          "nome": "Aguja",
+          "equivalencia": "equivalente",
+          "nota": "Interporc (p. 21): quarto dianteiro, acima da paleta, do pescoço, com ou sem osso. No porco ibérico, a presa, o secreto e a pluma são peças pequenas da mesma região e da paleta. Não aparecem no manual do porco branco. Presa e pluma (porco ibérico) saem desta região e da paleta, e não têm equivalente no Brasil."
         }
       }
     },
@@ -290,6 +330,16 @@
           "nome": "Paleta",
           "equivalencia": "equivalente",
           "nota": "INAC cód. 1421005: com osso, separa escápula, úmero, cúbito e rádio. No varejo, \"pulpa de paleta\" é a versão sem osso."
+        },
+        "argentina": {
+          "nome": "Paleta",
+          "equivalencia": "equivalente",
+          "nota": "Ficha do Ministerio: pata dianteira, carne mais dura; vai bem cozida, braseada ou em cazuela."
+        },
+        "espanha": {
+          "nome": "Paleta",
+          "equivalencia": "equivalente",
+          "nota": "Interporc (pp. 21-23): pernil dianteiro, com ou sem osso e pele. Em inglês, shoulder. O secreto e o abanico (porco ibérico) são peças pequenas junto da paleta e do lombo, sem equivalente no Brasil."
         }
       }
     },
@@ -315,6 +365,16 @@
           "nome": "Sem corte próprio (vai com a paleta)",
           "equivalencia": "aproximado",
           "nota": "O INAC inclui cúbito e rádio na paleta, então o joelho dianteiro não é vendido à parte."
+        },
+        "argentina": {
+          "nome": "Codillo",
+          "equivalencia": "aproximado",
+          "nota": "Ficha do Ministerio: parte anterior, antes das manitos, dura e saborosa. Não diz se é a perna dianteira ou a traseira."
+        },
+        "espanha": {
+          "nome": "Codillo de paleta",
+          "equivalencia": "equivalente",
+          "nota": "Interporc (p. 23): vai da rótula quase até a pezuña, com ou sem pele."
         }
       }
     },
@@ -340,6 +400,16 @@
           "nome": "Patas y manos (menudencia)",
           "equivalencia": "equivalente",
           "nota": "INAC cód. 4420002, subproduto para guisados e cazuelas."
+        },
+        "argentina": {
+          "nome": "Manitos",
+          "equivalencia": "aproximado",
+          "nota": "A ficha só cita as manitos, ao descrever o codillo. Não achei como corte de varejo."
+        },
+        "espanha": {
+          "nome": "Manos",
+          "equivalencia": "equivalente",
+          "nota": "Interporc (p. 55): a mão é cortada na articulação carpometacarpiana. Vendida como \"manos\" ou \"manitas\"."
         }
       }
     },
@@ -368,6 +438,16 @@
           "nome": "Carré (con hueso / deshuesado)",
           "equivalencia": "equivalente",
           "nota": "INAC: carré sem osso (cód. 1424002) sai do espinazo sem o lomo; o espinazo (1423003) é a versão com osso. \"Chuletas\" aparecem no índice do manual, sem descrição. Cuidado: o \"lomo\" uruguaio é outro corte (veja filé mignon)."
+        },
+        "argentina": {
+          "nome": "Carré (con o sin hueso)",
+          "equivalencia": "equivalente",
+          "nota": "Ficha do Ministerio: magro, de formato regular, pode ter ou não osso. Cuidado: o \"solomillo\" argentino é o filé."
+        },
+        "espanha": {
+          "nome": "Lomo (con hueso / sin hueso)",
+          "equivalencia": "equivalente",
+          "nota": "Interporc (pp. 23-24): lomo com osso (chuletero) vem do tronco; a cinta de lomo é a versão sem osso. As chuletas de lomo são o corte fatiado."
         }
       }
     },
@@ -395,6 +475,16 @@
           "nome": "Lomo (varejo: solomillo)",
           "equivalencia": "equivalente",
           "nota": "INAC cód. 1424004: face interna do espinazo, ou seja, o filé. No varejo uruguaio chama-se solomillo. Atenção: o \"lomo\" daqui não é o lombo brasileiro."
+        },
+        "argentina": {
+          "nome": "Solomillo",
+          "equivalencia": "equivalente",
+          "nota": "Ficha do Ministerio: magro, e geralmente vem junto com o carré."
+        },
+        "espanha": {
+          "nome": "Solomillo",
+          "equivalencia": "equivalente",
+          "nota": "Interporc (p. 26): região lombar, entre as costelas inferiores e a coluna, abaixo do lomo. Vendido com ou sem cabeza."
         }
       }
     },
@@ -422,6 +512,16 @@
           "nome": "Costilla / asado (con vacío)",
           "equivalencia": "aproximado",
           "nota": "A costilla aparece no manual só como variante do espinazo. O asado con vacío (cód. 1421002) é a região costoabdominal com osso, e o pechito (1421006) é a região esternal."
+        },
+        "argentina": {
+          "nome": "Pechito (costillas)",
+          "equivalencia": "aproximado",
+          "nota": "Ficha do Ministerio: o pechito, com osso e bastante gordura, equivale ao \"asado\". As costillas aparecem só em receitas, sem descrição de corte."
+        },
+        "espanha": {
+          "nome": "Costillas",
+          "equivalencia": "equivalente",
+          "nota": "Interporc (p. 27): parte óssea da caixa torácica, às vezes com pleura e cartilagem. Existe também a tira ou punta de costilla e as costillas \"rosario\" (p. 28)."
         }
       }
     },
@@ -450,6 +550,16 @@
           "nome": "Vacío de cerdo (panceta parrillera)",
           "equivalencia": "aproximado",
           "nota": "O vacío faz parte do asado con vacío do INAC. O matambrito (cód. 1422004) é a parte externa do asado, o flanco costal, e não tem equivalente no Brasil."
+        },
+        "argentina": {
+          "nome": "Manta (panceta)",
+          "equivalencia": "aproximado",
+          "nota": "Ficha do Ministerio: a manta equivale ao \"vacío\" e vem unida ao pechito. A panceta também existe, gorda, defumada ou em fatias. O matambrito (gordo, sem osso, fino) vem junto do pechito e não tem equivalente no Brasil."
+        },
+        "espanha": {
+          "nome": "Panceta",
+          "equivalencia": "equivalente",
+          "nota": "Interporc (pp. 25-26): parte externa do ventre, com músculos torácicos e abdominais, com ou sem osso e corteza. Beicon é a panceta defumada."
         }
       }
     },
@@ -473,6 +583,16 @@
           "nome": "Cuadril",
           "equivalencia": "aproximado",
           "nota": "INAC cód. 1424006: sem osso, região da garupa; variantes com colita, sem tapa, ou só a tapa. O INAC não nomeia o músculo."
+        },
+        "argentina": {
+          "nome": "Cuadril",
+          "equivalencia": "aproximado",
+          "nota": "Ficha do Ministerio: magro, sem osso, para milanesas e grelhados. A ficha do Ministerio de Agricultura não descreve a posição; vale a descrição do INAC (Uruguai) para o mesmo nome."
+        },
+        "espanha": {
+          "nome": "Jamón (subcorte cadera)",
+          "equivalencia": "aproximado",
+          "nota": "O manual do Interporc só lista os nomes dos subcortes do jamón (cadera, babilla, tapa, contra, redondo, codillo) e não define a posição de cada um. A correspondência vem do nome, como no boi espanhol, e não está confirmada."
         }
       }
     },
@@ -495,6 +615,16 @@
           "nome": "Tapa de cuadril (\"picanha\")",
           "equivalencia": "aproximado",
           "nota": "O INAC chama a tapa do cuadril de \"picanha\". É nome emprestado do boi; região inferida pela posição."
+        },
+        "argentina": {
+          "nome": "Sem equivalente",
+          "equivalencia": "aproximado",
+          "nota": "Não achei a tapa de cuadril (a \"picanha\" do INAC uruguaio) em fonte argentina. A ficha só lista o cuadril."
+        },
+        "espanha": {
+          "nome": "Sem equivalente",
+          "equivalencia": "aproximado",
+          "nota": "Não achei peça com esse nome ou posição nas fontes espanholas consultadas. Pode existir como parte de um subcorte do jamón."
         }
       }
     },
@@ -522,6 +652,16 @@
           "nome": "Cuadrada",
           "equivalencia": "aproximado",
           "nota": "INAC cód. 1424009: sem osso, face externa do muslo. Equivalência pela posição, o músculo não é nomeado."
+        },
+        "argentina": {
+          "nome": "Cuadrada",
+          "equivalencia": "aproximado",
+          "nota": "Ficha do Ministerio: magro, sem osso. A ficha do Ministerio de Agricultura não descreve a posição; vale a descrição do INAC (Uruguai) para o mesmo nome."
+        },
+        "espanha": {
+          "nome": "Jamón (subcorte contra)",
+          "equivalencia": "aproximado",
+          "nota": "O manual do Interporc só lista os nomes dos subcortes do jamón (cadera, babilla, tapa, contra, redondo, codillo) e não define a posição de cada um. A correspondência vem do nome, como no boi espanhol, e não está confirmada."
         }
       }
     },
@@ -548,6 +688,16 @@
           "nome": "Nalga",
           "equivalencia": "aproximado",
           "nota": "INAC cód. 1424005: sem osso, face interna do muslo. Equivalência pela posição, o músculo não é nomeado."
+        },
+        "argentina": {
+          "nome": "Nalga",
+          "equivalencia": "aproximado",
+          "nota": "Ficha do Ministerio: magra, sem osso, para milanesas e escalopes. A ficha do Ministerio de Agricultura não descreve a posição; vale a descrição do INAC (Uruguai) para o mesmo nome."
+        },
+        "espanha": {
+          "nome": "Jamón (subcorte tapa)",
+          "equivalencia": "aproximado",
+          "nota": "O manual do Interporc só lista os nomes dos subcortes do jamón (cadera, babilla, tapa, contra, redondo, codillo) e não define a posição de cada um. A correspondência vem do nome, como no boi espanhol, e não está confirmada."
         }
       }
     },
@@ -570,6 +720,16 @@
           "nome": "Bola de lomo",
           "equivalencia": "aproximado",
           "nota": "INAC cód. 1424007: sem osso, face anterior do muslo. Equivalência pela posição, o músculo não é nomeado."
+        },
+        "argentina": {
+          "nome": "Bola de lomo",
+          "equivalencia": "aproximado",
+          "nota": "Ficha do Ministerio: magro, sem osso, para braseado e forno. A ficha do Ministerio de Agricultura não descreve a posição; vale a descrição do INAC (Uruguai) para o mesmo nome."
+        },
+        "espanha": {
+          "nome": "Jamón (subcorte babilla)",
+          "equivalencia": "aproximado",
+          "nota": "O manual do Interporc só lista os nomes dos subcortes do jamón (cadera, babilla, tapa, contra, redondo, codillo) e não define a posição de cada um. A correspondência vem do nome, como no boi espanhol, e não está confirmada."
         }
       }
     },
@@ -595,6 +755,16 @@
           "nome": "Peceto",
           "equivalencia": "aproximado",
           "nota": "INAC cód. 1424008: sem osso, face posterior do muslo. Homônimo: no boi uruguaio, \"lagarto\" é outro corte. Equivalência pela posição."
+        },
+        "argentina": {
+          "nome": "Peceto",
+          "equivalencia": "aproximado",
+          "nota": "Ficha do Ministerio: muito magro, sem osso, para panela, braseado e forno. A ficha do Ministerio de Agricultura não descreve a posição; vale a descrição do INAC (Uruguai) para o mesmo nome."
+        },
+        "espanha": {
+          "nome": "Jamón (subcorte redondo)",
+          "equivalencia": "aproximado",
+          "nota": "O manual do Interporc só lista os nomes dos subcortes do jamón (cadera, babilla, tapa, contra, redondo, codillo) e não define a posição de cada um. A correspondência vem do nome, como no boi espanhol, e não está confirmada."
         }
       }
     },
@@ -621,6 +791,16 @@
           "nome": "Sem corte próprio",
           "equivalencia": "aproximado",
           "nota": "O manual do INAC não tem garrón de porco (só o ovino). A perna traseira sai dentro do pernil/pistola."
+        },
+        "argentina": {
+          "nome": "Codillo",
+          "equivalencia": "aproximado",
+          "nota": "A ficha não separa o codillo dianteiro do traseiro. O jamón argentino é a pata traseira."
+        },
+        "espanha": {
+          "nome": "Codillo de jamón",
+          "equivalencia": "equivalente",
+          "nota": "Interporc (p. 30): vai da pezuña traseira até a coxa, com ou sem osso e pele."
         }
       }
     },
@@ -646,6 +826,16 @@
           "nome": "Patas y manos (menudencia)",
           "equivalencia": "equivalente",
           "nota": "INAC cód. 4420002, subproduto para guisados e cazuelas."
+        },
+        "argentina": {
+          "nome": "Manitos",
+          "equivalencia": "aproximado",
+          "nota": "A ficha só cita as manitos, ao descrever o codillo. Não achei como corte de varejo."
+        },
+        "espanha": {
+          "nome": "Pies",
+          "equivalencia": "equivalente",
+          "nota": "Interporc (p. 55): extremidades finais, com ossos e cartilagem. Pies de cerdo."
         }
       }
     },
@@ -668,6 +858,16 @@
           "nome": "Sem equivalente",
           "equivalencia": "aproximado",
           "nota": "Não aparece no manual do INAC nem no varejo que consultei."
+        },
+        "argentina": {
+          "nome": "Sem equivalente",
+          "equivalencia": "aproximado",
+          "nota": "Não achei o rabo na ficha do Ministerio nem em fonte oficial argentina."
+        },
+        "espanha": {
+          "nome": "Rabo",
+          "equivalencia": "equivalente",
+          "nota": "Interporc (p. 50): rabo inteiro, com pele e osso."
         }
       }
     }
@@ -735,6 +935,110 @@
         ],
         "nota": "IMPS 401: a perna inteira. Os subcortes (402E outside, 402F inside, 402H knuckle, 402K eye of round) existem na especificação, mas o varejo vende o ham inteiro ou em fatias. A picanha cai dentro do outside round."
       }
-    ]
+    ],
+    "argentina": {
+      "grupos": [
+        {
+          "nome": "Pechito con manta",
+          "rotulo": [690, 410],
+          "regioes": [
+            10,
+            11
+          ],
+          "nota": "Ficha do Ministerio de Agricultura: o pechito (com osso) equivale ao \"asado\" e a manta ao \"vacío\". Podem ser usados juntos ou separados. O matambrito vem junto do pechito."
+        }
+      ],
+      "subdivisoes": []
+    },
+    "espanha": {
+      "grupos": [
+        {
+          "nome": "Jamón",
+          "regioes": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "nota": "Na Espanha a perna traseira é vendida como jamón (ou maza), uma peça só. O manual do Interporc cita subcortes (cadera, babilla, tapa, contra, redondo), mas sem definir a posição de cada um."
+        }
+      ],
+      "subdivisoes": [
+        {
+          "nome": "Mogote (cabeza de lomo)",
+          "forma": "mogote",
+          "nota": "Porco ibérico: parte do cabecero de lomo, na frente do lomo. Mais gorda que a presa. Não aparece no manual do Interporc (porco branco)."
+        },
+        {
+          "nome": "Presa",
+          "forma": "presa",
+          "nota": "Porco ibérico: apoia-se na paleta e faz parte do cabecero de lomo. É a parte mais gordurosa e suculenta, boa na chapa ou na brasa. Posição por diagramas comerciais, sem fonte oficial."
+        },
+        {
+          "nome": "Pluma",
+          "forma": "pluma",
+          "nota": "Porco ibérico: sai do recorte do lomo, junto à parte anterior. Magra e sem gordura. Posição por diagramas comerciais, sem fonte oficial."
+        },
+        {
+          "nome": "Secreto",
+          "forma": "secreto",
+          "nota": "Porco ibérico: peça plana e escondida na gordura, entre a paleta e o costillar. Um site do setor diz que é só o músculo latíssimo do dorso, sem confirmação oficial."
+        },
+        {
+          "nome": "Carrillera",
+          "forma": "carrillera",
+          "nota": "Músculos maseteros (bochechas), cerca de 150 g cada (Interporc, p. 48). Peça nobre, melosa, para guisar."
+        }
+      ]
+    }
+  },
+  "formas_subdivisoes": {
+    "presa": {
+      "dentro_de": 4,
+      "d": "M394,262a36,20 0 1,0 72,0a36,20 0 1,0 -72,0Z",
+      "rotulo": [
+        430,
+        262,
+        0
+      ]
+    },
+    "mogote": {
+      "dentro_de": 4,
+      "d": "M343,196a52,22 0 1,0 104,0a52,22 0 1,0 -104,0Z",
+      "rotulo": [
+        395,
+        196,
+        0
+      ]
+    },
+    "pluma": {
+      "dentro_de": 8,
+      "d": "M510,240a45,15 0 1,0 90,0a45,15 0 1,0 -90,0Z",
+      "rotulo": [
+        555,
+        240,
+        0
+      ]
+    },
+    "secreto": {
+      "dentro_de": 10,
+      "d": "M532,355a14,38 0 1,0 28,0a14,38 0 1,0 -28,0Z",
+      "rotulo": [
+        546,
+        355,
+        0
+      ]
+    },
+    "carrillera": {
+      "dentro_de": 2,
+      "d": "M117,335a28,25 0 1,0 56,0a28,25 0 1,0 -56,0Z",
+      "rotulo": [
+        145,
+        335,
+        0
+      ]
+    }
   }
 }
