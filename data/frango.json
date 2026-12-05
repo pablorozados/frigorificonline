@@ -123,14 +123,35 @@
       "numero_no_mapa": 1,
       "nome_br": "Cabeça",
       "apelidos_br": [],
-      "nome_us": "Head",
+      "nome_us": "Head (sem item comercial no USDA)",
       "maciez": 1,
       "gordura": "baixa",
       "preparos": [
         "caldo"
       ],
       "sugestao": "Quase só osso, pele e crista. Serve para caldo.",
-      "nomes_es": {}
+      "nomes_es": {
+        "espanha": {
+          "nome": "Cabeza",
+          "equivalencia": "aproximado",
+          "nota": "Sem corte próprio: o regulamento da UE só cita a cabeça como condição de apresentação da carcaça (a carcaça padrão sai sem cabeça e sem patas). Existe frango inteiro vendido com patas e cabeça (El Corte Inglés), mas a cabeça não é um corte regulado."
+        },
+        "mexico": {
+          "nome": "Cabeza",
+          "equivalencia": "equivalente",
+          "nota": "A NMX-FF-128-SCFI-2016 define a cabeza como a parte anatômica superior, articulada às vértebras do pescoço. A norma só define a parte anatômica e não traz item de venda."
+        },
+        "argentina": {
+          "nome": "Cabeza",
+          "equivalencia": "aproximado",
+          "nota": "Sem corte próprio: não aparece nas fontes oficiais argentinas (folleto e Manual de Carnes do Ministerio de Agricultura). Não achei o nome usado no varejo."
+        },
+        "uruguai": {
+          "nome": "Cabeza",
+          "equivalencia": "aproximado",
+          "nota": "Sem corte próprio: a canal uruguaia é definida sem cabeça e sem pescoço (manual de recepção de aves do MEF/MGAP) e não achei a cabeça como corte à venda."
+        }
+      }
     },
     {
       "id": "coxinha-da-asa",
@@ -140,7 +161,7 @@
       "apelidos_br": [
         "drumette"
       ],
-      "nome_us": "Drumette (wing drumette)",
+      "nome_us": "Wing drumette (1st segment wing, USDA 71304)",
       "maciez": 3,
       "gordura": "media",
       "preparos": [
@@ -149,7 +170,28 @@
         "frigideira"
       ],
       "sugestao": "Assada, frita ou na grelha. A carne é macia e a pele fica crocante.",
-      "nomes_es": {},
+      "nomes_es": {
+        "espanha": {
+          "nome": "Ala (primera falange)",
+          "equivalencia": "aproximado",
+          "nota": "A norma da UE define só a ala inteira (húmero, rádio e cúbito, com a musculatura) e não nomeia os segmentos. Na culinária espanhola a primeira falange é descrita como parecida com um muslito pequeno (Hola). O termo alón não aparece na norma. O varejo vende \"alas partidas\". A numeração das falanges varia entre países: uma fonte mexicana do setor chama a drumette de \"segunda falange\"."
+        },
+        "mexico": {
+          "nome": "Ala (primera sección)",
+          "equivalencia": "aproximado",
+          "nota": "A norma mexicana define \"alas o alones\" inteiras, com base óssea de três seções, sem nomear cada uma. Embalagens do mercado falam em \"primera y segunda sección de alas\" (Pilgrim's), e uma fonte mexicana do setor chama a drumette de \"segunda falange\" (BM Editores). A numeração varia, então a ordem das seções não é confiável."
+        },
+        "argentina": {
+          "nome": "Alita",
+          "equivalencia": "aproximado",
+          "nota": "O Ministerio trata a ala como uma peça só e não nomeia os segmentos. Um guia da UNLP lista as alas vendidas como \"tres juntas\", \"dos juntas\" e \"jamoncito\", sem definir os termos. Não confirmei que \"jamoncito\" seja o primeiro segmento."
+        },
+        "uruguai": {
+          "nome": "Ala",
+          "equivalencia": "aproximado",
+          "nota": "O manual oficial trata a ala como uma peça só (código INAC 42) e não nomeia os segmentos. Não achei nome uruguaio para o primeiro segmento."
+        }
+      },
       "aviso_br": "Atenção ao nome: a Portaria SDA 744/2023 lista \"meio da asa ou tulipa\", e produtos de marca (como o da Sadia) vendem o meio da asa como \"tulipa\". Em parte da imprensa culinária, porém, \"tulipa\" também é usado para a coxinha da asa."
     },
     {
@@ -160,7 +202,7 @@
       "apelidos_br": [
         "tulipa (nome oficial)"
       ],
-      "nome_us": "Wingette / flat (mid-joint wing)",
+      "nome_us": "Wing flat (2nd segment wing, USDA 71305); wingette",
       "maciez": 3,
       "gordura": "media",
       "preparos": [
@@ -169,7 +211,28 @@
         "frigideira"
       ],
       "sugestao": "Dois ossinhos finos e muita pele. Assada ou frita fica crocante.",
-      "nomes_es": {},
+      "nomes_es": {
+        "espanha": {
+          "nome": "Ala (segunda falange)",
+          "equivalencia": "aproximado",
+          "nota": "Sem nome oficial. A culinária espanhola descreve a segunda falange como a parte com dois ossos e carne muito melosa (Hola). A norma da UE só define a ala inteira."
+        },
+        "mexico": {
+          "nome": "Ala (segunda sección)",
+          "equivalencia": "aproximado",
+          "nota": "Sem nome oficial. A norma só define a ala inteira, com três seções ósseas. Embalagens do mercado falam em \"primera y segunda sección\"."
+        },
+        "argentina": {
+          "nome": "Alita",
+          "equivalencia": "aproximado",
+          "nota": "Sem nome próprio nas fontes oficiais. A ala é tratada como uma peça só, vendida inteira ou em partes (UNLP: \"tres juntas\" ou \"dos juntas\")."
+        },
+        "uruguai": {
+          "nome": "Ala",
+          "equivalencia": "aproximado",
+          "nota": "Sem nome próprio nas fontes uruguaias consultadas; a ala é tratada como uma peça só."
+        }
+      },
       "aviso_br": "Atenção ao nome: a Portaria SDA 744/2023 lista \"meio da asa ou tulipa\". Em parte da imprensa culinária, \"tulipa\" também é usado para a coxinha da asa (drumette). Confira o que a embalagem chama de tulipa."
     },
     {
@@ -178,7 +241,7 @@
       "numero_no_mapa": 4,
       "nome_br": "Ponta da asa",
       "apelidos_br": [],
-      "nome_us": "Wing tip",
+      "nome_us": "Wing tip (3rd segment wing, USDA 71306)",
       "maciez": 1,
       "gordura": "media",
       "preparos": [
@@ -186,7 +249,28 @@
         "forno"
       ],
       "sugestao": "Quase só pele e cartilagem. Boa para caldo, ou assada até ficar crocante.",
-      "nomes_es": {}
+      "nomes_es": {
+        "espanha": {
+          "nome": "Punta del ala (extremidad, incluido el carpo)",
+          "equivalencia": "equivalente",
+          "nota": "A norma da UE diz que a extremidade da ala, incluído o carpo, pode ou não ter sido separada. Na prática a punta costuma ser descartada ou usada em caldo (Hola; Directo al Paladar)."
+        },
+        "mexico": {
+          "nome": "Punta del ala",
+          "equivalencia": "aproximado",
+          "nota": "A norma mexicana não nomeia a terceira seção da ala. \"Punta\" é o uso culinário e comercial."
+        },
+        "argentina": {
+          "nome": "Punta del ala",
+          "equivalencia": "equivalente",
+          "nota": "O folleto do Ministerio cita as \"puntas de las alas\" só nos critérios de compra (não devem estar escurecidas nem pegajosas), sem definir o corte."
+        },
+        "uruguai": {
+          "nome": "Punta del ala",
+          "equivalencia": "equivalente",
+          "nota": "O manual oficial diz que \"las puntas de las alas pueden ser removidas\" (classes A e B), sem definir o corte. O termo existe, mas só encontrei essa fonte."
+        }
+      }
     },
     {
       "id": "peito",
@@ -196,7 +280,7 @@
       "apelidos_br": [
         "peito com osso"
       ],
-      "nome_us": "Breast",
+      "nome_us": "Breast (USDA séries 706 inteiro, 707 dividido)",
       "maciez": 4,
       "gordura": "baixa",
       "preparos": [
@@ -206,7 +290,28 @@
         "bife"
       ],
       "sugestao": "Magro e macio, mas seca rápido. Inteiro com osso e pele no forno, ou em bifes e iscas.",
-      "nomes_es": {}
+      "nomes_es": {
+        "espanha": {
+          "nome": "Pechuga",
+          "equivalencia": "equivalente",
+          "nota": "Definição da UE (Reg. 2026/343, art. 2): o esterno e as costelas, ou parte delas, com a musculatura que os envolve, inteira ou dividida."
+        },
+        "mexico": {
+          "nome": "Pechuga",
+          "equivalencia": "equivalente",
+          "nota": "NMX-FF-128-SCFI-2016, 4.2.7: região da carcaça formada pelos músculos peitorais sobre o esterno."
+        },
+        "argentina": {
+          "nome": "Pechuga",
+          "equivalencia": "equivalente",
+          "nota": "Ministerio: a peça com mais carne e proteína e menos gordura. Na prática argentina, a pechuga é a peça inteira, com osso, pele e as duas metades de carne (Diario Uno)."
+        },
+        "uruguai": {
+          "nome": "Pechuga",
+          "equivalencia": "equivalente",
+          "nota": "Definição oficial (manual de recepção de aves): pechuga entera, separada da asa na altura do ombro, com as pontas das costelas em forma de \"Y\" e sem a pele do pescoço. Também é o corte de ave mais consumido no país (El Observador)."
+        }
+      }
     },
     {
       "id": "file-de-peito",
@@ -216,7 +321,7 @@
       "apelidos_br": [
         "peito sem osso"
       ],
-      "nome_us": "Breast fillet (boneless breast)",
+      "nome_us": "Boneless breast (USDA: boneless split breast)",
       "maciez": 4,
       "gordura": "baixa",
       "preparos": [
@@ -226,7 +331,28 @@
         "forno"
       ],
       "sugestao": "O peito sem osso. Grelhado, empanado ou recheado. Não passar do ponto.",
-      "nomes_es": {}
+      "nomes_es": {
+        "espanha": {
+          "nome": "Filete de pechuga",
+          "equivalencia": "equivalente",
+          "nota": "Definição da UE: porção de pechuga, inteira ou dividida, sem esterno nem costelas. É o peito desossado, o \"filé de peito\" brasileiro."
+        },
+        "mexico": {
+          "nome": "Pechuga sin hueso (filete de pechuga)",
+          "equivalencia": "equivalente",
+          "nota": "A norma não define \"filete\". O varejo vende \"pechuga sin hueso\" e \"filete de pechuga\" (Bachoco, Sumesa). Em algumas embalagens o filete é a pechuga aplanada ou fatiada, então o nome não é rígido."
+        },
+        "argentina": {
+          "nome": "Suprema",
+          "equivalencia": "equivalente",
+          "nota": "O Ministerio diz que as supremas saem da pechuga. A imprensa argentina define a suprema como a pechuga limpa, sem pele nem osso. Não achei definição oficial."
+        },
+        "uruguai": {
+          "nome": "Suprema",
+          "equivalencia": "equivalente",
+          "nota": "Pliego do INAU: suprema = \"pechuga de pollo deshuesada, sin piel, sin restos de cartílago\", cerca de 500 a 600 g. No código INAC, suprema (45) é corte sem osso. Não aparece o filé interno na definição."
+        }
+      }
     },
     {
       "id": "filezinho",
@@ -236,7 +362,7 @@
       "apelidos_br": [
         "sassami"
       ],
-      "nome_us": "Tenderloin (inner fillet)",
+      "nome_us": "Tenderloin (USDA 70801)",
       "maciez": 4,
       "gordura": "baixa",
       "preparos": [
@@ -245,7 +371,28 @@
         "bife"
       ],
       "sugestao": "Pequeno músculo (peitoral menor) sob o filé de peito. Macio e magro: grelhado, empanado ou em iscas. Tirar o tendão central.",
-      "nomes_es": {}
+      "nomes_es": {
+        "espanha": {
+          "nome": "Filete interior (solomillo)",
+          "equivalencia": "equivalente",
+          "nota": "A norma da UE define o \"filete interior\" como o músculo peitoral interno separado da pechuga e do esterno, um único músculo intacto. Na cozinha é chamado de solomillo de pollo, termo que não aparece na norma."
+        },
+        "mexico": {
+          "nome": "Solomillo de pollo",
+          "equivalencia": "aproximado",
+          "nota": "Sem termo na norma mexicana. \"Solomillo de pollo\" aparece em veículos mexicanos (ADN 40, Eje Central) para a pequena peça interna do peito. \"Tender\" no México é sobretudo produto empanado (Tyson), não o corte."
+        },
+        "argentina": {
+          "nome": "Solomillo de pollo",
+          "equivalencia": "aproximado",
+          "nota": "Sem termo oficial argentino. \"Solomillo de pollo\" aparece na imprensa argentina (El Cronista) para a pequena peça interna do peito, muitas vezes já incluída na pechuga."
+        },
+        "uruguai": {
+          "nome": "Sem corte próprio",
+          "equivalencia": "aproximado",
+          "nota": "Não achei termo uruguaio para o filé interno do peito. O pliego do INAU não o menciona, e não confirmei se vem junto da suprema."
+        }
+      }
     },
     {
       "id": "sobrecoxa",
@@ -253,7 +400,7 @@
       "numero_no_mapa": 8,
       "nome_br": "Sobrecoxa",
       "apelidos_br": [],
-      "nome_us": "Thigh",
+      "nome_us": "Thigh (USDA 71101; com osso e pele)",
       "maciez": 3,
       "gordura": "alta",
       "preparos": [
@@ -263,7 +410,28 @@
         "lento"
       ],
       "sugestao": "Suculenta e difícil de errar, mas com bastante gordura na pele. Assada, grelhada ou em ensopados.",
-      "nomes_es": {}
+      "nomes_es": {
+        "espanha": {
+          "nome": "Contramuslo",
+          "equivalencia": "equivalente",
+          "nota": "ATENÇÃO: na Espanha os nomes são o inverso do que parece. Pela norma da UE, contramuslo é o fêmur com a musculatura, a parte de cima da perna, que no Brasil é a sobrecoxa."
+        },
+        "mexico": {
+          "nome": "Muslo",
+          "equivalencia": "equivalente",
+          "nota": "ATENÇÃO: no México muslo é o fêmur (NMX-FF-128, 4.2.5), a parte de cima da perna, a sobrecoxa. Na Espanha muslo é a parte de baixo (coxa). O varejo vende \"pierna y muslo\" juntos, às vezes \"con rabadilla\", e \"filete de muslo sin piel\" (a sobrecoxa desossada)."
+        },
+        "argentina": {
+          "nome": "Muslo",
+          "equivalencia": "equivalente",
+          "nota": "No Ministerio, o muslo é a parte posterior do ave (a perna de cima), vendido com ou sem a pata. No varejo, o mais comum é o \"pata-muslo\" junto. Em estudos do INTA, pata-muslo é a unidade analisada."
+        },
+        "uruguai": {
+          "nome": "Muslo",
+          "equivalencia": "aproximado",
+          "nota": "ATENÇÃO: o manual oficial lista \"muslos\" (código INAC 43) sem definir a anatomia, e define \"pata\" como o miembro inferior inteiro. Não confirmei se \"muslo\" é só a sobrecoxa ou a perna toda."
+        }
+      }
     },
     {
       "id": "coxa",
@@ -271,7 +439,7 @@
       "numero_no_mapa": 9,
       "nome_br": "Coxa",
       "apelidos_br": [],
-      "nome_us": "Drumstick",
+      "nome_us": "Drumstick (USDA 71201)",
       "maciez": 3,
       "gordura": "media",
       "preparos": [
@@ -281,7 +449,28 @@
         "lento"
       ],
       "sugestao": "Com osso e pele no forno ou na grelha. Tem mais tendão que a sobrecoxa.",
-      "nomes_es": {}
+      "nomes_es": {
+        "espanha": {
+          "nome": "Muslo",
+          "equivalencia": "equivalente",
+          "nota": "ATENÇÃO: na Espanha, muslo é a tíbia e a fíbula com a musculatura (norma da UE), ou seja, a parte de baixo da perna, que no Brasil é a coxa. A norma também define \"muslo y contramuslo\" juntos (Reg. 543/2008)."
+        },
+        "mexico": {
+          "nome": "Pierna",
+          "equivalencia": "equivalente",
+          "nota": "ATENÇÃO: no México pierna é a região da tíbia, do joelho até a pata (NMX-FF-128, 4.2.9), a coxa. Na Espanha esse corte se chama muslo."
+        },
+        "argentina": {
+          "nome": "Pata",
+          "equivalencia": "equivalente",
+          "nota": "ATENÇÃO: na Argentina \"pata\" é a coxa (a parte de baixo da perna, presa ao muslo, segundo o Ministerio). O pé do frango se chama garra."
+        },
+        "uruguai": {
+          "nome": "Pata",
+          "equivalencia": "aproximado",
+          "nota": "ATENÇÃO: no manual oficial uruguaio, \"pata\" é \"el miembro inferior\", cortado na articulação fêmur-pelve e na tíbio-társica, ou seja, coxa e sobrecoxa juntas. Não achei a coxa isolada. Em outros países \"pata\" é o pé."
+        }
+      }
     },
     {
       "id": "pescoco",
@@ -289,7 +478,7 @@
       "numero_no_mapa": 10,
       "nome_br": "Pescoço",
       "apelidos_br": [],
-      "nome_us": "Neck",
+      "nome_us": "Neck (USDA 71601)",
       "maciez": 2,
       "gordura": "alta",
       "preparos": [
@@ -298,7 +487,28 @@
         "pressao"
       ],
       "sugestao": "Muito osso e pouca carne, mas dá sabor. Caldos, arroz de forno e cozidos.",
-      "nomes_es": {}
+      "nomes_es": {
+        "espanha": {
+          "nome": "Cuello",
+          "equivalencia": "equivalente",
+          "nota": "A norma da UE só cita o pescoço como miúdo (menudillo). Mesmo assim é vendido à parte, para caldo (Mercadona, segundo Directo al Paladar)."
+        },
+        "mexico": {
+          "nome": "Cuello o pescuezo",
+          "equivalencia": "equivalente",
+          "nota": "NMX-FF-128-SCFI-2016, 4.2.3: estrutura com as vértebras cervicais, da cabeça até a entrada do tórax."
+        },
+        "argentina": {
+          "nome": "Cogote",
+          "equivalencia": "equivalente",
+          "nota": "O folleto do Ministerio chama o pescoço de \"cuello (cogote)\" e o inclui entre os menudos, para caldos e molhos, com a pele retirada."
+        },
+        "uruguai": {
+          "nome": "Cogote",
+          "equivalencia": "aproximado",
+          "nota": "\"Sin cogote\" aparece na imprensa uruguaia (Montevideo Portal) para descrever a pechuga. O manual oficial inclui a \"porción proximal del cuello\" entre os menudos e define a canal sem pescoço. Não achei definição oficial de cogote."
+        }
+      }
     },
     {
       "id": "dorso",
@@ -308,7 +518,7 @@
       "apelidos_br": [
         "carcaça"
       ],
-      "nome_us": "Back",
+      "nome_us": "Back (USDA 71401–71404)",
       "maciez": 1,
       "gordura": "alta",
       "preparos": [
@@ -316,7 +526,28 @@
         "pressao"
       ],
       "sugestao": "Costas e carcaça com pouca carne. A base de caldos.",
-      "nomes_es": {}
+      "nomes_es": {
+        "espanha": {
+          "nome": "Carcasa (espalda)",
+          "equivalencia": "aproximado",
+          "nota": "A norma da UE fala em \"porção de espalda\" nos cortes de quarto traseiro. No varejo, a carcasa são os ossos, costelas e coluna que sobram depois de tirar peito e pernas, e serve para caldo (Directo al Paladar). Inclui mais que o dorso brasileiro, por isso é aproximado."
+        },
+        "mexico": {
+          "nome": "Huacal",
+          "equivalencia": "aproximado",
+          "nota": "A norma define o huacal como a parte superior da carcaça, com vértebras torácicas e costelas. É a carcaça de peito, mais que o dorso brasileiro, por isso aproximado. A norma não define \"espinazo\"."
+        },
+        "argentina": {
+          "nome": "Carcasa",
+          "equivalencia": "aproximado",
+          "nota": "O Ministerio define a carcasa como os \"huesos, costillas y columna\" que ficam depois de tirar as partes. Inclui as costelas, então é mais que o dorso brasileiro."
+        },
+        "uruguai": {
+          "nome": "Sem corte próprio",
+          "equivalencia": "aproximado",
+          "nota": "No manual oficial, \"carcasa\" é a ave inteira (sem cabeça, pescoço e pés), não o esqueleto que sobra. Não achei nome de corte para o dorso."
+        }
+      }
     },
     {
       "id": "sambiquira",
@@ -327,7 +558,7 @@
         "sobre",
         "curanxim"
       ],
-      "nome_us": "Tail",
+      "nome_us": "Tail (sem item comercial no USDA)",
       "maciez": 3,
       "gordura": "alta",
       "preparos": [
@@ -336,7 +567,28 @@
         "frigideira"
       ],
       "sugestao": "Ponta traseira, feita sobretudo de pele e gordura, e traz a glândula de óleo, que se retira antes de preparar. Frita ou em espeto na grelha, até dourar.",
-      "nomes_es": {}
+      "nomes_es": {
+        "espanha": {
+          "nome": "Rabadilla (obispillo)",
+          "equivalencia": "aproximado",
+          "nota": "Sem corte próprio. A norma da UE cita o \"obispillo\" só como porção opcional dos \"cuartos traseros unidos\" e a \"rabadilla\" só como zona de penas, sem definir nenhum dos dois. Diagramas culinários espanhóis rotulam a cauda como rabadilla (uso comum, sem fonte oficial). Não achei o obispillo vendido à parte."
+        },
+        "mexico": {
+          "nome": "Rabadilla",
+          "equivalencia": "aproximado",
+          "nota": "ATENÇÃO: a norma mexicana define a rabadilla como região óssea com as vértebras lombares, os ossos coxais e o sacro (4.2.10), bem maior que a sambiquira. O varejo vende \"pierna y muslo con rabadilla\". A cauda em si não tem nome na norma."
+        },
+        "argentina": {
+          "nome": "Sem corte próprio",
+          "equivalencia": "aproximado",
+          "nota": "Rabadilla e cauda não aparecem nas fontes oficiais argentinas consultadas. Não achei o nome usado no varejo."
+        },
+        "uruguai": {
+          "nome": "Sem corte próprio",
+          "equivalencia": "aproximado",
+          "nota": "O manual só diz que a cola pode ser retirada desde a base. Não achei nome nem corte à venda."
+        }
+      }
     },
     {
       "id": "pe",
@@ -344,7 +596,7 @@
       "numero_no_mapa": 13,
       "nome_br": "Pé",
       "apelidos_br": [],
-      "nome_us": "Foot (paw)",
+      "nome_us": "Paws / feet (USDA 71801–71804)",
       "maciez": 1,
       "gordura": "baixa",
       "preparos": [
@@ -353,9 +605,212 @@
         "lento"
       ],
       "sugestao": "Pele, tendões e cartilagem. Caldos e cozidos longos.",
-      "nomes_es": {}
+      "nomes_es": {
+        "espanha": {
+          "nome": "Patas de pollo",
+          "equivalencia": "equivalente",
+          "nota": "Vendidas limpas no varejo (Mercadona, 450 g) para caldo. A norma da UE não as define como corte, só cita as patas ao falar de articulações. A venda é legal na UE se vierem de estabelecimento autorizado."
+        },
+        "mexico": {
+          "nome": "Patas",
+          "equivalencia": "equivalente",
+          "nota": "NMX-FF-128-SCFI-2016, 4.2.6: região inferior com tarso, metatarso e falanges, coberta de tecido córneo e escamoso. Vendida no varejo como \"patas de pollo\"."
+        },
+        "argentina": {
+          "nome": "Garras",
+          "equivalencia": "equivalente",
+          "nota": "Garra é o pé do frango, vendido à parte junto com os menudos (guia da UNLP). O Ministerio não o cita em seus materiais."
+        },
+        "uruguai": {
+          "nome": "Garras",
+          "equivalencia": "equivalente",
+          "nota": "\"Garra\" aparece na imprensa sobre a exportação a Hong Kong (La Mañana, El Observador). Cuidado: \"patitas de pollo\" nas carnicerías parece ser a pata (perna), não o pé. Isso é inferência minha a partir do contexto."
+        }
+      }
     }
   ],
-  "mapas_paises": {},
+  "mapas_paises": {
+    "eua": [
+      {
+        "nome": "Whole wing",
+        "regioes": [
+          2,
+          3,
+          4
+        ],
+        "nota": "O USDA vende a asa inteira (71301) e também cada segmento: 1st segment, wing drummette (71304); 2nd segment, wing flat (71305); 3rd segment, wing tip (71306). O termo wingette não aparece no documento do USDA, mas é o nome comercial corrente do flat."
+      },
+      {
+        "nome": "Breast (com tenderloin)",
+        "regioes": [
+          5,
+          6,
+          7
+        ],
+        "nota": "O tenderloin (70801) é o músculo peitoral interno que fica junto à quilha, e o USDA o lista como item à parte. O 9 CFR 381.170 não define tenderloin nem fillet. O 'filé de peito' brasileiro corresponde ao boneless split breast. Cuidado com \"tender\": é termo de varejo e pode designar tiras de peito, e as fontes divergem se é sinônimo de tenderloin. No Canadá, \"breast fillet\" designa o músculo interno (supracoracoide), o nosso filezinho, e não o filé de peito."
+      },
+      {
+        "nome": "Leg (thigh + drumstick)",
+        "regioes": [
+          8,
+          9
+        ],
+        "nota": "9 CFR 381.170: o thigh é separado na articulação do quadril e pode incluir carne pélvica, sem os ossos da pelve. O drumstick é separado do thigh no joelho e solto no jarrete. Os dois juntos são o leg. Vendido com parte do dorso e da sambiquira, é o leg quarter."
+      },
+      {
+        "nome": "Back (com tail)",
+        "regioes": [
+          11,
+          12
+        ],
+        "nota": "O back inclui os ossos da pelve e todas as vértebras atrás da articulação do ombro (9 CFR 381.170). O tail (código 15) é reservado no USDA, mas não é produto vendido: aparece só como parte de back half, leg quarter ou ave inteira, e o oil gland costuma ser removido."
+      }
+    ],
+    "espanha": {
+      "grupos": [
+        {
+          "nome": "Ala",
+          "regioes": [
+            2,
+            3,
+            4
+          ],
+          "nota": "Na norma da UE a ala é uma peça só: húmero, rádio e cúbito com a musculatura, e a extremidade (com o carpo) pode ou não estar separada. Não há nomes oficiais para os três segmentos. Na cozinha eles são a primeira falange (parecida com um muslito), a segunda falange (dois ossos) e a punta."
+        },
+        {
+          "nome": "Pechuga (con filete interior)",
+          "regioes": [
+            5,
+            6,
+            7
+          ],
+          "nota": "Pechuga é o esterno e as costelas com a musculatura. O filete de pechuga é o mesmo sem esterno nem costelas. O filete interior é o músculo interno, definido à parte (solomillo na cozinha)."
+        },
+        {
+          "nome": "Muslo y contramuslo",
+          "regioes": [
+            8,
+            9
+          ],
+          "nota": "A norma da UE define as duas peças juntas e cada uma: contramuslo é o fêmur (sobrecoxa) e muslo é a tíbia e a fíbula (coxa). Cuidado: é o oposto do que \"muslo\" sugere para quem fala português."
+        },
+        {
+          "nome": "Carcasa / espalda (con obispillo)",
+          "regioes": [
+            11,
+            12
+          ],
+          "nota": "A carcasa reúne os ossos que sobram depois de tirar peito e pernas, e a norma cita o obispillo como parte opcional dos cuartos traseros. Nenhum dos dois é definido como corte à parte."
+        }
+      ],
+      "subdivisoes": []
+    },
+    "mexico": [
+      {
+        "nome": "Alas o alones",
+        "regioes": [
+          2,
+          3,
+          4
+        ],
+        "nota": "A norma mexicana trata a ala como uma peça só, de base óssea em três seções, sem nomes oficiais para as seções. No varejo ela sai inteira ou partida."
+      },
+      {
+        "nome": "Pechuga (con solomillo)",
+        "regioes": [
+          5,
+          6,
+          7
+        ],
+        "nota": "Pechuga é a região dos músculos peitorais sobre o esterno (norma). \"Filete\" não é definido. O varejo vende pechuga con hueso, sin hueso e \"filete de pechuga\". O solomillo é o músculo interno, sem termo oficial."
+      },
+      {
+        "nome": "Pierna y muslo",
+        "regioes": [
+          8,
+          9
+        ],
+        "nota": "No México o par é vendido junto, às vezes com rabadilla. Cuidado: muslo é o fêmur (sobrecoxa) e pierna é a tíbia (coxa), o contrário da Espanha."
+      },
+      {
+        "nome": "Huacal y rabadilla",
+        "regioes": [
+          11,
+          12
+        ],
+        "nota": "O huacal é a parte superior da carcaça (vértebras torácicas e costelas). A rabadilla, pela norma, reúne vértebras lombares, ossos coxais e sacro. Nenhuma das duas é a sambiquira, e as duas ficam como aproximadas."
+      }
+    ],
+    "argentina": {
+      "grupos": [
+        {
+          "nome": "Alas",
+          "regioes": [
+            2,
+            3,
+            4
+          ],
+          "nota": "O Ministerio trata a ala como uma peça só. O varejo vende inteira, \"tres juntas\", \"dos juntas\" ou \"jamoncito\" (UNLP, sem definir os termos)."
+        },
+        {
+          "nome": "Pechuga (con suprema)",
+          "regioes": [
+            5,
+            6,
+            7
+          ],
+          "nota": "Pechuga é a peça inteira, com osso, pele e as duas metades. Suprema é a pechuga limpa, sem pele nem osso. O solomillo é a peça interna, sem termo oficial."
+        },
+        {
+          "nome": "Pata-muslo",
+          "regioes": [
+            8,
+            9
+          ],
+          "nota": "O varejo argentino vende pata e muslo juntos (pata-muslo), com ou sem osso e pele. O Ministerio descreve cada um à parte: o muslo é a parte de cima e a pata está presa a ele. Cuidado: \"pata\" é a coxa, e o pé é a garra."
+        },
+        {
+          "nome": "Carcasa",
+          "regioes": [
+            11,
+            12
+          ],
+          "nota": "O Ministerio chama de carcasa os ossos, costelas e coluna que sobram. A sambiquira não tem nome nem corte próprio nas fontes consultadas."
+        }
+      ],
+      "subdivisoes": []
+    },
+    "uruguai": {
+      "grupos": [
+        {
+          "nome": "Alas",
+          "regioes": [
+            2,
+            3,
+            4
+          ],
+          "nota": "O manual oficial trata a ala como uma peça só (código INAC 42) e diz que as pontas podem ser removidas. Não achei nomes para os segmentos."
+        },
+        {
+          "nome": "Pechuga (suprema = sin hueso)",
+          "regioes": [
+            5,
+            6,
+            7
+          ],
+          "nota": "Pechuga é a peça inteira. Suprema é a pechuga sem osso e sem pele (pliego do INAU). Não achei termo para o filé interno."
+        },
+        {
+          "nome": "Pata (miembro inferior)",
+          "regioes": [
+            8,
+            9
+          ],
+          "nota": "No manual oficial, \"pata\" é a perna inteira, cortada na articulação fêmur-pelve. \"Muslo\" aparece só como código INAC 43, sem definição. Não confirmei como o varejo divide os dois."
+        }
+      ],
+      "subdivisoes": []
+    }
+  },
   "formas_subdivisoes": {}
 }
