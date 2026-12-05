@@ -198,6 +198,11 @@
           "nome": "Orejas",
           "equivalencia": "equivalente",
           "nota": "Interporc (p. 54): orelhas, com carne, gordura e cartilagem, vendidas à parte."
+        },
+        "mexico": {
+          "nome": "Oreja",
+          "equivalencia": "equivalente",
+          "nota": "Os guias de cortes que consultei (TIF e o guia profissional) não listam a oreja, mas ela é vendida e consumida: é o taco de oreja das carnitas (cartilagem crocante). Entra na cabeza no desmanche."
         }
       }
     },
@@ -233,6 +238,11 @@
           "nome": "Careta",
           "equivalencia": "aproximado",
           "nota": "Interporc (p. 55): pele da cabeça toda, incluindo as orelhas. A carrillera (músculos maseteros, p. 48) e o morro (p. 54) são vendidos como peças próprias. A carrillera (músculo masseter) é uma peça nobre à parte."
+        },
+        "mexico": {
+          "nome": "Cabeza (cachete)",
+          "equivalencia": "aproximado",
+          "nota": "O guia profissional mostra a cabeza e o cachete (bochecha). O guia TIF só lista a cabeza inteira."
         }
       }
     },
@@ -265,6 +275,11 @@
           "nome": "Papada",
           "equivalencia": "equivalente",
           "nota": "Interporc (p. 48): parte baixa do pescoço, com carne, tecido conjuntivo e gordura. Há também \"magro de papada\"."
+        },
+        "mexico": {
+          "nome": "Papada",
+          "equivalencia": "equivalente",
+          "nota": "Aparece como corte próprio no guia profissional de cortes de cerdo no México."
         }
       }
     },
@@ -304,6 +319,11 @@
           "nome": "Aguja",
           "equivalencia": "equivalente",
           "nota": "Interporc (p. 21): quarto dianteiro, acima da paleta, do pescoço, com ou sem osso. No porco ibérico, a presa, o secreto e a pluma são peças pequenas da mesma região e da paleta. Não aparecem no manual do porco branco. Presa e pluma (porco ibérico) saem desta região e da paleta, e não têm equivalente no Brasil."
+        },
+        "mexico": {
+          "nome": "Cabeza de lomo",
+          "equivalencia": "equivalente",
+          "nota": "Pela NMX-FF-081-SCFI, é a porção terminal do músculo grande dorsal e de outros que cobrem as nove vértebras cervicais. Atenção: cabeza de lomo somada à espaldilla é chamada de \"espaldilla completa\". Em inglês, Boston butt."
         }
       }
     },
@@ -340,6 +360,11 @@
           "nome": "Paleta",
           "equivalencia": "equivalente",
           "nota": "Interporc (pp. 21-23): pernil dianteiro, com ou sem osso e pele. Em inglês, shoulder. O secreto e o abanico (porco ibérico) são peças pequenas junto da paleta e do lombo, sem equivalente no Brasil."
+        },
+        "mexico": {
+          "nome": "Espaldilla",
+          "equivalencia": "equivalente",
+          "nota": "Pela NMX-FF-081-SCFI, as massas musculares em volta da escápula, úmero, cúbito e rádio até a articulação do carpo. Em inglês, picnic shoulder. Atenção: \"paleta\" no México pode significar a espaldilla."
         }
       }
     },
@@ -375,6 +400,11 @@
           "nome": "Codillo de paleta",
           "equivalencia": "equivalente",
           "nota": "Interporc (p. 23): vai da rótula quase até a pezuña, com ou sem pele."
+        },
+        "mexico": {
+          "nome": "Codillo (dentro da espaldilla)",
+          "equivalencia": "aproximado",
+          "nota": "A norma mexicana inclui cúbito e rádio na espaldilla, então o joelho dianteiro não é vendido à parte. O guia TIF mostra um \"codillo corto\" junto da espaldilla."
         }
       }
     },
@@ -410,6 +440,11 @@
           "nome": "Manos",
           "equivalencia": "equivalente",
           "nota": "Interporc (p. 55): a mão é cortada na articulação carpometacarpiana. Vendida como \"manos\" ou \"manitas\"."
+        },
+        "mexico": {
+          "nome": "Manitas",
+          "equivalencia": "equivalente",
+          "nota": "Guia TIF \"Cortes Mexicanos de una Canal de Cerdo\". Manita (front feet). Cozidas, guisadas ou em vinagreta."
         }
       }
     },
@@ -448,6 +483,11 @@
           "nome": "Lomo (con hueso / sin hueso)",
           "equivalencia": "equivalente",
           "nota": "Interporc (pp. 23-24): lomo com osso (chuletero) vem do tronco; a cinta de lomo é a versão sem osso. As chuletas de lomo são o corte fatiado."
+        },
+        "mexico": {
+          "nome": "Lomo (caña de lomo)",
+          "equivalencia": "equivalente",
+          "nota": "Guia TIF \"Cortes Mexicanos de una Canal de Cerdo\". A caña de lomo é o músculo principal do lombo. Há também o entrecot (lomo com osso), as chuletas e o hueso de espinazo."
         }
       }
     },
@@ -485,6 +525,11 @@
           "nome": "Solomillo",
           "equivalencia": "equivalente",
           "nota": "Interporc (p. 26): região lombar, entre as costelas inferiores e a coluna, abaixo do lomo. Vendido com ou sem cabeza."
+        },
+        "mexico": {
+          "nome": "Filete",
+          "equivalencia": "equivalente",
+          "nota": "Guia TIF \"Cortes Mexicanos de una Canal de Cerdo\". Filete é o tenderloin. \"Lomo con filete\" é o lombo vendido com o filé."
         }
       }
     },
@@ -522,6 +567,11 @@
           "nome": "Costillas",
           "equivalencia": "equivalente",
           "nota": "Interporc (p. 27): parte óssea da caixa torácica, às vezes com pleura e cartilagem. Existe também a tira ou punta de costilla e as costillas \"rosario\" (p. 28)."
+        },
+        "mexico": {
+          "nome": "Costillar",
+          "equivalencia": "equivalente",
+          "nota": "Guia TIF \"Cortes Mexicanos de una Canal de Cerdo\". Spare ribs, costilla cargada, costilla rasurada e costilla especial. As back ribs (costillas del lomo) são outro corte."
         }
       }
     },
@@ -560,6 +610,11 @@
           "nome": "Panceta",
           "equivalencia": "equivalente",
           "nota": "Interporc (pp. 25-26): parte externa do ventre, com músculos torácicos e abdominais, com ou sem osso e corteza. Beicon é a panceta defumada."
+        },
+        "mexico": {
+          "nome": "Tocino / panceta",
+          "equivalencia": "equivalente",
+          "nota": "Guia TIF \"Cortes Mexicanos de una Canal de Cerdo\". Panceta é a barriga com pele e costela; tocino é a barriga sem pele. Atenção: \"tocino\" no México é a barriga (e o bacon), diferente da Argentina, onde tocino é gordura."
         }
       }
     },
@@ -593,6 +648,11 @@
           "nome": "Jamón (subcorte cadera)",
           "equivalencia": "aproximado",
           "nota": "O manual do Interporc só lista os nomes dos subcortes do jamón (cadera, babilla, tapa, contra, redondo, codillo) e não define a posição de cada um. A correspondência vem do nome, como no boi espanhol, e não está confirmada."
+        },
+        "mexico": {
+          "nome": "Sem equivalente",
+          "equivalencia": "aproximado",
+          "nota": "Não achei peça com nome próprio na pierna mexicana, nem nos guias de desmanche nem na cozinha (carnitas, açougue). Pode estar dentro de um dos cortes de pulpa."
         }
       }
     },
@@ -625,6 +685,11 @@
           "nome": "Sem equivalente",
           "equivalencia": "aproximado",
           "nota": "Não achei peça com esse nome ou posição nas fontes espanholas consultadas. Pode existir como parte de um subcorte do jamón."
+        },
+        "mexico": {
+          "nome": "Sem equivalente",
+          "equivalencia": "aproximado",
+          "nota": "Não achei peça com esse nome ou posição, nem nos guias de desmanche nem na cozinha. Nome emprestado do boi no Brasil."
         }
       }
     },
@@ -662,6 +727,11 @@
           "nome": "Jamón (subcorte contra)",
           "equivalencia": "aproximado",
           "nota": "O manual do Interporc só lista os nomes dos subcortes do jamón (cadera, babilla, tapa, contra, redondo, codillo) e não define a posição de cada um. A correspondência vem do nome, como no boi espanhol, e não está confirmada."
+        },
+        "mexico": {
+          "nome": "Pulpa negra o cara",
+          "equivalencia": "equivalente",
+          "nota": "Guia TIF \"Cortes Mexicanos de una Canal de Cerdo\". Rotulada como \"outside\" (IMPS 402E)."
         }
       }
     },
@@ -698,6 +768,11 @@
           "nome": "Jamón (subcorte tapa)",
           "equivalencia": "aproximado",
           "nota": "O manual do Interporc só lista os nomes dos subcortes do jamón (cadera, babilla, tapa, contra, redondo, codillo) e não define a posição de cada um. A correspondência vem do nome, como no boi espanhol, e não está confirmada."
+        },
+        "mexico": {
+          "nome": "Pulpa larga o contra",
+          "equivalencia": "equivalente",
+          "nota": "Guia TIF \"Cortes Mexicanos de una Canal de Cerdo\". Rotulada como \"inside\" (IMPS 402F)."
         }
       }
     },
@@ -730,6 +805,11 @@
           "nome": "Jamón (subcorte babilla)",
           "equivalencia": "aproximado",
           "nota": "O manual do Interporc só lista os nomes dos subcortes do jamón (cadera, babilla, tapa, contra, redondo, codillo) e não define a posição de cada um. A correspondência vem do nome, como no boi espanhol, e não está confirmada."
+        },
+        "mexico": {
+          "nome": "Aguayón",
+          "equivalencia": "equivalente",
+          "nota": "Guia TIF \"Cortes Mexicanos de una Canal de Cerdo\". Rotulado como \"knuckle\" (IMPS 402H)."
         }
       }
     },
@@ -765,6 +845,11 @@
           "nome": "Jamón (subcorte redondo)",
           "equivalencia": "aproximado",
           "nota": "O manual do Interporc só lista os nomes dos subcortes do jamón (cadera, babilla, tapa, contra, redondo, codillo) e não define a posição de cada um. A correspondência vem do nome, como no boi espanhol, e não está confirmada."
+        },
+        "mexico": {
+          "nome": "Pulpa bola",
+          "equivalencia": "aproximado",
+          "nota": "O guia TIF rotula a pulpa bola como \"shank\", o que não combina com a posição do lagarto. Não confirmado."
         }
       }
     },
@@ -801,6 +886,11 @@
           "nome": "Codillo de jamón",
           "equivalencia": "equivalente",
           "nota": "Interporc (p. 30): vai da pezuña traseira até a coxa, com ou sem osso e pele."
+        },
+        "mexico": {
+          "nome": "Codillo trasero",
+          "equivalencia": "equivalente",
+          "nota": "Guia TIF \"Cortes Mexicanos de una Canal de Cerdo\". Pork ham shank. Há também o codillo com perico (long shank) e o chamorro."
         }
       }
     },
@@ -836,6 +926,11 @@
           "nome": "Pies",
           "equivalencia": "equivalente",
           "nota": "Interporc (p. 55): extremidades finais, com ossos e cartilagem. Pies de cerdo."
+        },
+        "mexico": {
+          "nome": "Patitas",
+          "equivalencia": "equivalente",
+          "nota": "Guia TIF \"Cortes Mexicanos de una Canal de Cerdo\". Hind feet."
         }
       }
     },
@@ -868,6 +963,11 @@
           "nome": "Rabo",
           "equivalencia": "equivalente",
           "nota": "Interporc (p. 50): rabo inteiro, com pele e osso."
+        },
+        "mexico": {
+          "nome": "Rabo",
+          "equivalencia": "equivalente",
+          "nota": "Não aparece nos guias de desmanche (TIF e profissional), mas é vendido e consumido: entra nas carnitas e em guisados. Textura gelatinosa, mais gordurosa e com menos sabor que a pata, segundo um guia de carnitas."
         }
       }
     }
@@ -940,7 +1040,10 @@
       "grupos": [
         {
           "nome": "Pechito con manta",
-          "rotulo": [690, 410],
+          "rotulo": [
+            690,
+            410
+          ],
           "regioes": [
             10,
             11
@@ -992,7 +1095,37 @@
           "nota": "Músculos maseteros (bochechas), cerca de 150 g cada (Interporc, p. 48). Peça nobre, melosa, para guisar."
         }
       ]
-    }
+    },
+    "mexico": [
+      {
+        "nome": "Cabeza",
+        "regioes": [
+          1,
+          2
+        ],
+        "nota": "O guia TIF mostra a cabeza como uma peça só."
+      },
+      {
+        "nome": "Espaldilla",
+        "regioes": [
+          5,
+          6
+        ],
+        "nota": "A NMX-FF-081-SCFI inclui cúbito e rádio na espaldilla, até a articulação do carpo."
+      },
+      {
+        "nome": "Jamón / Pierna",
+        "regioes": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "nota": "O guia TIF mostra a perna traseira como um bloco, dividido em pulpas: pulpa larga ou contra (inside), pulpa negra ou cara (outside) e aguayón (knuckle). A alcatra e a picanha não têm nome próprio."
+      }
+    ]
   },
   "formas_subdivisoes": {
     "presa": {
