@@ -1,8 +1,9 @@
 // Ao mudar qualquer arquivo do site, troque a versão para forçar a atualização do cache.
-const VERSAO = 'frigorifico-v21';
+const VERSAO = 'frigorifico-v22';
 
 const ESSENCIAIS = [
   './', 'index.html', 'style.css', 'app.js', 'manifest.json', 'data/boi.json',
+  'fonts/archivo-latin-standard-normal.woff2', 'fonts/mr-dafoe-latin-400-normal.woff2',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
 ];
 // Animais futuros: guardados se existirem, ignorados se ainda não existirem.

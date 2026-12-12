@@ -5,27 +5,37 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Frigorífico Online</title>
 <meta name="description" content="Um corte, vários países: como pedir cada corte no Brasil, EUA, Espanha, México, Argentina e Uruguai.">
-<meta name="theme-color" content="#9b3a26">
+<meta name="theme-color" content="#FF5A1F">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="topo">
-  <h1><a href="#/boi">Frigorífico Online</a></h1>
-  <label class="pais">Estou comprando em:
-    <select id="pais"></select>
-  </label>
+  <div class="topo-linha">
+    <a class="marca-site" href="#/boi">Frigorífico <span class="marca">Online</span></a>
+    <span id="siglas" class="rotulo siglas"></span>
+  </div>
+  <div class="chamada">
+    <h1>Um corte,<br><span class="marca">vários</span><br>países</h1>
+    <span id="cursiva" class="cursiva" aria-hidden="true"></span>
+  </div>
 </header>
 
-<nav class="abas" aria-label="Animais">
-  <div id="abas" class="abas-lista"></div>
-</nav>
+<div class="controles">
+  <label class="pais"><span class="rotulo">Estou comprando em</span>
+    <select id="pais"></select>
+  </label>
+  <nav class="abas" aria-label="Animais">
+    <div id="abas" class="abas-lista"></div>
+  </nav>
+</div>
 
 <main>
   <section id="animal" class="tela">
-    <input id="busca" class="busca" type="search" placeholder="Buscar: fraldinha, arrachera, skirt, entraña…"
+    <input id="busca" class="busca" type="search" aria-label="Buscar corte" placeholder="Buscar: fraldinha, arrachera, skirt, entraña…"
            autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
 
     <div class="barra">
@@ -33,20 +43,26 @@
         <button type="button" data-vista="mapa" aria-pressed="true">Mapa</button>
         <button type="button" data-vista="grade" aria-pressed="false">Grade</button>
       </div>
-      <span id="contagem" class="contagem"></span>
+      <span id="contagem" class="rotulo contagem"></span>
     </div>
 
     <details id="filtros" class="filtros">
-      <summary>Filtros <span id="filtros-ativos"></span></summary>
+      <summary><span>Filtros <span id="filtros-ativos" class="marca"></span></span></summary>
       <h3>Maciez</h3><div class="chips" data-filtro="maciez"></div>
       <h3>Gordura</h3><div class="chips" data-filtro="gordura"></div>
       <h3>Preparo</h3><div class="chips" data-filtro="preparo"></div>
       <button id="limpar" class="limpar" type="button">Limpar filtros</button>
     </details>
 
-    <figure id="mapa" class="mapa"></figure>
-    <ol id="lista" class="lista"></ol>
-    <p id="vazio" class="vazio" hidden>Nenhum corte encontrado.</p>
+    <div class="conteudo">
+      <figure id="mapa" class="mapa"></figure>
+      <section class="cortes">
+        <h2 id="titulo-lista"></h2>
+        <ol id="lista" class="lista"></ol>
+        <p id="rodape-lista" class="rodape" hidden>* nome aproximado: não há equivalente exato nas fontes oficiais.</p>
+        <p id="vazio" class="vazio" hidden>Nenhum corte encontrado.</p>
+      </section>
+    </div>
   </section>
 </main>
 
