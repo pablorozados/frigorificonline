@@ -136,6 +136,8 @@ summary::-webkit-details-marker { display: none; }
 .legenda-pontas { display: flex; justify-content: space-between; margin-top: 6px; }
 .legenda-pontas .rotulo { font-size: 12px; }
 .mapa :is(.fundo, .corpo, .enfeite, .casco, .detalhe, .orelha) { fill: var(--silhueta); stroke: var(--tinta); stroke-width: 1.5; stroke-linejoin: round; }
+/* Silhueta cinza de fundo ("atras"): traço fino de tinta, 1,25 px na tela em qualquer tamanho de mapa. */
+.mapa .atras > path { stroke: var(--tinta); stroke-width: 1.25px; vector-effect: non-scaling-stroke; }
 .contorno { fill: none; stroke: var(--tinta); stroke-width: 1.5; stroke-linejoin: round; pointer-events: none; }
 
 .regiao { cursor: pointer; outline: none; --cor: var(--fundo); }

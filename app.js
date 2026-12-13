@@ -257,19 +257,23 @@ function faixaHTML(nome, aproximado) {
 function tituloHTML(c) {
   const us = c.nome_us || '';
   let ingles = ehSemEquivalente(us) ? '' : us.split('(')[0].trim();
-  // Nome em inglês longo: a cursiva leva só o começo; o resto vai em letra pequena cinza abaixo.
-  // Primeiro corta no " / " ou " — "; se ainda passar de 14 caracteres, ficam só as duas primeiras palavras.
+  const codigo = us.match(/(USDA|IMPS) \d+[A-Z]?((, |–)\d+[A-Z]?)*/)?.[0];
+  // Nome em inglês longo: a cursiva leva só o começo. Primeiro corta no " / " ou " — ".
+  // Com código IMPS/USDA, se ainda passar de 14 caracteres, ficam só as duas primeiras palavras e
+  // o resto vai em letra pequena cinza na linha do código, à direita.
+  // Sem código, nada fica solto: a cursiva leva o nome inteiro até o " / " (a alternativa já aparece
+  // na linha dos EUA, em "A mesma peça no mundo").
   let resto = '';
   if (ingles.length > 14) {
     const corte = /\s[/—]\s/.exec(ingles);
     if (corte) { resto = ingles.slice(corte.index + 1).trim(); ingles = ingles.slice(0, corte.index).trim(); }
     const palavras = ingles.split(/\s+/);
-    if (ingles.length > 14 && palavras.length > 2) {
+    if (codigo && ingles.length > 14 && palavras.length > 2) {
       resto = [palavras.slice(2).join(' '), resto].filter(Boolean).join(' ');
       ingles = palavras.slice(0, 2).join(' ').replace(/[,;:]$/, '');
     }
+    if (!codigo) resto = '';
   }
-  const codigo = us.match(/(USDA|IMPS) \d+[A-Z]?((, |–)\d+[A-Z]?)*/)?.[0];
   const corpo = ingles.length <= 12 ? 46 : 40;
   const pe = codigo || resto
     ? `<div class="titulo-pe">${codigo ? `<span class="rotulo codigo">${esc(codigo)}</span>` : '<span></span>'}${complemento(resto)}</div>` : '';
@@ -658,13 +662,13 @@ function mapaHTML(d) {
     : `<figcaption>Toque numa região${cor}</figcaption>`);
   const abre = `${topo}<svg viewBox="${m.viewBox}" role="img" aria-label="Mapa de cortes: ${esc(d.nome)}">`;
   if (!m.contorno) {
-    return `${abre}${defsFundir ? `<defs>${defsFundir}</defs>` : ''}${enfeites(m.atras)}${pecas(m.regioes)}${camadaNumeros()}${subdivisoes()}${enfeites(m.frente)}${camadaNomes()}</svg>${legenda}`;
+    return `${abre}${defsFundir ? `<defs>${defsFundir}</defs>` : ''}<g class="atras">${enfeites(m.atras)}</g>${pecas(m.regioes)}${camadaNumeros()}${subdivisoes()}${enfeites(m.frente)}${camadaNomes()}</svg>${legenda}`;
   }
   const soltas = pecas(m.regioes.filter((r) => r.recortar === false));
   const internas = pecas(m.regioes.filter((r) => r.recortar !== false));
   return `${abre}
     <defs><clipPath id="${clip}"><path d="${m.contorno}"/></clipPath>${defsFundir}</defs>
-    ${enfeites(m.atras)}${soltas}
+    <g class="atras">${enfeites(m.atras)}</g>${soltas}
     <path class="corpo" d="${m.contorno}"/>
     <g clip-path="url(#${clip})">${internas}${camadaNumeros()}${subdivisoes()}</g>
     <path class="contorno" d="${m.contorno}"/>
