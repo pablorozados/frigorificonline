@@ -1,0 +1,947 @@
+{
+ "animal": "cordeiro",
+ "nome": "Cordeiro",
+ "mapa": {
+  "viewBox": "10 160 1010 800",
+  "creditos": "Desenho: referencia/ovino.png (vetorizado); regiões conforme o Manual de Cortes de Carne Ovina (Embrapa, 2018)",
+  "atras": [
+   {
+    "d": "M105,206L99,220L99,234L87,249L64,272L42,290L27,306L17,322L14,331L14,344L20,353L22,363L26,370L41,380L49,383L78,383L135,370L150,369L164,374L179,387L185,404L196,480L210,542L222,583L249,660L265,688L281,705L299,716L317,732L342,745L349,756L352,784L364,847L365,877L361,894L349,920L345,933L344,955L347,958L362,961L404,958L410,956L415,952L418,946L421,930L438,911L439,896L429,875L423,848L421,745L426,723L434,704L445,685L450,683L466,685L495,684L516,689L540,692L572,692L599,687L653,667L683,660L770,662L781,669L793,697L807,718L825,738L840,751L858,763L869,774L873,785L880,861L879,876L870,900L848,932L846,943L858,949L872,951L895,950L901,952L935,951L939,948L943,929L950,916L961,903L965,893L964,877L956,853L952,831L950,804L951,772L963,763L971,753L979,737L984,719L984,697L979,669L979,650L994,572L994,501L1004,490L1009,475L1009,452L1004,432L993,412L974,392L943,371L890,345L854,332L815,324L756,319L648,318L619,314L591,314L557,319L531,318L486,312L456,312L441,315L413,314L388,302L363,280L336,235L311,207L271,177L250,168L239,166L205,166L185,168L157,174L126,188Z"
+   }
+  ],
+  "regioes": [
+   {
+    "numero": 1,
+    "d": "M426,315L413,314L391,304L363,280L351,260L335,255L165,374L179,387L183,396L196,480L208,531L359,393Z",
+    "rotulo": [
+     252,
+     397
+    ]
+   },
+   {
+    "numero": 2,
+    "d": "M544,398L357,398L208,532L213,553L398,598L402,601L432,657L480,588L515,476Z",
+    "rotulo": [
+     400,
+     497
+    ]
+   },
+   {
+    "numero": 3,
+    "d": "M440,652L336,741L345,748L349,756L352,784L364,847L365,875L429,875L423,848L421,745L426,723L440,693Z",
+    "rotulo": [
+     384,
+     749
+    ]
+   },
+   {
+    "numero": 4,
+    "d": "M358,397L559,397L569,317L543,319L486,312L456,312L441,315L427,315Z",
+    "rotulo": [
+     461,
+     354
+    ]
+   },
+   {
+    "numero": 5,
+    "d": "M559,398L545,398L516,476L481,588L432,658L441,652L441,691L445,685L450,683L466,685L495,684L525,690Z",
+    "rotulo": [
+     491,
+     644
+    ]
+   },
+   {
+    "numero": 6,
+    "d": "M214,554L237,628L256,674L268,692L281,705L299,716L310,727L320,733L335,739L339,738L431,659L422,639L401,601L398,599Z",
+    "rotulo": [
+     330,
+     653
+    ]
+   },
+   {
+    "numero": 7,
+    "d": "M570,317L553,454L721,454L737,319L648,318L619,314L591,314Z",
+    "rotulo": [
+     631,
+     385
+    ]
+   },
+   {
+    "numero": 8,
+    "d": "M738,319L722,454L821,480L844,330L789,321Z",
+    "rotulo": [
+     784,
+     377
+    ]
+   },
+   {
+    "numero": 9,
+    "d": "M726,458L732,492L816,513L820,482Z",
+    "rotulo": [
+     746,
+     479
+    ]
+   },
+   {
+    "numero": 10,
+    "d": "M553,455L526,690L540,692L586,690L609,684L660,665L683,660L697,660L721,455Z",
+    "rotulo": [
+     627,
+     540
+    ]
+   },
+   {
+    "numero": 11,
+    "d": "M722,455L698,660L770,662L778,666L781,670L789,570L807,569L816,514L732,493L727,472L726,457L784,472Z",
+    "rotulo": [
+     755,
+     543
+    ]
+   },
+   {
+    "numero": 12,
+    "d": "M895,348L880,466L853,569L994,569L994,501L1004,490L1009,471L940,471L894,440Z",
+    "rotulo": [
+     920,
+     518
+    ]
+   },
+   {
+    "numero": 13,
+    "d": "M897,348L895,440L940,470L1009,470L1009,452L1006,438L1000,423L990,408L974,392L953,377Z",
+    "rotulo": [
+     938,
+     418
+    ]
+   },
+   {
+    "numero": 14,
+    "d": "M846,330L808,569L853,568L879,466L894,347Z",
+    "rotulo": [
+     852,
+     462
+    ]
+   },
+   {
+    "numero": 15,
+    "d": "M790,570L782,671L790,689L983,689L979,669L979,650L994,570Z",
+    "rotulo": [
+     844,
+     629
+    ]
+   },
+   {
+    "numero": 16,
+    "d": "M790,690L802,711L820,733L840,751L858,763L869,774L871,780L951,780L951,772L963,763L975,746L984,719L983,690Z",
+    "rotulo": [
+     895,
+     735
+    ]
+   }
+  ]
+ },
+ "cortes": [
+  {
+   "id": "pescoco",
+   "nome_br": "Pescoço",
+   "apelidos_br": [],
+   "nome_us": "Neck (sem item no IMPS 200)",
+   "maciez": 2,
+   "gordura": "media",
+   "preparos": [
+    "lento",
+    "pressao",
+    "caldo"
+   ],
+   "sugestao": "Muito osso e colágeno. Vai bem em ensopado, sopa e caldo, em rodelas ou deixado inteiro e cozido devagar.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Cuello (collares, carrillón)",
+     "equivalencia": "equivalente",
+     "nota": "O Manual de la Carne define o cuello como a parte entre o costillar e a cabeça. Cortado em rodelas sai como collares; desossado, como carrillón."
+    },
+    "mexico": {
+     "nome": "Cuello / Pescuezo",
+     "equivalencia": "aproximado",
+     "nota": "A tese cita o cuello (composto pelas vértebras cervicais e músculos ao redor) e o pescuezo no preço de mercado. Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Cogote (cód. 3123)",
+     "equivalencia": "equivalente",
+     "nota": "O nomenclador define como todas as vértebras cervicais e seus músculos. Também aparece como pescuezo. Há ainda as chuletas de cogote (3124), o pescoço fatiado."
+    },
+    "uruguai": {
+     "nome": "Cogote (cód. 5020)",
+     "equivalencia": "equivalente",
+     "nota": "O INAC corta o pescoço entre a 3ª e a 4ª vértebra cervical. Existe também o centro de cogote y aguja (5152), só o miolo muscular."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 1
+  },
+  {
+   "id": "paleta",
+   "nome_br": "Paleta",
+   "apelidos_br": [
+    "paleta com osso"
+   ],
+   "nome_us": "Shoulder, oyster cut (sem item no IMPS 200; o 207 é square-cut)",
+   "maciez": 3,
+   "gordura": "media",
+   "preparos": [
+    "forno",
+    "lento",
+    "grelha"
+   ],
+   "sugestao": "Gordura e colágeno na medida. Assada inteira no forno ou cozida devagar. Pode ser fatiada com osso, como no churrasco.",
+   "aviso_br": "Pela Embrapa, a paleta inclui escápula, úmero e rádio/ulna. O garrão (rádio/ulna) pode ser separado e vendido à parte, e a escápula inteira é a \"raquete da paleta\".",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Paletilla (corte ostra)",
+     "equivalencia": "equivalente",
+     "nota": "A paletilla é a perna dianteira inteira. No corte ostra, o jarrete é cortado na articulação, o que equivale à paleta sem o garrão."
+    },
+    "mexico": {
+     "nome": "Espaldilla",
+     "equivalencia": "aproximado",
+     "nota": "Nas tabelas de preço a tese lista \"pescuezo, pecho y espaldilla\"; a espaldilla é a paleta. Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Paleta redonda (cód. 3207)",
+     "equivalencia": "equivalente",
+     "nota": "Escápula, úmero, rádio, ulna e carpo. O nomenclador traduz como oyster shoulder. A paleta cuadrada (3121) é outra coisa: leva costelas 1–5 e metade do esterno."
+    },
+    "uruguai": {
+     "nome": "Paleta con hueso (cód. 4980)",
+     "equivalencia": "equivalente",
+     "nota": "O INAC chama de shoulder oyster cut. A paleta corte cuadrado (4990) inclui as costelas, como a argentina."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 2
+  },
+  {
+   "id": "garrao_dianteiro",
+   "nome_br": "Garrão do dianteiro",
+   "apelidos_br": [
+    "rádio e ulna"
+   ],
+   "nome_us": "Foreshank (IMPS 210)",
+   "maciez": 1,
+   "gordura": "baixa",
+   "preparos": [
+    "lento",
+    "pressao",
+    "caldo"
+   ],
+   "sugestao": "Músculo duro e cheio de colágeno. Ótimo em cozidos longos, ensopado e na panela de pressão: a carne solta do osso.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Jarrete de la paletilla",
+     "equivalencia": "equivalente",
+     "nota": "Parte de baixo da paletilla, da articulação do braço até a pata."
+    },
+    "mexico": {
+     "nome": "Chamorro delantero (chambarete)",
+     "equivalencia": "aproximado",
+     "nota": "Os títulos das fotos falam em \"chambarete delantero\" e a tabela de preços em \"chamorro/osobuco\". Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Brazuelo (cód. 3208)",
+     "equivalencia": "equivalente",
+     "nota": "Do cotovelo ao carpo, com rádio e ulna. É o foreshank do nomenclador."
+    },
+    "uruguai": {
+     "nome": "Brazuelo (cód. 5030)",
+     "equivalencia": "equivalente",
+     "nota": "O INAC o chama de foreshank. Com osso e em rodelas, entra como 5160."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 3
+  },
+  {
+   "id": "acem",
+   "nome_br": "Acém",
+   "apelidos_br": [
+    "agulha"
+   ],
+   "nome_us": "Sem item próprio (parte do Shoulder, square-cut, IMPS 207)",
+   "maciez": 3,
+   "gordura": "media",
+   "preparos": [
+    "forno",
+    "lento",
+    "grelha"
+   ],
+   "sugestao": "Dá bom assado e cozido. Também sai desossado e enrolado para o forno.",
+   "aviso_br": "A Embrapa define acém/agulha como a parte dorsal das costelas 1 a 5 com as vértebras torácicas, no quarto dianteiro sem a paleta.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Presa (aguja / cabeza de lomo)",
+     "equivalencia": "aproximado",
+     "nota": "O Manual de la Carne diz que a presa é a aguja ou cabeza de lomo, o lomo alto sob a paletilla. A fonte não dá os limites exatos em costelas."
+    },
+    "mexico": {
+     "nome": "Sem nome próprio (cuarto delantero)",
+     "equivalencia": "aproximado",
+     "nota": "A tese descreve só o cuarto delantero inteiro, até o 5º espaço intercostal, e não separa o acém. Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Sem corte próprio (dentro da paleta cuadrada, cód. 3121)",
+     "equivalencia": "aproximado",
+     "nota": "A paleta cuadrada leva as vértebras torácicas 1 a 5 e as costelas 1 a 5, ou seja, o acém vai junto."
+    },
+    "uruguai": {
+     "nome": "Centro de cogote y aguja (cód. 5152)",
+     "equivalencia": "aproximado",
+     "nota": "É o eye of forequarter: só o miolo muscular. A paleta corte cuadrado (4990) leva o acém inteiro."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 4
+  },
+  {
+   "id": "costela_dianteiro",
+   "nome_br": "Costela do dianteiro",
+   "apelidos_br": [],
+   "nome_us": "Breast (IMPS 209), em parte",
+   "maciez": 2,
+   "gordura": "alta",
+   "preparos": [
+    "forno",
+    "lento",
+    "grelha"
+   ],
+   "sugestao": "Costela gordurosa e saborosa. Assada devagar no forno, ou fatiada em tiras pelas costelas e grelhada.",
+   "aviso_br": "Na Embrapa, são as costelas 1 a 5 sem o acém e sem o peito. Fora do Brasil quase sempre vem junto com o peito.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Falda / churrasco (parte)",
+     "equivalencia": "aproximado",
+     "nota": "A falda espanhola é a faixa por baixo do costillar, sem divisão entre costelas do dianteiro e do traseiro. Churrasco é a ponta das costelas em tira única."
+    },
+    "mexico": {
+     "nome": "Falda",
+     "equivalencia": "aproximado",
+     "nota": "A tese define a falda como a parte costal e os músculos da parede abdominal, sem separar dianteiro e traseiro. Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Sem corte próprio (dentro da paleta cuadrada, cód. 3121)",
+     "equivalencia": "aproximado",
+     "nota": "As costelas 1 a 5 e metade do esterno saem na paleta cuadrada. O asado y vacío (3122) começa na 6ª costela."
+    },
+    "uruguai": {
+     "nome": "Pecho y falda (cód. 5010)",
+     "equivalencia": "aproximado",
+     "nota": "O breast and flap junta costela, peito e vazio numa peça só. O INAC não separa a costela do dianteiro."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 5
+  },
+  {
+   "id": "peito",
+   "nome_br": "Peito",
+   "apelidos_br": [],
+   "nome_us": "Breast (IMPS 209)",
+   "maciez": 2,
+   "gordura": "alta",
+   "preparos": [
+    "lento",
+    "forno",
+    "pressao"
+   ],
+   "sugestao": "Esterno com cartilagem e gordura. Fica macio em cozimento longo, e também vai bem recheado e assado.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Falda (punta de pecho)",
+     "equivalencia": "aproximado",
+     "nota": "O Manual cita a \"punta de pecho\" (esterno) como o que se retira do costillar. Bajos ou pecho é outro nome da falda."
+    },
+    "mexico": {
+     "nome": "Pecho",
+     "equivalencia": "aproximado",
+     "nota": "A tese cita o pecho na lista de cortes e nos preços (\"pescuezo, pecho y espaldilla\"). Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Sem corte próprio (parte da paleta cuadrada, 3121)",
+     "equivalencia": "aproximado",
+     "nota": "Metade do esterno sai na paleta cuadrada. A outra metade, no asado y vacío (3122)."
+    },
+    "uruguai": {
+     "nome": "Pecho y falda (cód. 5010)",
+     "equivalencia": "aproximado",
+     "nota": "O INAC junta peito, costela e vazio. O breast and flap é o mesmo que o IMPS chama de breast mais flank."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 6
+  },
+  {
+   "id": "carre",
+   "nome_br": "Carré",
+   "apelidos_br": [
+    "costelas do carré"
+   ],
+   "nome_us": "Rack (IMPS 204)",
+   "maciez": 5,
+   "gordura": "media",
+   "preparos": [
+    "forno",
+    "grelha",
+    "frigideira"
+   ],
+   "sugestao": "O corte nobre do osso. Assado inteiro com os ossos limpos (frenched) ou fatiado em costeletas na frigideira ou na brasa.",
+   "aviso_br": "Na Embrapa, o carré são as 8 últimas vértebras torácicas, com as costelas e o músculo longo dorsal.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "French rack / chuletillas",
+     "equivalencia": "aproximado",
+     "nota": "ATENÇÃO: \"costillar\" na Espanha é o tronco inteiro do animal, não só o carré. O French rack espanhol são as 9 costelas centrais, uma a mais que as 8 brasileiras."
+    },
+    "mexico": {
+     "nome": "Costillar (rack)",
+     "equivalencia": "aproximado",
+     "nota": "A tese define o costillar (rack) como a região dorsal entre o 5º espaço intercostal e logo atrás da última costela. Copia a definição do manual do Uruguai. Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Costillar francés (cód. 3120)",
+     "equivalencia": "equivalente",
+     "nota": "Vai da 6ª à 13ª vértebra torácica, os mesmos limites do carré. O nomenclador separa na junção entre a 5ª e a 6ª."
+    },
+    "uruguai": {
+     "nome": "Costillar - Rack (cód. 4932)",
+     "equivalencia": "equivalente",
+     "nota": "Cortes no 5º espaço intercostal e depois da 13ª, as mesmas 8 costelas. A versão com ossos limpos é o 4938, costillar a la francesa."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 7
+  },
+  {
+   "id": "lombo",
+   "nome_br": "Lombo",
+   "apelidos_br": [
+    "lombo do traseiro"
+   ],
+   "nome_us": "Short loin (IMPS 231 / 232)",
+   "maciez": 5,
+   "gordura": "baixa",
+   "preparos": [
+    "grelha",
+    "frigideira",
+    "forno"
+   ],
+   "sugestao": "Macio e magro. Em medalhões e bifes na grelha ou na frigideira, ao ponto. Com osso, vira a costeleta em T.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Lomo bajo / riñonada (magret)",
+     "equivalencia": "equivalente",
+     "nota": "As chuletas de riñonada vêm do lomo bajo, sem osso de costela, e trazem o solomillo. Desossado, o lomo bajo é chamado de magret."
+    },
+    "mexico": {
+     "nome": "Lomo / silla",
+     "equivalencia": "aproximado",
+     "nota": "A tese traz \"lomo/silla\" na lista de preços, e as fotos mostram o lomo de cordero e o T-bone como corte terciário. Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Lomo corto (cód. 3105) / Bife (cód. 3203)",
+     "equivalencia": "equivalente",
+     "nota": "O lomo corto é a região lombar, com as vértebras lombares. O bife (3203) é o mesmo músculo, sem osso."
+    },
+    "uruguai": {
+     "nome": "Espinazo corto simple (cód. 4880)",
+     "equivalencia": "equivalente",
+     "nota": "O INAC o chama de short loin. O par unido pela coluna é o 4883, espinazo corto doble (silla)."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 8
+  },
+  {
+   "id": "file_mignon",
+   "nome_br": "Filé mignon",
+   "apelidos_br": [
+    "filezinho"
+   ],
+   "nome_us": "Tenderloin (IMPS 232D short tenderloin / 246)",
+   "maciez": 5,
+   "gordura": "baixa",
+   "preparos": [
+    "grelha",
+    "frigideira"
+   ],
+   "sugestao": "O mais macio do animal e bem pequeno no cordeiro. Basta selar rápido, inteiro ou em medalhões.",
+   "aviso_br": "É um músculo interno, sob as vértebras lombares. Sai pelo lado de dentro do traseiro e é bem fino.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Solomillo",
+     "equivalencia": "equivalente",
+     "nota": "Fica na parte interna das costelas da riñonada. Na Espanha não era separado do costillar e passou a ser por pedido de países importadores."
+    },
+    "mexico": {
+     "nome": "Sem nome documentado (sai no lomo/T-bone)",
+     "equivalencia": "aproximado",
+     "nota": "A tese não dá nome ao filé, que aparece só junto ao lomo no T-bone. Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Lomo (cód. 3204)",
+     "equivalencia": "equivalente",
+     "nota": "O nomenclador traduz como tenderloin. ATENÇÃO: o \"lomo\" argentino do cordeiro é o filé, e o lombo brasileiro se chama bife ou lomo corto."
+    },
+    "uruguai": {
+     "nome": "Lomo (cód. 5080)",
+     "equivalencia": "equivalente",
+     "nota": "O INAC o chama de tenderloin. ATENÇÃO: \"lomo\" no Uruguai é o filé, e o lombo com osso é o espinazo corto."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 9
+  },
+  {
+   "id": "costela_traseiro",
+   "nome_br": "Costela do traseiro",
+   "apelidos_br": [],
+   "nome_us": "Breast (IMPS 209), em parte",
+   "maciez": 2,
+   "gordura": "alta",
+   "preparos": [
+    "forno",
+    "lento",
+    "grelha"
+   ],
+   "sugestao": "Costela de cordeiro assada devagar até soltar do osso, ou em tiras na brasa. Gordura é parte do sabor.",
+   "aviso_br": "Na Embrapa são as costelas 6 a 13, separadas do carré com serra. Vem junto com o vazio em quase todos os outros países.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Falda / churrasco",
+     "equivalencia": "aproximado",
+     "nota": "A falda corta os 8–10 cm finais dos ossos das costelas e segue até o ventre. O churrasco é a ponta das costelas numa tira só."
+    },
+    "mexico": {
+     "nome": "Falda",
+     "equivalencia": "aproximado",
+     "nota": "A tese define a falda como a parte costal e os músculos da parede abdominal. Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Asado y vacío (cód. 3122)",
+     "equivalencia": "aproximado",
+     "nota": "Costelas da 6ª à 13ª mais o vazio, numa peça só (breast and flap bone in). Existe também a versão sem osso, 3209."
+    },
+    "uruguai": {
+     "nome": "Asado con pecho y vacío (cód. 5008)",
+     "equivalencia": "aproximado",
+     "nota": "O INAC junta costela, peito e vazio (ribs, breast and flank). O MSA australiano tem à parte o spare ribs (5015)."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 10
+  },
+  {
+   "id": "vazio",
+   "nome_br": "Vazio",
+   "apelidos_br": [],
+   "nome_us": "Flank (IMPS 232E)",
+   "maciez": 2,
+   "gordura": "alta",
+   "preparos": [
+    "lento",
+    "forno",
+    "grelha"
+   ],
+   "sugestao": "Parede abdominal, sem osso e gordurosa. Rende rolê recheado, ensopado ou carne em tiras na grelha.",
+   "aviso_br": "É a parede abdominal, sem osso, atrás das costelas. Na Embrapa é separada da costela do traseiro.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Carbonada (final da falda)",
+     "equivalencia": "aproximado",
+     "nota": "A carbonada é a parte final da falda, no ventre. Dela sai a panceta de cordeiro. É gordurosa e sem osso."
+    },
+    "mexico": {
+     "nome": "Falda",
+     "equivalencia": "aproximado",
+     "nota": "A tese reúne a parede abdominal na falda, sem nome separado. Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Vacío (dentro do asado y vacío, cód. 3122)",
+     "equivalencia": "aproximado",
+     "nota": "O nomenclador não vende o vazio sozinho. Ele vem com as costelas 6–13 no 3122, ou desossado no 3209."
+    },
+    "uruguai": {
+     "nome": "Pecho y falda (cód. 5010)",
+     "equivalencia": "aproximado",
+     "nota": "O breast and flap inclui a falda, que é o vazio. O INAC não o separa."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 11
+  },
+  {
+   "id": "alcatra",
+   "nome_br": "Alcatra",
+   "apelidos_br": [
+    "alcatra completa (com picanha e maminha)"
+   ],
+   "nome_us": "Sirloin (IMPS 245 / 234G top sirloin)",
+   "maciez": 4,
+   "gordura": "media",
+   "preparos": [
+    "grelha",
+    "forno",
+    "frigideira"
+   ],
+   "sugestao": "Macia e de sabor marcado. Boa em bifes grossos, assada inteira ou em espetos.",
+   "aviso_br": "Pela Embrapa, a \"alcatra completa\" soma alcatra, picanha e maminha. Aqui o mapa mostra as três separadas.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Cadera (parte da pierna com cadera)",
+     "equivalencia": "aproximado",
+     "nota": "O Manual só cita a pierna inteira e a pierna sem cadera. Não há corte de cadera à parte."
+    },
+    "mexico": {
+     "nome": "Cadera",
+     "equivalencia": "aproximado",
+     "nota": "A tese lista a cadera como corte primário, número 5, e na tabela de preços. Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Cuadril (cód. 3202)",
+     "equivalencia": "equivalente",
+     "nota": "Glúteo médio e glúteo profundo, com coxal, sacro e duas vértebras coccígeas. Pode sair sem a tapa, que é a picanha."
+    },
+    "uruguai": {
+     "nome": "Cuadril (dentro da pierna con cuadril, cód. 4802)",
+     "equivalencia": "aproximado",
+     "nota": "O INAC trabalha com a pierna com ou sem cuadril (4802 e 4806). O cuadril não é corte à venda separado."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 12
+  },
+  {
+   "id": "picanha",
+   "nome_br": "Picanha",
+   "apelidos_br": [],
+   "nome_us": "Sem item no IMPS 200 (rump cap)",
+   "maciez": 4,
+   "gordura": "media",
+   "preparos": [
+    "grelha",
+    "forno",
+    "frigideira"
+   ],
+   "sugestao": "Pequena no cordeiro, com a capa de gordura. Vai bem inteira na grelha ou no forno, e deve ser fatiada contra a fibra.",
+   "aviso_br": "Pelas fontes de boi, é a porção dorsal do bíceps femoral. A Embrapa cita a picanha como parte da alcatra completa de cordeiro.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Sem corte próprio (dentro da pierna)",
+     "equivalencia": "aproximado",
+     "nota": "O Manual de la Carne não descreve a picanha de cordeiro."
+    },
+    "mexico": {
+     "nome": "Sem nome documentado (dentro da cadera)",
+     "equivalencia": "aproximado",
+     "nota": "A tese não separa a picanha. Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Tapa de cuadril (variante do cuadril, cód. 3202)",
+     "equivalencia": "aproximado",
+     "nota": "O nomenclador diz que o cuadril pode sair \"sin su tapa\", e a tapa é a picanha. Não há código próprio no cordeiro."
+    },
+    "uruguai": {
+     "nome": "Sem corte próprio (dentro do cuadril)",
+     "equivalencia": "aproximado",
+     "nota": "No boi, o INAC chama de tapa de cuadril (picaña). No cordeiro não há código separado."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 13
+  },
+  {
+   "id": "maminha",
+   "nome_br": "Maminha",
+   "apelidos_br": [],
+   "nome_us": "Sem item no IMPS 200 (tri-tip é do boi)",
+   "maciez": 3,
+   "gordura": "baixa",
+   "preparos": [
+    "grelha",
+    "forno"
+   ],
+   "sugestao": "Pedaço triangular e magro. Grelhada inteira e fatiada fino, sem passar do ponto.",
+   "aviso_br": "É o tensor da fáscia lata. A Embrapa a cita como parte da alcatra completa, e o mapa mostra a posição aproximada.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Sem corte próprio (dentro da pierna)",
+     "equivalencia": "aproximado",
+     "nota": "O Manual de la Carne não descreve a maminha de cordeiro."
+    },
+    "mexico": {
+     "nome": "Sem nome documentado (dentro da cadera)",
+     "equivalencia": "aproximado",
+     "nota": "A tese não separa a maminha. Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Sem corte próprio (dentro do cuadril, cód. 3202)",
+     "equivalencia": "aproximado",
+     "nota": "A colita de cuadril existe no boi, mas o nomenclador de ovino não a lista."
+    },
+    "uruguai": {
+     "nome": "Sem corte próprio (dentro do cuadril)",
+     "equivalencia": "aproximado",
+     "nota": "A colita de cuadril (tri-tip) existe no boi, mas o INAC não a lista no cordeiro."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 14
+  },
+  {
+   "id": "pernil",
+   "nome_br": "Pernil",
+   "apelidos_br": [
+    "quarto (RS)",
+    "perna"
+   ],
+   "nome_us": "Leg (IMPS 233) / Leg, boneless (IMPS 234)",
+   "maciez": 4,
+   "gordura": "baixa",
+   "preparos": [
+    "forno",
+    "lento",
+    "grelha"
+   ],
+   "sugestao": "O assado clássico. Inteiro no forno com osso, ou desossado, enrolado e recheado. Fatias finas vão à chapa.",
+   "aviso_br": "Pela Embrapa, \"quarto\" é o nome do pernil no Sul do Brasil. O pernil rende coxão mole e patinho, entre outros cortes de desossa.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Pierna (sin jarrete / deshuesada)",
+     "equivalencia": "equivalente",
+     "nota": "A pierna sem jarrete é separada na junta da rótula e é a base do roast lamb. Também sai deshuesada, em tournedós e em filete fino."
+    },
+    "mexico": {
+     "nome": "Pierna",
+     "equivalencia": "aproximado",
+     "nota": "A tese traz \"pierna entera\" e \"pierna sin cuadril y sin garrón\". Nas fotos, os cortes terciários da pierna incluem o sirloin. Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Pierna (cód. 3101 / 3102 / 3201)",
+     "equivalencia": "equivalente",
+     "nota": "Há a pierna com cuadril (3101), a pierna sem cuadril (3102) e a deshuesada (3201). Em fatias com osso, chuletas de pierna (3103)."
+    },
+    "uruguai": {
+     "nome": "Pierna sin cuadril y sin garrón (cód. 4806)",
+     "equivalencia": "equivalente",
+     "nota": "O MSA australiano subdivide a perna em topside, silverside, thick flank, knuckle e outros. Os códigos 5071 a 5076 vêm dessa lista."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 15
+  },
+  {
+   "id": "garrao_traseiro",
+   "nome_br": "Garrão do traseiro",
+   "apelidos_br": [],
+   "nome_us": "Hindshank (IMPS 233F)",
+   "maciez": 1,
+   "gordura": "baixa",
+   "preparos": [
+    "lento",
+    "pressao",
+    "caldo"
+   ],
+   "sugestao": "Músculo duro da canela de trás. Fica ótimo em cozido longo, ou em rodelas com osso, como osso buco.",
+   "aviso_br": "O manual da Embrapa não trata o garrão traseiro como corte à parte. A fonte aqui são o INAC, o nomenclador argentino e o IMPS.",
+   "nomes_es": {
+    "espanha": {
+     "nome": "Jarrete de pierna",
+     "equivalencia": "equivalente",
+     "nota": "Vai da rótula à pata, a parte final da pierna."
+    },
+    "mexico": {
+     "nome": "Chamorro (trasero)",
+     "equivalencia": "aproximado",
+     "nota": "A tese cita o chamorro como corte, mas só o chambarete delantero aparece com localização. Nome de uso em material da UNAM FES Cuautitlán (teses de 2016 e 2018), sem norma oficial mexicana de cortes de ovino."
+    },
+    "argentina": {
+     "nome": "Garrón (cód. 3104)",
+     "equivalencia": "equivalente",
+     "nota": "Tíbia, perônio, tarso e rótula com os músculos da extremidade distal. O nomenclador traduz como hind shank."
+    },
+    "uruguai": {
+     "nome": "Garrón (cód. 5031)",
+     "equivalencia": "equivalente",
+     "nota": "O INAC o chama de hindshank. Com osso e em rodelas, entra como 5161."
+    }
+   },
+   "animal": "cordeiro",
+   "numero_no_mapa": 16
+  }
+ ],
+ "mapas_paises": {
+  "eua": [
+   {
+    "nome": "Shoulder, square-cut (IMPS 207)",
+    "regioes": [
+     2,
+     4
+    ],
+    "nota": "O 207 é o ombro com as costelas 1 a 5 e parte do pescoço. Na divisão brasileira, ele junta a paleta e o acém."
+   },
+   {
+    "nome": "Breast (IMPS 209)",
+    "regioes": [
+     5,
+     6,
+     10
+    ],
+    "nota": "O breast é a faixa de baixo, costelas e esterno, sob o ombro e o rack. Junta a costela do dianteiro, o peito e a costela do traseiro."
+   },
+   {
+    "nome": "Short loin (IMPS 231/232)",
+    "regioes": [
+     8,
+     9
+    ],
+    "nota": "O short loin leva o lombo e, por dentro, o filé. O tenderloin também aparece à parte, no 232D e no 246."
+   },
+   {
+    "nome": "Leg (IMPS 233)",
+    "regioes": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "nota": "O 233 é a perna inteira, com a alcatra. O 233E é a perna sem o sirloin, e o 245 é o sirloin separado."
+   }
+  ],
+  "espanha": [
+   {
+    "nome": "Falda",
+    "regioes": [
+     5,
+     6,
+     10,
+     11
+    ],
+    "nota": "Faixa por baixo do costillar, dos 8–10 cm finais das costelas até o ventre. Também se chama bajos ou pecho. O Manual não separa dianteiro e traseiro."
+   },
+   {
+    "nome": "Pierna",
+    "regioes": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "nota": "O Manual só descreve a pierna inteira e a sem cadera. Alcatra, picanha e maminha ficam dentro dela."
+   }
+  ],
+  "mexico": [
+   {
+    "nome": "Mitad delantera (cuarto delantero)",
+    "regioes": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "nota": "A tese corta a metade dianteira até o 5º espaço intercostal e cita cuello, espaldilla e chamorro como partes dela."
+   },
+   {
+    "nome": "Pecho o falda",
+    "regioes": [
+     5,
+     6,
+     10,
+     11
+    ],
+    "nota": "A tese lista pecho o falda como um dos seis cortes primários da carcaça."
+   },
+   {
+    "nome": "Lomo o silla",
+    "regioes": [
+     8,
+     9
+    ],
+    "nota": "A tese lista lomo o silla como corte primário. O filé não tem nome próprio."
+   },
+   {
+    "nome": "Cadera",
+    "regioes": [
+     12,
+     13,
+     14
+    ],
+    "nota": "A tese lista cadera como corte primário, o número 5."
+   },
+   {
+    "nome": "Pierna entera",
+    "regioes": [
+     15,
+     16
+    ],
+    "nota": "A tese lista pierna entera como corte primário, o número 6."
+   }
+  ],
+  "argentina": {
+   "grupos": [
+    {
+     "nome": "Paleta cuadrada (cód. 3121)",
+     "regioes": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "nota": "Carpo, rádio, ulna, úmero, escápula, metade do esterno e costelas e vértebras 1 a 5. É o quarto dianteiro inteiro menos o cogote."
+    },
+    {
+     "nome": "Asado y vacío (cód. 3122)",
+     "regioes": [
+      10,
+      11
+     ],
+     "nota": "Costelas da 6ª à 13ª com o vazio, numa peça só."
+    },
+    {
+     "nome": "Cuadril (cód. 3202)",
+     "regioes": [
+      12,
+      13,
+      14
+     ],
+     "nota": "Região da grupa. A tapa (picanha) pode sair à parte, e a colita de cuadril só existe no boi."
+    }
+   ],
+   "subdivisoes": []
+  },
+  "uruguai": {
+   "grupos": [
+    {
+     "nome": "Pecho y falda (cód. 5010)",
+     "regioes": [
+      5,
+      6,
+      10,
+      11
+     ],
+     "nota": "O INAC junta peito, costelas e vazio no breast and flap. Com as costelas inteiras, é o 5008, asado con pecho y vacío."
+    },
+    {
+     "nome": "Pierna con cuadril (cód. 4802)",
+     "regioes": [
+      12,
+      13,
+      14,
+      15
+     ],
+     "nota": "A pierna do INAC pode levar ou não o cuadril (4802 e 4806). Alcatra, picanha e maminha ficam dentro dele."
+    }
+   ],
+   "subdivisoes": []
+  }
+ },
+ "formas_subdivisoes": {}
+}

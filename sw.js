@@ -1,5 +1,5 @@
 // Ao mudar qualquer arquivo do site, troque a versão para forçar a atualização do cache.
-const VERSAO = 'frigorifico-v23';
+const VERSAO = 'frigorifico-v24';
 
 const ESSENCIAIS = [
   './', 'index.html', 'style.css', 'app.js', 'manifest.json', 'data/boi.json',
