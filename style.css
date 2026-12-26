@@ -228,6 +228,9 @@ summary::-webkit-details-marker { display: none; }
 .peca.longa .com-selo { padding-top: 24px; }
 .peca.curta .selo { top: 6px; right: 4px; transform: rotate(-7deg); }
 
+/* Altura fixa: o espaço já existe antes de a imagem carregar, e todo corte ocupa a mesma área. */
+.desenho { display: block; flex: none; width: 100%; height: 210px; object-fit: contain; object-position: center; }
+
 .aviso { border: var(--fio); }
 .aviso-titulo { padding: 8px 12px; font-size: 14px; background: var(--tinta); color: var(--sobre-tinta); }
 .aviso p { padding: 12px; font-size: 15px; line-height: 1.5; }
@@ -293,6 +296,7 @@ summary .pais-nome::after { content: " +"; font-weight: 900; }
   .lista.grade li { display: flex; border-top: 0; border-bottom: var(--fio); }
   .lista.grade li:nth-child(-n + 2) { border-top: var(--fio); }
   .ficha { margin: auto; border: var(--fio); }
+  .desenho { height: 280px; }
 }
 @media (min-width: 960px) {
   .conteudo.com-mapa { grid-template-columns: 3fr 2fr; align-items: start; gap: 32px; }

@@ -539,6 +539,7 @@
   "cortes": [
     {
       "id": "pescoco",
+      "desenho": "icons/cortes/boi/pescoco.svg",
       "animal": "boi",
       "numero_no_mapa": 1,
       "nome_br": "Pescoço",
@@ -578,6 +579,7 @@
     },
     {
       "id": "cupim",
+      "desenho": "icons/cortes/boi/cupim.svg",
       "animal": "boi",
       "numero_no_mapa": 2,
       "nome_br": "Cupim",
@@ -619,6 +621,7 @@
     },
     {
       "id": "acem",
+      "desenho": "icons/cortes/boi/acem.svg",
       "animal": "boi",
       "numero_no_mapa": 3,
       "nome_br": "Acém",
@@ -661,6 +664,7 @@
     },
     {
       "id": "paleta",
+      "desenho": "icons/cortes/boi/paleta.svg",
       "animal": "boi",
       "numero_no_mapa": 4,
       "nome_br": "Paleta",
@@ -703,6 +707,7 @@
     },
     {
       "id": "miolo-da-paleta",
+      "desenho": "icons/cortes/boi/miolo-da-paleta.svg",
       "animal": "boi",
       "numero_no_mapa": 5,
       "nome_br": "Miolo da paleta",
@@ -744,6 +749,7 @@
     },
     {
       "id": "peito",
+      "desenho": "icons/cortes/boi/peito.svg",
       "animal": "boi",
       "numero_no_mapa": 6,
       "nome_br": "Peito",
@@ -786,6 +792,7 @@
     },
     {
       "id": "musculo-dianteiro",
+      "desenho": "icons/cortes/boi/musculo-dianteiro.svg",
       "animal": "boi",
       "numero_no_mapa": 7,
       "nome_br": "Músculo dianteiro",
@@ -826,6 +833,7 @@
     },
     {
       "id": "costela",
+      "desenho": "icons/cortes/boi/costela.svg",
       "animal": "boi",
       "numero_no_mapa": 8,
       "nome_br": "Costela",
@@ -869,6 +877,7 @@
     },
     {
       "id": "bife-ancho",
+      "desenho": "icons/cortes/boi/bife-ancho.svg",
       "animal": "boi",
       "numero_no_mapa": 9,
       "nome_br": "Bife ancho",
@@ -912,6 +921,7 @@
     },
     {
       "id": "contrafile",
+      "desenho": "icons/cortes/boi/contrafile.svg",
       "animal": "boi",
       "numero_no_mapa": 10,
       "nome_br": "Contrafilé",
@@ -954,6 +964,7 @@
     },
     {
       "id": "file-mignon",
+      "desenho": "icons/cortes/boi/file-mignon.svg",
       "animal": "boi",
       "numero_no_mapa": 11,
       "nome_br": "Filé mignon",
@@ -995,6 +1006,7 @@
     },
     {
       "id": "ponta-de-agulha",
+      "desenho": "icons/cortes/boi/ponta-de-agulha.svg",
       "animal": "boi",
       "numero_no_mapa": 12,
       "nome_br": "Ponta de agulha",
@@ -1040,6 +1052,7 @@
     },
     {
       "id": "diafragma",
+      "desenho": "icons/cortes/boi/diafragma.svg",
       "animal": "boi",
       "numero_no_mapa": 13,
       "nome_br": "Entranha (diafragma)",
@@ -1083,6 +1096,7 @@
     },
     {
       "id": "matambre",
+      "desenho": "icons/cortes/boi/matambre.svg",
       "animal": "boi",
       "numero_no_mapa": 14,
       "nome_br": "Matambre",
@@ -1121,6 +1135,7 @@
     },
     {
       "id": "fraldinha",
+      "desenho": "icons/cortes/boi/fraldinha.svg",
       "animal": "boi",
       "numero_no_mapa": 15,
       "nome_br": "Fraldinha",
@@ -1163,6 +1178,7 @@
     },
     {
       "id": "fraldao",
+      "desenho": "icons/cortes/boi/fraldao.svg",
       "animal": "boi",
       "numero_no_mapa": 16,
       "nome_br": "Fraldão",
@@ -1203,6 +1219,7 @@
     },
     {
       "id": "picanha",
+      "desenho": "icons/cortes/boi/picanha.svg",
       "animal": "boi",
       "numero_no_mapa": 17,
       "nome_br": "Picanha",
@@ -1241,6 +1258,7 @@
     },
     {
       "id": "alcatra",
+      "desenho": "icons/cortes/boi/alcatra.svg",
       "animal": "boi",
       "numero_no_mapa": 18,
       "nome_br": "Alcatra",
@@ -1284,6 +1302,7 @@
     },
     {
       "id": "maminha",
+      "desenho": "icons/cortes/boi/maminha.svg",
       "animal": "boi",
       "numero_no_mapa": 19,
       "nome_br": "Maminha",
@@ -1324,6 +1343,7 @@
     },
     {
       "id": "patinho",
+      "desenho": "icons/cortes/boi/patinho.svg",
       "animal": "boi",
       "numero_no_mapa": 20,
       "nome_br": "Patinho",
@@ -1363,6 +1383,7 @@
     },
     {
       "id": "coxao-mole",
+      "desenho": "icons/cortes/boi/coxao-mole.svg",
       "animal": "boi",
       "numero_no_mapa": 21,
       "nome_br": "Coxão mole",
@@ -1407,6 +1428,7 @@
     },
     {
       "id": "coxao-duro",
+      "desenho": "icons/cortes/boi/coxao-duro.svg",
       "animal": "boi",
       "numero_no_mapa": 22,
       "nome_br": "Coxão duro",
@@ -1451,6 +1473,7 @@
     },
     {
       "id": "lagarto",
+      "desenho": "icons/cortes/boi/lagarto.svg",
       "animal": "boi",
       "numero_no_mapa": 23,
       "nome_br": "Lagarto",
@@ -1492,6 +1515,7 @@
     },
     {
       "id": "musculo-traseiro",
+      "desenho": "icons/cortes/boi/musculo-traseiro.svg",
       "animal": "boi",
       "numero_no_mapa": 24,
       "nome_br": "Músculo traseiro",
@@ -1532,6 +1556,7 @@
     },
     {
       "id": "rabo",
+      "desenho": "icons/cortes/boi/rabo.svg",
       "animal": "boi",
       "numero_no_mapa": 25,
       "nome_br": "Rabo",

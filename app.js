@@ -418,11 +418,16 @@ function ajustarCursiva() {
 
 const NIVEL_GORDURA = { baixa: 1, media: 2, alta: 3 };
 
+// Desenho do corte (campo opcional "desenho" no JSON). Em <img> para os ids internos dos SVGs não colidirem.
+const desenhoHTML = (c) => (c.desenho
+  ? `<img class="desenho" src="${esc(c.desenho)}" alt="${esc(`Desenho do corte ${c.nome_br}`)}">` : '');
+
 function fichaHTML(c) {
   const p = estado.pais;
   return `${fichaTopo(`Ficha ${doisDigitos(c.numero_no_mapa)} · ${estado.dados.nome}`)}
     ${tituloHTML(c)}
     ${faixaHTML(nomeLocal(c, p), ehAproximado(c, p))}
+    ${desenhoHTML(c)}
     ${caixaAviso('Atenção', c.nomes_es?.[p]?.nota)}
     ${caixaAviso('Atenção ao nome', c.aviso_br)}
     <div class="atributos">
